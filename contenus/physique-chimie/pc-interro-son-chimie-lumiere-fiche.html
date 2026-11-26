@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Physique-chimie · Fiche de révision — Son, espèces chimiques, solutions, lumière</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<script src="../commun/fiche.js" defer></script>
+<style>
+
+.sv text{font-family:var(--texte);fill:var(--encre);font-size:16px}
+.sv .petit{font-size:13.5px;fill:var(--doux)}
+.sv .gras{font-weight:800}
+.sv .ax{stroke:var(--doux);stroke-width:1.5;fill:none}
+.sv .c{stroke:var(--c);stroke-width:3;fill:none}
+.sv .c2{stroke:var(--mid);stroke-width:3;fill:none}
+.sv .cf{fill:var(--c)}
+.sv .mf{fill:var(--mid)}
+.sv .of{fill:var(--ok)}
+.sv .kf{fill:var(--ko)}
+.sv .cote{stroke:var(--encre);stroke-width:1.4;fill:none}
+.sv .tir{stroke:var(--doux);stroke-width:1;stroke-dasharray:4 4;fill:none}
+.sv .boite{fill:var(--papier-2);stroke:var(--trait)}
+
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:14px 0}
+.form > div{padding:12px 14px;border-radius:14px;background:var(--papier);border:1px solid var(--trait)}
+.form .eq{font-family:var(--titre);font-size:1.35rem;color:var(--c);display:block;margin-bottom:2px}
+.form small{color:var(--doux);font-size:.84rem;display:block;line-height:1.35}
+.form .ch{font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--doux)}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.92em;line-height:1.1;margin:0 2px}
+.frac > span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}
+.corr-notes li{margin:.45em 0}
+.corr-notes b{color:var(--ko)}
+@media print{
+  .form{grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+  .form > div{padding:6px 9px;break-inside:avoid}
+  .form .eq{font-size:13pt}
+  .f-schema{padding:6px;margin:8px 0}
+  .f-grille.deux{grid-template-columns:1fr 1fr}
+  .f-grille.trois{grid-template-columns:repeat(3,1fr)}
+  .f-grille{gap:6px}
+  .f-flip .verso{margin-top:2px}
+  .f-flip .recto,.f-flip .verso{padding:5px 9px}
+  p{margin:0 0 .5em}
+  table{break-inside:auto}
+  th,td{padding:5px 8px}
+  section.f-section{padding:8px 0 0}
+  h3{margin:10px 0 4px}
+  h2{margin:0 0 8px}
+  .f-hero{padding:0 0 4px}
+  .f-hero h1{font-size:20pt;margin:2px 0 4px}
+  .f-chips{display:none}
+  .f-chiffre{padding:6px 9px}.f-chiffre b{font-size:15pt}
+  .f-chiffres{gap:6px;margin:8px 0}
+  .f-etapes{gap:4px}.f-etapes li{padding-left:30px}.f-etapes li::before{width:20px;height:20px;font-size:8pt;border-radius:6px}
+  ul{margin:0 0 .4em}
+  .tt,.f-fin{display:none}
+  .f-piege:has(.corr-notes){break-inside:auto}
+  .corr-notes li{break-inside:avoid}
+  section.f-section:not(#formules){column-count:2;column-gap:6mm}
+  section.f-section:not(#formules) h2{column-span:all}
+  section.f-section:not(#formules) .f-grille.deux,section.f-section:not(#formules) .f-grille.trois{grid-template-columns:1fr}
+  section.f-section:not(#formules) .f-grille{display:block}
+  section.f-section:not(#formules) .f-grille > *{margin:6px 0}
+  .f-schema svg{max-height:none}
+  th,td{padding:4px 6px;font-size:9.5pt}
+  .f-schema svg{max-height:40mm}
+  .f-def > b:first-child{font-size:11.5pt}
+  .f-carte,.f-def,.f-retiens,.f-piege,.f-methode,.f-exemple,.f-question{padding:6px 10px;margin:6px 0}
+}
+</style>
+</head>
+<body data-matiere="physique-chimie">
+<main class="f-page">
+  <header class="f-hero">
+    <div class="f-sur">Physique-chimie · Seconde · Interro</div>
+    <h1>Le son, les espèces chimiques, les solutions, la lumière</h1>
+    <p class="f-sous">Chapitres 1 à 4 en 6 pages : les formules, les définitions à savoir mot pour mot, les méthodes de calcul et les pièges repérés dans tes notes.</p>
+    <div class="f-chips"><span class="f-chip">Formulaire</span><span class="f-chip">Unités et conversions</span><span class="f-chip">Schémas</span><span class="f-chip">À corriger dans tes notes</span></div>
+  </header>
+
+  <section class="f-section" id="formules" data-court="Formulaire">
+    <h2><span class="n">0</span>Tout le formulaire sur une page</h2>
+    <p>Une formule ne vaut des points que si tu sais <strong>ce que représente chaque lettre et son unité</strong>. Couvre la colonne de droite et récite.</p>
+    <div class="form">
+      <div><span class="ch">Ch. 1 · Son</span><span class="eq">v = <span class="frac"><span>d</span><span>Δt</span></span></span><small>v vitesse (m·s<sup>−1</sup>) · d distance (m) · Δt durée (s).<br>Donc d = v × Δt et Δt = d / v.</small></div>
+      <div><span class="ch">Ch. 1 · Son</span><span class="eq">f = <span class="frac"><span>1</span><span>T</span></span></span><small>f fréquence en hertz (Hz) · T période en secondes (s).<br>Donc T = 1 / f.</small></div>
+      <div><span class="ch">Ch. 1 · Son</span><span class="eq">L en dB</span><small>Niveau d'intensité sonore (décibels, sonomètre). Seuil d'audibilité : L<sub>0</sub> = 0 dB ↔ I<sub>0</sub> = 10<sup>−12</sup> W·m<sup>−2</sup>.</small></div>
+      <div><span class="ch">Ch. 2 · Espèces</span><span class="eq">ρ = <span class="frac"><span>m</span><span>V</span></span></span><small>Masse volumique : ρ en g·mL<sup>−1</sup>, g·L<sup>−1</sup>, kg·m<sup>−3</sup>… selon les unités de m et V.</small></div>
+      <div><span class="ch">Ch. 2 · Espèces</span><span class="eq">d = <span class="frac"><span>ρ</span><span>ρ<sub>eau</sub></span></span></span><small>Densité : <strong>sans unité</strong> (ρ et ρ<sub>eau</sub> dans la même unité). d &gt; 1 : coule dans l'eau.</small></div>
+      <div><span class="ch">Ch. 3 · Solutions</span><span class="eq">γ = <span class="frac"><span>m<sub>s</sub></span><span>V</span></span></span><small>Concentration en masse (C<sub>m</sub> ou γ) en g·L<sup>−1</sup> · m<sub>s</sub> masse de soluté (g) · V volume de <strong>solution</strong> (L).</small></div>
+      <div><span class="ch">Ch. 3 · Dilution</span><span class="eq">γ<sub>m</sub> × V<sub>m</sub> = γ<sub>f</sub> × V<sub>f</sub></span><small>Conservation de la masse de soluté (m = mère, f = fille).</small></div>
+      <div><span class="ch">Ch. 3 · Dilution</span><span class="eq">F = <span class="frac"><span>V<sub>fille</sub></span><span>V<sub>mère</sub></span></span> = <span class="frac"><span>γ<sub>mère</sub></span><span>γ<sub>fille</sub></span></span></span><small>Facteur de dilution, sans unité, toujours &gt; 1.</small></div>
+      <div><span class="ch">Ch. 4 · Lumière</span><span class="eq">c = 3,00 × 10<sup>8</sup> m·s<sup>−1</sup></span><small>Vitesse de la lumière dans le vide (et dans l'air). Même formule v = d / Δt.</small></div>
+    </div>
+    <div class="f-chiffres">
+      <div class="f-chiffre"><b data-compte="340">340</b><span>m·s<sup>−1</sup> : son dans l'air (≈ 20 °C)</span></div>
+      <div class="f-chiffre"><b data-compte="1500">1500</b><span>m·s<sup>−1</sup> : son dans l'eau liquide</span></div>
+      <div class="f-chiffre"><b>20 Hz → 20 kHz</b><span>sons audibles par l'Homme</span></div>
+      <div class="f-chiffre"><b>400 → 800 nm</b><span>lumière visible, du violet au rouge</span></div>
+    </div>
+    <div class="f-table-w"><table>
+      <thead><tr><th>Conversions qui tombent en interro</th><th>À savoir</th></tr></thead>
+      <tbody>
+        <tr><td>Préfixes</td><td>k = 10<sup>3</sup> · m (milli) = 10<sup>−3</sup> · µ (micro) = 10<sup>−6</sup> · n (nano) = 10<sup>−9</sup>. Ex. : 5,00 ms = 5,00 × 10<sup>−3</sup> s ; 1 µm = 10<sup>−6</sup> m = 10<sup>−3</sup> mm.</td></tr>
+        <tr><td>Vitesses</td><td>m·s<sup>−1</sup> × 3,6 → km·h<sup>−1</sup> ; km·h<sup>−1</sup> ÷ 3,6 → m·s<sup>−1</sup> (car 1 m·s<sup>−1</sup> = 3 600 m parcourus en une heure = 3,6 km·h<sup>−1</sup>).</td></tr>
+        <tr><td>Volumes</td><td>1 L = 1 000 mL = 1 dm<sup>3</sup> ; 1 mL = 1 cm<sup>3</sup> ; 1 m<sup>3</sup> = 1 000 L.</td></tr>
+        <tr><td>Eau liquide</td><td>ρ<sub>eau</sub> = 1 g·cm<sup>−3</sup> = 1 kg·L<sup>−1</sup> = 1 000 kg·m<sup>−3</sup>.</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="f-section saut" id="son" data-court="Ch. 1 · Le son">
+    <h2><span class="n">1</span>Émission et perception d'un son</h2>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Émission</b>Un son naît de la <strong>mise en vibration</strong> rapide d'un objet (corde de guitare, cordes vocales). La vibration est petite (µm à mm) : la <strong>caisse de résonance</strong> amplifie (et sélectionne) le son.</div>
+      <div class="f-def"><b>Propagation</b>Le son est une <strong>onde mécanique</strong> : perturbation transmise de proche en proche, <strong>sans transport de matière</strong> (les molécules oscillent autour de leur position, comme une ola dans un stade). Il faut un <strong>milieu matériel</strong> (gaz, liquide, solide) : <mark>pas de son dans le vide</mark>.</div>
+    </div>
+    <p><strong>Vitesse (célérité)</strong> : propre à chaque milieu, dépend du milieu et de sa température. Air 340 · eau 1 500 · verre 5 300 · acier 5 800 m·s<sup>−1</sup>  : le son va bien plus vite dans les liquides et les solides que dans l'air.</p>
+    <figure class="f-schema"><svg class="sv" viewBox="0 0 600 230" role="img" aria-label="Signal périodique : période et amplitude"><defs><marker id="fls" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--encre)"/></marker></defs>
+<line class="ax" x1="50" y1="120" x2="585" y2="120" marker-end="url(#fls)"/><line class="ax" x1="50" y1="210" x2="50" y2="18" marker-end="url(#fls)"/>
+<text x="560" y="140" class="petit">t (s)</text><text x="58" y="22" class="petit">tension (V)</text>
+<polyline class="c" points="50.0,110.5 51.0,107.4 52.0,104.3 53.0,101.3 54.0,98.5 55.0,95.7 56.0,93.1 57.0,90.6 58.0,88.2 59.0,85.9 60.0,83.8 61.0,81.9 62.0,80.1 63.0,78.5 64.0,77.0 65.0,75.7 66.0,74.5 67.0,73.5 68.0,72.7 69.0,72.0 70.0,71.5 71.0,71.2 72.0,71.0 73.0,70.9 74.0,71.0 75.0,71.2 76.0,71.5 77.0,71.9 78.0,72.5 79.0,73.1 80.0,73.9 81.0,74.7 82.0,75.6 83.0,76.6 84.0,77.6 85.0,78.7 86.0,79.8 87.0,80.9 88.0,82.1 89.0,83.2 90.0,84.4 91.0,85.6 92.0,86.8 93.0,87.9 94.0,89.1 95.0,90.2 96.0,91.3 97.0,92.3 98.0,93.3 99.0,94.3 100.0,95.2 101.0,96.1 102.0,96.9 103.0,97.7 104.0,98.4 105.0,99.1 106.0,99.8 107.0,100.4 108.0,101.0 109.0,101.5 110.0,102.0 111.0,102.5 112.0,103.0 113.0,103.5 114.0,104.0 115.0,104.4 116.0,104.9 117.0,105.4 118.0,105.9 119.0,106.4 120.0,107.0 121.0,107.6 122.0,108.2 123.0,108.9 124.0,109.7 125.0,110.5 126.0,111.4 127.0,112.4 128.0,113.4 129.0,114.5 130.0,115.7 131.0,116.9 132.0,118.3 133.0,119.7 134.0,121.3 135.0,122.9 136.0,124.6 137.0,126.3 138.0,128.2 139.0,130.1 140.0,132.1 141.0,134.1 142.0,136.3 143.0,138.4 144.0,140.6 145.0,142.9 146.0,145.1 147.0,147.4 148.0,149.7 149.0,152.0 150.0,154.3 151.0,156.6 152.0,158.8 153.0,161.0 154.0,163.1 155.0,165.2 156.0,167.2 157.0,169.1 158.0,170.9 159.0,172.6 160.0,174.1 161.0,175.6 162.0,176.9 163.0,178.0 164.0,179.1 165.0,179.9 166.0,180.6 167.0,181.1 168.0,181.4 169.0,181.5 170.0,181.5 171.0,181.2 172.0,180.8 173.0,180.2 174.0,179.3 175.0,178.3 176.0,177.1 177.0,175.7 178.0,174.1 179.0,172.4 180.0,170.5 181.0,168.4 182.0,166.1 183.0,163.7 184.0,161.1 185.0,158.5 186.0,155.7 187.0,152.8 188.0,149.7 189.0,146.7 190.0,143.5 191.0,140.2 192.0,137.0 193.0,133.6 194.0,130.3 195.0,127.0 196.0,123.6 197.0,120.3 198.0,117.0 199.0,113.7 200.0,110.5 201.0,107.4 202.0,104.3 203.0,101.3 204.0,98.5 205.0,95.7 206.0,93.1 207.0,90.6 208.0,88.2 209.0,85.9 210.0,83.8 211.0,81.9 212.0,80.1 213.0,78.5 214.0,77.0 215.0,75.7 216.0,74.5 217.0,73.5 218.0,72.7 219.0,72.0 220.0,71.5 221.0,71.2 222.0,71.0 223.0,70.9 224.0,71.0 225.0,71.2 226.0,71.5 227.0,71.9 228.0,72.5 229.0,73.1 230.0,73.9 231.0,74.7 232.0,75.6 233.0,76.6 234.0,77.6 235.0,78.7 236.0,79.8 237.0,80.9 238.0,82.1 239.0,83.2 240.0,84.4 241.0,85.6 242.0,86.8 243.0,87.9 244.0,89.1 245.0,90.2 246.0,91.3 247.0,92.3 248.0,93.3 249.0,94.3 250.0,95.2 251.0,96.1 252.0,96.9 253.0,97.7 254.0,98.4 255.0,99.1 256.0,99.8 257.0,100.4 258.0,101.0 259.0,101.5 260.0,102.0 261.0,102.5 262.0,103.0 263.0,103.5 264.0,104.0 265.0,104.4 266.0,104.9 267.0,105.4 268.0,105.9 269.0,106.4 270.0,107.0 271.0,107.6 272.0,108.2 273.0,108.9 274.0,109.7 275.0,110.5 276.0,111.4 277.0,112.4 278.0,113.4 279.0,114.5 280.0,115.7 281.0,116.9 282.0,118.3 283.0,119.7 284.0,121.3 285.0,122.9 286.0,124.6 287.0,126.3 288.0,128.2 289.0,130.1 290.0,132.1 291.0,134.1 292.0,136.3 293.0,138.4 294.0,140.6 295.0,142.9 296.0,145.1 297.0,147.4 298.0,149.7 299.0,152.0 300.0,154.3 301.0,156.6 302.0,158.8 303.0,161.0 304.0,163.1 305.0,165.2 306.0,167.2 307.0,169.1 308.0,170.9 309.0,172.6 310.0,174.1 311.0,175.6 312.0,176.9 313.0,178.0 314.0,179.1 315.0,179.9 316.0,180.6 317.0,181.1 318.0,181.4 319.0,181.5 320.0,181.5 321.0,181.2 322.0,180.8 323.0,180.2 324.0,179.3 325.0,178.3 326.0,177.1 327.0,175.7 328.0,174.1 329.0,172.4 330.0,170.5 331.0,168.4 332.0,166.1 333.0,163.7 334.0,161.1 335.0,158.5 336.0,155.7 337.0,152.8 338.0,149.7 339.0,146.7 340.0,143.5 341.0,140.2 342.0,137.0 343.0,133.6 344.0,130.3 345.0,127.0 346.0,123.6 347.0,120.3 348.0,117.0 349.0,113.7 350.0,110.5 351.0,107.4 352.0,104.3 353.0,101.3 354.0,98.5 355.0,95.7 356.0,93.1 357.0,90.6 358.0,88.2 359.0,85.9 360.0,83.8 361.0,81.9 362.0,80.1 363.0,78.5 364.0,77.0 365.0,75.7 366.0,74.5 367.0,73.5 368.0,72.7 369.0,72.0 370.0,71.5 371.0,71.2 372.0,71.0 373.0,70.9 374.0,71.0 375.0,71.2 376.0,71.5 377.0,71.9 378.0,72.5 379.0,73.1 380.0,73.9 381.0,74.7 382.0,75.6 383.0,76.6 384.0,77.6 385.0,78.7 386.0,79.8 387.0,80.9 388.0,82.1 389.0,83.2 390.0,84.4 391.0,85.6 392.0,86.8 393.0,87.9 394.0,89.1 395.0,90.2 396.0,91.3 397.0,92.3 398.0,93.3 399.0,94.3 400.0,95.2 401.0,96.1 402.0,96.9 403.0,97.7 404.0,98.4 405.0,99.1 406.0,99.8 407.0,100.4 408.0,101.0 409.0,101.5 410.0,102.0 411.0,102.5 412.0,103.0 413.0,103.5 414.0,104.0 415.0,104.4 416.0,104.9 417.0,105.4 418.0,105.9 419.0,106.4 420.0,107.0 421.0,107.6 422.0,108.2 423.0,108.9 424.0,109.7 425.0,110.5 426.0,111.4 427.0,112.4 428.0,113.4 429.0,114.5 430.0,115.7 431.0,116.9 432.0,118.3 433.0,119.7 434.0,121.3 435.0,122.9 436.0,124.6 437.0,126.3 438.0,128.2 439.0,130.1 440.0,132.1 441.0,134.1 442.0,136.3 443.0,138.4 444.0,140.6 445.0,142.9 446.0,145.1 447.0,147.4 448.0,149.7 449.0,152.0 450.0,154.3 451.0,156.6 452.0,158.8 453.0,161.0 454.0,163.1 455.0,165.2 456.0,167.2 457.0,169.1 458.0,170.9 459.0,172.6 460.0,174.1 461.0,175.6 462.0,176.9 463.0,178.0 464.0,179.1 465.0,179.9 466.0,180.6 467.0,181.1 468.0,181.4 469.0,181.5 470.0,181.5 471.0,181.2 472.0,180.8 473.0,180.2 474.0,179.3 475.0,178.3 476.0,177.1 477.0,175.7 478.0,174.1 479.0,172.4 480.0,170.5 481.0,168.4 482.0,166.1 483.0,163.7 484.0,161.1 485.0,158.5 486.0,155.7 487.0,152.8 488.0,149.7 489.0,146.7 490.0,143.5 491.0,140.2 492.0,137.0 493.0,133.6 494.0,130.3 495.0,127.0 496.0,123.6 497.0,120.3 498.0,117.0 499.0,113.7 500.0,110.5 501.0,107.4 502.0,104.3 503.0,101.3 504.0,98.5 505.0,95.7 506.0,93.1 507.0,90.6 508.0,88.2 509.0,85.9 510.0,83.8 511.0,81.9 512.0,80.1 513.0,78.5 514.0,77.0 515.0,75.7 516.0,74.5 517.0,73.5 518.0,72.7 519.0,72.0 520.0,71.5 521.0,71.2 522.0,71.0 523.0,70.9 524.0,71.0 525.0,71.2 526.0,71.5 527.0,71.9 528.0,72.5 529.0,73.1 530.0,73.9 531.0,74.7 532.0,75.6 533.0,76.6 534.0,77.6 535.0,78.7 536.0,79.8 537.0,80.9 538.0,82.1 539.0,83.2 540.0,84.4 541.0,85.6 542.0,86.8 543.0,87.9 544.0,89.1 545.0,90.2 546.0,91.3 547.0,92.3 548.0,93.3 549.0,94.3 550.0,95.2 551.0,96.1 552.0,96.9 553.0,97.7 554.0,98.4 555.0,99.1 556.0,99.8 557.0,100.4 558.0,101.0 559.0,101.5 560.0,102.0 561.0,102.5 562.0,103.0 563.0,103.5 564.0,104.0 565.0,104.4 566.0,104.9 567.0,105.4 568.0,105.9 569.0,106.4"/>
+<line class="tir" x1="73" y1="70.89537707527596" x2="73" y2="200"/><line class="tir" x1="223" y1="70.89537707527596" x2="223" y2="200"/>
+<line class="cote" x1="73" y1="196" x2="223" y2="196" marker-start="url(#fls)" marker-end="url(#fls)"/>
+<text x="148.0" y="190" text-anchor="middle" class="gras">T (période)</text>
+<line class="tir" x1="73" y1="70.89537707527596" x2="470" y2="70.89537707527596"/>
+<line class="cote" x1="470" y1="120" x2="470" y2="70.89537707527596" marker-start="url(#fls)" marker-end="url(#fls)"/>
+<text x="478" y="99.44768853763799" class="gras">A (amplitude)</text>
+<text x="148.0" y="62.89537707527596" text-anchor="middle" class="petit">1 motif élémentaire</text>
+</svg><figcaption>Un signal périodique : le même motif se répète à intervalles de temps réguliers.</figcaption></figure>
+    <div class="f-table-w"><table>
+      <thead><tr><th>Grandeur physique</th><th>Définition</th><th>Ce que l'oreille perçoit</th></tr></thead>
+      <tbody>
+        <tr><td><b>Période T</b> (s)</td><td>Plus petite durée au bout de laquelle le signal se répète identique à lui-même = durée d'un motif élémentaire.</td><td rowspan="2"><b>Hauteur</b> : son grave (f faible, T grande) ou aigu (f élevée, T petite). Une note = une hauteur = une fréquence.</td></tr>
+        <tr><td><b>Fréquence f</b> (Hz)</td><td>Nombre de motifs élémentaires par seconde ; f = 1 / T.</td></tr>
+        <tr><td><b>Forme</b> du signal</td><td>Allure du motif.</td><td><b>Timbre</b> : distingue deux instruments qui jouent la même note.</td></tr>
+        <tr><td><b>Amplitude</b></td><td>Écart maximal entre le signal et sa valeur d'équilibre (l'axe).</td><td><b>Intensité sonore</b> I (W·m<sup>−2</sup>) : son fort ou faible.</td></tr>
+      </tbody></table></div>
+    <figure class="f-schema"><svg class="sv" viewBox="0 0 600 120" role="img" aria-label="Domaines de fréquences"><defs><marker id="fld" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--encre)"/></marker></defs>
+<rect x="20" y="30" width="140" height="40" rx="8" style="fill:var(--papier-2);stroke:var(--trait)"/>
+<rect x="160" y="30" width="280" height="40" rx="0" style="fill:var(--c-doux);stroke:var(--c)"/>
+<rect x="440" y="30" width="140" height="40" rx="8" style="fill:var(--papier-2);stroke:var(--trait)"/>
+<text x="90" y="55" text-anchor="middle" class="gras">Infrasons</text>
+<text x="300" y="55" text-anchor="middle" class="gras">Sons audibles par l'Homme</text>
+<text x="510" y="55" text-anchor="middle" class="gras">Ultrasons</text>
+<text x="160" y="90" text-anchor="middle">20 Hz</text><text x="440" y="90" text-anchor="middle">20 000 Hz = 20 kHz</text>
+<line class="ax" x1="20" y1="108" x2="580" y2="108" marker-end="url(#fld)"/>
+<text x="22" y="22" class="petit">grave · f petite · T grande</text><text x="578" y="22" text-anchor="end" class="petit">aigu · f grande · T petite</text>
+</svg></figure>
+    <div class="f-grille deux">
+      <div class="f-retiens"><div class="f-etiquette">Intensité et niveau</div><p>L'oreille ne perçoit pas l'intensité <strong>proportionnellement</strong> : on utilise le <strong>niveau d'intensité sonore L</strong> en <strong>décibels (dB)</strong>, mesuré au <strong>sonomètre</strong>. Plus I est grande, plus L est grand. Seuil d'audibilité : 0 dB. Au programme aussi : au-delà d'environ 85 dB l'exposition prolongée abîme l'oreille, et vers 120 dB le son devient douloureux.</p></div>
+      <div class="f-methode"><div class="f-etiquette">Méthode · lire T sur un oscillogramme</div><ol class="f-etapes"><li>Compter <strong>plusieurs</strong> motifs entiers (n motifs) : plus précis.</li><li>Lire leur durée totale avec l'échelle : n T = durée.</li><li>T = durée / n, convertir en s, puis f = 1 / T.</li></ol></div>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemple rédigé</div><p>Sur l'écran, 4 motifs durent 10,0 ms. Donc 4T = 10,0 ms, soit T = 2,50 ms = 2,50 × 10<sup>−3</sup> s. Alors f = 1 / T = 1 / (2,50 × 10<sup>−3</sup>) = 400 Hz : son audible (entre 20 Hz et 20 kHz).</p></div>
+    <div class="tt"><h3>Teste-toi en 3 minutes</h3>
+    <div class="f-grille trois">
+      <div class="f-flip"><div><div class="recto">Pourquoi n'entend-on aucun son dans l'espace ?</div><div class="verso">Le son est une onde mécanique : il a besoin d'un milieu matériel. Le vide n'en est pas un.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Un ultrason a f = 40 kHz. Sa période ?</div><div class="verso">T = 1 / (40 × 10<sup>3</sup>) = 2,5 × 10<sup>−5</sup> s = 25 µs.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Même note, deux instruments : quelle grandeur est identique, laquelle diffère ?</div><div class="verso">Même fréquence (même hauteur) ; forme différente (timbre différent).</div></div></div>
+    </div></div>
+  </section>
+
+  <section class="f-section saut" id="especes" data-court="Ch. 2 · Espèces chimiques">
+    <h2><span class="n">2</span>Identification des espèces chimiques</h2>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Espèce chimique</b>Ensemble d'<strong>entités chimiques identiques</strong> (atomes, ions ou molécules). Identifiable par ses attributs : aspect, températures de changement d'état, masse volumique…</div>
+      <div class="f-def"><b>Corps pur / mélange</b>Corps pur : <strong>une seule</strong> espèce chimique. Mélange : <strong>plusieurs</strong> espèces. Mélange <strong>homogène</strong> : constituants indiscernables à l'œil nu (une seule phase) ; sinon <strong>hétérogène</strong>.</div>
+    </div>
+    <div class="f-table-w"><table>
+      <thead><tr><th>Corps pur simple : un seul type d'atome</th><th>Corps pur composé : plusieurs types d'atomes</th></tr></thead>
+      <tbody><tr><td><b>Atomique</b> si les atomes sont isolés (Fe, Ag) ; <b>moléculaire</b> si les atomes forment des molécules (O<sub>2</sub>, H<sub>2</sub>, Br<sub>2</sub>).</td><td>Ex. : eau H<sub>2</sub>O, dioxyde de carbone CO<sub>2</sub>. Air : mélange ≈ 78 % de diazote N<sub>2</sub>, 21 % de dioxygène O<sub>2</sub>, 1 % d'autres gaz (en volume).</td></tr></tbody></table></div>
+    <h3>4 façons d'identifier une espèce</h3>
+    <div class="f-grille deux">
+      <div class="f-carte"><b>① Température de changement d'état.</b> Un corps pur garde une <strong>température constante</strong> pendant son changement d'état (palier), pas un mélange. Ces températures sont caractéristiques de l'espèce.</div>
+      <div class="f-carte"><b>② Masse volumique ρ = m / V</b>, propre à chaque espèce (varie avec la température). Ou la <b>densité</b> d = ρ / ρ<sub>eau</sub>.</div>
+      <div class="f-carte"><b>③ Solubilité S</b> (g·L<sup>−1</sup>) : masse <strong>maximale</strong> d'espèce qu'on peut dissoudre dans 1 L de solution ; varie avec la température (et le solvant).</div>
+    </div>
+    <figure class="f-schema"><svg class="sv" viewBox="0 0 600 200" role="img" aria-label="Palier de température d'un corps pur"><defs><marker id="flp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--encre)"/></marker></defs>
+<line class="ax" x1="50" y1="170" x2="575" y2="170" marker-end="url(#flp)"/><line class="ax" x1="50" y1="170" x2="50" y2="15" marker-end="url(#flp)"/>
+<text x="540" y="190" class="petit">temps</text><text x="58" y="20" class="petit">θ (°C)</text>
+<polyline class="c" points="60,150 150,95 330,95 420,40"/>
+<path class="c2" d="M60 160 Q 200 120 300 100 T 540 45"/>
+<line class="tir" x1="50" y1="95" x2="150" y2="95"/><text x="44" y="99" text-anchor="end" class="gras">θ<tspan dy="4" font-size="10">fus</tspan></text>
+<text x="240" y="86" text-anchor="middle" class="gras" style="fill:var(--c)">palier : corps pur</text>
+<text x="420" y="118" class="gras" style="fill:var(--mid)">pas de palier : mélange</text>
+<text x="100" y="140" class="petit">solide</text><text x="215" y="112" class="petit">solide + liquide</text><text x="375" y="60" class="petit">liquide</text>
+</svg><figcaption>Fusion (solide → liquide), solidification, vaporisation (liquide → gaz), liquéfaction.</figcaption></figure>
+    <div class="f-table-w"><table>
+      <thead><tr><th>On cherche</th><th>Réactif / test</th><th>Résultat si positif</th></tr></thead>
+      <tbody>
+        <tr><td>Dihydrogène H<sub>2</sub></td><td>Flamme (allumette) à l'entrée du tube</td><td>Petite <b>détonation</b> caractéristique (« aboiement ») ; H<sub>2</sub> est très inflammable</td></tr>
+        <tr><td>Dioxyde de carbone CO<sub>2</sub></td><td>Eau de chaux</td><td>L'eau de chaux <b>se trouble</b></td></tr>
+        <tr><td>Ions chlorure Cl<sup>−</sup></td><td>Nitrate d'argent</td><td><b>Précipité blanc</b> de chlorure d'argent, qui noircit à la lumière</td></tr>
+        <tr><td>Eau</td><td>Sulfate de cuivre anhydre (blanc)</td><td>Il devient <b>bleu</b></td></tr>
+      </tbody></table></div>
+    <div class="f-grille deux">
+      <figure class="f-schema"><svg class="sv" viewBox="0 0 600 220" role="img" aria-label="Chromatogramme">
+<rect x="150" y="20" width="300" height="190" rx="6" style="fill:var(--papier-2);stroke:var(--doux)"/>
+<line x1="150" y1="45" x2="450" y2="45" class="tir"/><text x="458" y="49">front de l'éluant</text>
+<line x1="150" y1="180" x2="450" y2="180" style="stroke:var(--encre);stroke-width:1.2"/><text x="458" y="184">ligne de dépôt</text>
+<circle cx="220" cy="180" r="3" style="fill:var(--encre)"/><circle cx="300" cy="180" r="3" style="fill:var(--encre)"/><circle cx="380" cy="180" r="3" style="fill:var(--encre)"/>
+<ellipse cx="220" cy="80" rx="13" ry="8" style="fill:#2f7fd6;opacity:.9"/><ellipse cx="220" cy="130" rx="13" ry="8" style="fill:#e0b20f;opacity:.9"/><ellipse cx="300" cy="130" rx="13" ry="8" style="fill:#e0b20f;opacity:.9"/><ellipse cx="380" cy="80" rx="13" ry="8" style="fill:#2f7fd6;opacity:.9"/>
+<text x="220" y="202" text-anchor="middle" class="gras">M</text><text x="300" y="202" text-anchor="middle" class="gras">A</text><text x="380" y="202" text-anchor="middle" class="gras">B</text>
+<text x="20" y="80" class="petit">M : 2 taches</text><text x="20" y="96" class="petit">→ mélange</text>
+<text x="20" y="130" class="petit">même hauteur</text><text x="20" y="146" class="petit">→ même espèce</text>
+<line class="tir" x1="205" y1="130" x2="315" y2="130"/><line class="tir" x1="205" y1="80" x2="395" y2="80"/>
+</svg></figure>
+      <div class="f-methode"><div class="f-etiquette">Méthode · lire un chromatogramme (CCM)</div><ol class="f-etapes"><li>On dépose les solutions sur la ligne de dépôt ; l'<strong>éluant</strong> migre par <strong>capillarité</strong> et entraîne les espèces.</li><li><b>Verticalement</b> : plusieurs taches au-dessus d'un dépôt = plusieurs espèces = <strong>mélange</strong> ; une seule = peut-être un corps pur.</li><li><b>Horizontalement</b> : deux taches <strong>à la même hauteur</strong> = <strong>même espèce chimique</strong>.</li></ol></div>
+    </div>
+    <p><strong>Miscibilité</strong> : deux liquides sont miscibles s'ils forment un mélange homogène (eau + huile : non miscibles).</p>
+    <div class="tt"><h3>Teste-toi en 3 minutes</h3>
+    <div class="f-grille trois">
+      <div class="f-flip"><div><div class="recto">Un liquide a ρ = 1,26 g·mL<sup>−1</sup>. Coule-t-il dans l'eau ?</div><div class="verso">d = 1,26 / 1,00 = 1,26 &gt; 1 : il coule (sans unité !).</div></div></div>
+      <div class="f-flip"><div><div class="recto">O<sub>2</sub> : simple ou composé ? atomique ou moléculaire ?</div><div class="verso">Corps pur simple (un seul type d'atome), moléculaire.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Comment montrer qu'un liquide contient de l'eau ?</div><div class="verso">Sulfate de cuivre anhydre : il passe du blanc au bleu.</div></div></div>
+    </div></div>
+  </section>
+
+  <section class="f-section saut" id="solutions" data-court="Ch. 3 · Solutions">
+    <h2><span class="n">3</span>Les solutions aqueuses, un exemple de mélange</h2>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Solution</b>Mélange d'un <strong>solvant</strong> (liquide majoritaire) et d'un ou plusieurs <strong>solutés</strong> (dispersés dans le solvant). <strong>Aqueuse</strong> : le solvant est l'eau. Ex. : sucre (soluté) dans l'eau (solvant).</div>
+      <div class="f-def"><b>Saturation</b>On ne peut pas dissoudre une quantité illimitée de soluté. Au-delà de la <strong>solubilité</strong> (concentration maximale), le soluté ne se dissout plus : la solution est <strong>saturée</strong>. Dépend du soluté, du solvant et de la température.</div>
+    </div>
+    <div class="f-table-w"><table>
+      <thead><tr><th></th><th>Dissolution</th><th>Dilution</th></tr></thead>
+      <tbody>
+        <tr><td>Principe</td><td>Disperser un soluté (souvent solide) dans un solvant : on <b>crée</b> une solution.</td><td>Ajouter du solvant à une solution existante : on <b>diminue</b> sa concentration <b>sans changer la masse de soluté</b>.</td></tr>
+        <tr><td>Astuce</td><td>Agiter et chauffer accélèrent la dissolution.</td><td>Solution <b>mère</b> (départ) → solution <b>fille</b>, moins concentrée.</td></tr>
+        <tr><td>Verrerie</td><td>Coupelle + balance, entonnoir, <b>fiole jaugée</b>.</td><td><b>Pipette jaugée</b> + propipette (jamais à la bouche), <b>fiole jaugée</b>.</td></tr>
+        <tr><td>Précision</td><td colspan="2">Volumes précis : <b>pipette jaugée</b> (prélever), <b>fiole jaugée</b> (préparer). Peu précis : bécher, erlenmeyer, <b>éprouvette graduée</b>. Pipette graduée : moins précise que la jaugée.</td></tr>
+      </tbody></table></div>
+    <div class="f-piege"><div class="f-etiquette">Piège classique</div><p><strong>γ = m<sub>s</sub> / V ≠ ρ = m / V</strong>. La concentration en masse divise la masse <strong>de soluté</strong> par le volume <strong>de solution</strong> ; la masse volumique divise la masse <strong>de la solution entière</strong> par son volume. Une eau sucrée a γ<sub>sucre</sub> = 20 g·L<sup>−1</sup> mais ρ ≈ 1 000 g·L<sup>−1</sup>.</p></div>
+    <div class="f-methode"><div class="f-etiquette">Méthode · préparer une solution fille par dilution</div><ol class="f-etapes"><li>Calculer V<sub>mère</sub> : V<sub>m</sub> = γ<sub>f</sub> × V<sub>f</sub> / γ<sub>m</sub> (ou V<sub>m</sub> = V<sub>f</sub> / F).</li><li>Verser un peu de solution mère dans un bécher ; prélever V<sub>m</sub> à la <strong>pipette jaugée</strong> munie d'une propipette.</li><li>Verser dans la <strong>fiole jaugée</strong> de volume V<sub>f</sub>, compléter à l'eau distillée aux ¾, boucher, agiter.</li><li>Compléter <strong>jusqu'au trait de jauge</strong> (bas du ménisque), boucher, agiter pour homogénéiser.</li></ol></div>
+    <div class="f-exemple"><div class="f-etiquette">Exemple rédigé</div><p>On veut V<sub>f</sub> = 100,0 mL de solution à γ<sub>f</sub> = 2,0 g·L<sup>−1</sup> à partir d'une mère à γ<sub>m</sub> = 20 g·L<sup>−1</sup>. F = γ<sub>m</sub> / γ<sub>f</sub> = 20 / 2,0 = 10. Donc V<sub>m</sub> = V<sub>f</sub> / F = 100,0 / 10 = 10,0 mL : pipette jaugée de 10,0 mL et fiole jaugée de 100,0 mL.</p></div>
+    <h3>Dosage par étalonnage</h3>
+    <div class="f-grille deux">
+      <div><p>Doser par étalonnage, c'est <strong>déterminer la concentration en masse</strong> d'une solution S en comparant une de ses caractéristiques (couleur, masse volumique, absorbance) à celle de <strong>solutions étalons</strong> (de concentrations connues).</p><p><b>Échelle de teinte</b> : on encadre la couleur de S entre deux étalons → encadrement de γ.<br><b>Courbe d'étalonnage</b> : on trace la grandeur mesurée en fonction de γ des étalons, puis on lit γ de S.</p></div>
+      <figure class="f-schema"><svg class="sv" viewBox="0 0 600 210" role="img" aria-label="Courbe d'étalonnage"><defs><marker id="fle" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--encre)"/></marker></defs>
+<line class="ax" x1="60" y1="175" x2="580" y2="175" marker-end="url(#fle)"/><line class="ax" x1="60" y1="175" x2="60" y2="18" marker-end="url(#fle)"/>
+<text x="470" y="200" class="petit">γ (g·L⁻¹) des étalons</text><text x="68" y="22" class="petit">grandeur mesurée (ex. absorbance A)</text>
+<line class="c" x1="60" y1="175" x2="547.5999999999999" y2="26.599999999999994"/><circle cx="60" cy="175" r="4.5" class="cf"/><circle cx="152" cy="145.6" r="4.5" class="cf"/><circle cx="244" cy="120.4" r="4.5" class="cf"/><circle cx="336" cy="89.60000000000001" r="4.5" class="cf"/><circle cx="428" cy="63.0" r="4.5" class="cf"/><circle cx="520" cy="35.0" r="4.5" class="cf"/>
+<line class="tir" x1="60" y1="105.0" x2="290.0" y2="105.0" style="stroke:var(--mid);stroke-width:2"/>
+<line class="tir" x1="290.0" y1="105.0" x2="290.0" y2="175" style="stroke:var(--mid);stroke-width:2"/>
+<circle cx="290.0" cy="105.0" r="6" class="mf"/>
+<text x="66" y="97.0" class="gras" style="fill:var(--mid)">① A mesurée pour S</text>
+<text x="298.0" y="168" class="gras" style="fill:var(--mid)">② on lit γ de S</text>
+</svg></figure>
+    </div>
+    <div class="tt"><h3>Teste-toi en 3 minutes</h3>
+    <div class="f-grille trois">
+      <div class="f-flip"><div><div class="recto">5,0 g de sel dans 250 mL de solution : γ ?</div><div class="verso">γ = 5,0 / 0,250 = 20 g·L<sup>−1</sup> (V en litres !).</div></div></div>
+      <div class="f-flip"><div><div class="recto">Pipette de 5,0 mL et fiole de 50,0 mL : F ?</div><div class="verso">F = 50,0 / 5,0 = 10 : la fille est 10 fois moins concentrée.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Quelle verrerie pour un volume <i>précis</i> ?</div><div class="verso">Pipette jaugée (prélever), fiole jaugée (préparer). Pas l'éprouvette ni le bécher.</div></div></div>
+    </div></div>
+  </section>
+
+  <section class="f-section saut" id="lumiere" data-court="Ch. 4 · Lumière">
+    <h2><span class="n">4</span>Analyse spectrale des ondes lumineuses</h2>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Onde électromagnétique</b>La lumière, contrairement au son, <strong>se propage dans le vide</strong>. Dans le vide et l'air : <strong>c = 3,00 × 10<sup>8</sup> m·s<sup>−1</sup></strong>, environ 10<sup>6</sup> fois plus vite que le son (c / v<sub>son</sub> ≈ 8,8 × 10<sup>5</sup>) ou qu'un avion de ligne (c / v<sub>avion</sub> = 1,2 × 10<sup>6</sup>).</div>
+      <div class="f-def"><b>Radiation monochromatique</b>Une seule couleur, caractérisée par sa <strong>longueur d'onde λ</strong> (lambda), en nm, la même dans le vide et dans l'air. La lumière blanche est <strong>polychromatique</strong> : radiations de 400 à 800 nm environ.</div>
+    </div>
+    <figure class="f-schema"><svg class="sv" viewBox="0 0 600 120" role="img" aria-label="Spectre continu de la lumière blanche">
+<defs><linearGradient id="arc"><stop offset="0" stop-color="#000"/><stop offset="0.000" stop-color="#8200b4"/><stop offset="0.050" stop-color="#6900ff"/><stop offset="0.100" stop-color="#0000ff"/><stop offset="0.150" stop-color="#007aff"/><stop offset="0.200" stop-color="#00d5ff"/><stop offset="0.250" stop-color="#00ff92"/><stop offset="0.300" stop-color="#35ff00"/><stop offset="0.350" stop-color="#81ff00"/><stop offset="0.400" stop-color="#c2ff00"/><stop offset="0.450" stop-color="#ffff00"/><stop offset="0.500" stop-color="#ffbe00"/><stop offset="0.550" stop-color="#ff7600"/><stop offset="0.600" stop-color="#ff2000"/><stop offset="0.650" stop-color="#ff0000"/><stop offset="0.700" stop-color="#ff0000"/><stop offset="0.750" stop-color="#ff0000"/><stop offset="0.800" stop-color="#da0000"/><stop offset="0.850" stop-color="#b40000"/><stop offset="0.900" stop-color="#8c0000"/><stop offset="0.950" stop-color="#610000"/><stop offset="1.000" stop-color="#610000"/></linearGradient></defs>
+<rect x="80" y="30" width="440" height="50" style="fill:url(#arc)"/><line x1="80.0" y1="80" x2="80.0" y2="86" class="ax"/><text x="80.0" y="101" text-anchor="middle" class="petit">400</text><line x1="190.0" y1="80" x2="190.0" y2="86" class="ax"/><text x="190.0" y="101" text-anchor="middle" class="petit">500</text><line x1="300.0" y1="80" x2="300.0" y2="86" class="ax"/><text x="300.0" y="101" text-anchor="middle" class="petit">600</text><line x1="410.0" y1="80" x2="410.0" y2="86" class="ax"/><text x="410.0" y="101" text-anchor="middle" class="petit">700</text><line x1="520.0" y1="80" x2="520.0" y2="86" class="ax"/><text x="520.0" y="101" text-anchor="middle" class="petit">800</text>
+<text x="70" y="60" text-anchor="end" class="gras">UV</text><text x="530" y="60" class="gras">IR</text>
+<text x="300" y="20" text-anchor="middle" class="petit">visible : λ ≈ 400 nm (violet) → 800 nm (rouge)</text>
+<text x="300" y="116" text-anchor="middle" class="petit">λ en nm dans le vide ou l'air</text>
+</svg><figcaption>Lumière blanche dispersée par un prisme ou un réseau : spectre <strong>continu</strong> (aucune couleur ne manque).</figcaption></figure>
+    <div class="f-grille deux">
+      <div><h3 style="margin-top:4px">Corps chaud : spectre continu</h3><p>Un corps chaud émet de la lumière (filament de lampe, braises, métal chauffé au rouge, Soleil et étoiles). Quand sa <strong>température de surface augmente</strong> :</p><ul><li>le spectre est <strong>plus lumineux</strong> (intensité ↑) ;</li><li>il <strong>s'enrichit vers le violet</strong> : λ<sub>max</sub> (radiation la plus intense) <strong>diminue</strong>.</li></ul><p>Étoile rouge = relativement froide ; étoile bleue = très chaude.</p></div>
+      <figure class="f-schema"><svg class="sv" viewBox="0 0 600 205" role="img" aria-label="Spectre d'un corps chaud selon la température"><defs><marker id="flc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--encre)"/></marker></defs><rect x="110.0" y="20" width="100.0" height="155" style="fill:var(--c-doux)"/><text x="214.0" y="34" class="petit">← visible</text>
+<line class="ax" x1="60" y1="175" x2="585" y2="175" marker-end="url(#flc)"/><line class="ax" x1="60" y1="175" x2="60" y2="15" marker-end="url(#flc)"/>
+<text x="545" y="195" class="petit">λ (nm)</text><text x="68" y="18" class="petit">intensité</text>
+<polyline class="c2" points="60.0,175.0 62.5,174.9 65.0,174.9 67.5,174.8 70.0,174.8 72.5,174.6 75.0,174.5 77.5,174.3 80.0,174.0 82.5,173.7 85.0,173.4 87.5,172.9 90.0,172.5 92.5,172.0 95.0,171.4 97.5,170.8 100.0,170.1 102.5,169.4 105.0,168.7 107.5,168.0 110.0,167.2 112.5,166.4 115.0,165.6 117.5,164.8 120.0,164.0 122.5,163.2 125.0,162.5 127.5,161.7 130.0,161.0 132.5,160.2 135.0,159.5 137.5,158.9 140.0,158.2 142.5,157.6 145.0,157.1 147.5,156.5 150.0,156.0 152.5,155.6 155.0,155.1 157.5,154.7 160.0,154.4 162.5,154.0 165.0,153.7 167.5,153.5 170.0,153.2 172.5,153.0 175.0,152.9 177.5,152.7 180.0,152.6 182.5,152.5 185.0,152.4 187.5,152.4 190.0,152.4 192.5,152.4 195.0,152.4 197.5,152.4 200.0,152.5 202.5,152.6 205.0,152.7 207.5,152.8 210.0,152.9 212.5,153.0 215.0,153.2 217.5,153.3 220.0,153.5 222.5,153.7 225.0,153.8 227.5,154.0 230.0,154.2 232.5,154.4 235.0,154.6 237.5,154.8 240.0,155.1 242.5,155.3 245.0,155.5 247.5,155.7 250.0,156.0 252.5,156.2 255.0,156.4 257.5,156.7 260.0,156.9 262.5,157.1 265.0,157.4 267.5,157.6 270.0,157.8 272.5,158.1 275.0,158.3 277.5,158.5 280.0,158.8 282.5,159.0 285.0,159.2 287.5,159.5 290.0,159.7 292.5,159.9 295.0,160.1 297.5,160.4 300.0,160.6 302.5,160.8 305.0,161.0 307.5,161.2 310.0,161.4 312.5,161.6 315.0,161.8 317.5,162.1 320.0,162.2 322.5,162.4 325.0,162.6 327.5,162.8 330.0,163.0 332.5,163.2 335.0,163.4 337.5,163.6 340.0,163.8 342.5,163.9 345.0,164.1 347.5,164.3 350.0,164.4 352.5,164.6 355.0,164.8 357.5,164.9 360.0,165.1 362.5,165.2 365.0,165.4 367.5,165.6 370.0,165.7 372.5,165.8 375.0,166.0 377.5,166.1 380.0,166.3 382.5,166.4 385.0,166.5 387.5,166.7 390.0,166.8 392.5,166.9 395.0,167.1 397.5,167.2 400.0,167.3 402.5,167.4 405.0,167.5 407.5,167.7 410.0,167.8 412.5,167.9 415.0,168.0 417.5,168.1 420.0,168.2 422.5,168.3 425.0,168.4 427.5,168.5 430.0,168.6 432.5,168.7 435.0,168.8 437.5,168.9 440.0,169.0 442.5,169.1 445.0,169.2 447.5,169.3 450.0,169.3 452.5,169.4 455.0,169.5 457.5,169.6 460.0,169.7 462.5,169.7 465.0,169.8 467.5,169.9 470.0,170.0 472.5,170.0 475.0,170.1 477.5,170.2 480.0,170.3 482.5,170.3 485.0,170.4 487.5,170.5 490.0,170.5 492.5,170.6 495.0,170.7 497.5,170.7 500.0,170.8 502.5,170.8 505.0,170.9 507.5,171.0 510.0,171.0 512.5,171.1 515.0,171.1 517.5,171.2 520.0,171.2 522.5,171.3 525.0,171.3 527.5,171.4 530.0,171.4 532.5,171.5 535.0,171.5 537.5,171.6 540.0,171.6 542.5,171.7 545.0,171.7 547.5,171.8 550.0,171.8 552.5,171.9 555.0,171.9 557.5,171.9 560.0,172.0"/><line class="tir" x1="191.1" y1="175" x2="191.1" y2="152.4"/><polyline class="c" points="60.0,166.8 62.5,163.3 65.0,159.2 67.5,154.3 70.0,148.8 72.5,142.7 75.0,136.2 77.5,129.2 80.0,122.0 82.5,114.6 85.0,107.2 87.5,99.9 90.0,92.7 92.5,85.7 95.0,79.0 97.5,72.7 100.0,66.8 102.5,61.3 105.0,56.3 107.5,51.7 110.0,47.6 112.5,44.0 115.0,40.8 117.5,38.1 120.0,35.8 122.5,33.9 125.0,32.4 127.5,31.3 130.0,30.6 132.5,30.1 135.0,30.0 137.5,30.1 140.0,30.5 142.5,31.2 145.0,32.0 147.5,33.1 150.0,34.3 152.5,35.7 155.0,37.2 157.5,38.8 160.0,40.6 162.5,42.4 165.0,44.3 167.5,46.3 170.0,48.3 172.5,50.4 175.0,52.5 177.5,54.7 180.0,56.8 182.5,59.0 185.0,61.2 187.5,63.4 190.0,65.6 192.5,67.8 195.0,70.0 197.5,72.1 200.0,74.3 202.5,76.4 205.0,78.5 207.5,80.5 210.0,82.6 212.5,84.6 215.0,86.6 217.5,88.5 220.0,90.4 222.5,92.3 225.0,94.2 227.5,96.0 230.0,97.7 232.5,99.5 235.0,101.2 237.5,102.9 240.0,104.5 242.5,106.1 245.0,107.7 247.5,109.2 250.0,110.7 252.5,112.1 255.0,113.6 257.5,115.0 260.0,116.3 262.5,117.7 265.0,118.9 267.5,120.2 270.0,121.5 272.5,122.7 275.0,123.8 277.5,125.0 280.0,126.1 282.5,127.2 285.0,128.3 287.5,129.3 290.0,130.3 292.5,131.3 295.0,132.3 297.5,133.2 300.0,134.1 302.5,135.0 305.0,135.9 307.5,136.8 310.0,137.6 312.5,138.4 315.0,139.2 317.5,140.0 320.0,140.7 322.5,141.5 325.0,142.2 327.5,142.9 330.0,143.5 332.5,144.2 335.0,144.9 337.5,145.5 340.0,146.1 342.5,146.7 345.0,147.3 347.5,147.9 350.0,148.4 352.5,149.0 355.0,149.5 357.5,150.0 360.0,150.5 362.5,151.0 365.0,151.5 367.5,152.0 370.0,152.4 372.5,152.9 375.0,153.3 377.5,153.8 380.0,154.2 382.5,154.6 385.0,155.0 387.5,155.4 390.0,155.8 392.5,156.1 395.0,156.5 397.5,156.8 400.0,157.2 402.5,157.5 405.0,157.9 407.5,158.2 410.0,158.5 412.5,158.8 415.0,159.1 417.5,159.4 420.0,159.7 422.5,160.0 425.0,160.3 427.5,160.5 430.0,160.8 432.5,161.0 435.0,161.3 437.5,161.5 440.0,161.8 442.5,162.0 445.0,162.3 447.5,162.5 450.0,162.7 452.5,162.9 455.0,163.1 457.5,163.3 460.0,163.5 462.5,163.7 465.0,163.9 467.5,164.1 470.0,164.3 472.5,164.5 475.0,164.7 477.5,164.8 480.0,165.0 482.5,165.2 485.0,165.4 487.5,165.5 490.0,165.7 492.5,165.8 495.0,166.0 497.5,166.1 500.0,166.3 502.5,166.4 505.0,166.6 507.5,166.7 510.0,166.8 512.5,167.0 515.0,167.1 517.5,167.2 520.0,167.3 522.5,167.5 525.0,167.6 527.5,167.7 530.0,167.8 532.5,167.9 535.0,168.0 537.5,168.1 540.0,168.2 542.5,168.4 545.0,168.5 547.5,168.6 550.0,168.7 552.5,168.8 555.0,168.8 557.5,168.9 560.0,169.0"/><line class="tir" x1="134.9" y1="175" x2="134.9" y2="30.0"/>
+<text x="247.5" y="60" class="gras" style="fill:var(--c)">T plus élevée</text>
+<text x="235.0" y="128" class="gras" style="fill:var(--mid)">T plus basse</text>
+<text x="135.0" y="195" text-anchor="middle" class="petit">λmax</text><text x="191.25" y="195" text-anchor="middle" class="petit">λmax</text>
+</svg></figure>
+    </div>
+    <h3>Spectres de raies</h3>
+    <p>Une entité chimique <strong>excitée</strong> émet un spectre <strong>discontinu</strong> : spectre de <strong>raies d'émission</strong>. Traversée par la lumière blanche, la même entité non excitée <strong>absorbe les mêmes radiations</strong> : raies noires d'absorption. Ces raies sont <strong>caractéristiques</strong> de l'espèce, comme une empreinte digitale. On les observe au <strong>spectroscope</strong> ou en graphique (intensité en fonction de λ).</p>
+    <figure class="f-schema"><svg class="sv" viewBox="0 0 600 172" role="img" aria-label="Spectres de raies de l'hydrogène">
+<defs><linearGradient id="arc2"><stop offset="0.000" stop-color="#8200b4"/><stop offset="0.050" stop-color="#6900ff"/><stop offset="0.100" stop-color="#0000ff"/><stop offset="0.150" stop-color="#007aff"/><stop offset="0.200" stop-color="#00d5ff"/><stop offset="0.250" stop-color="#00ff92"/><stop offset="0.300" stop-color="#35ff00"/><stop offset="0.350" stop-color="#81ff00"/><stop offset="0.400" stop-color="#c2ff00"/><stop offset="0.450" stop-color="#ffff00"/><stop offset="0.500" stop-color="#ffbe00"/><stop offset="0.550" stop-color="#ff7600"/><stop offset="0.600" stop-color="#ff2000"/><stop offset="0.650" stop-color="#ff0000"/><stop offset="0.700" stop-color="#ff0000"/><stop offset="0.750" stop-color="#ff0000"/><stop offset="0.800" stop-color="#da0000"/><stop offset="0.850" stop-color="#b40000"/><stop offset="0.900" stop-color="#8c0000"/><stop offset="0.950" stop-color="#610000"/><stop offset="1.000" stop-color="#610000"/></linearGradient></defs>
+<rect x="130" y="30" width="440" height="40" style="fill:#000"/><rect x="139.0" y="30" width="4" height="40" style="fill:#7d00da"/><rect x="165.4" y="30" width="4" height="40" style="fill:#2800ff"/><rect x="222.6" y="30" width="4" height="40" style="fill:#00eeff"/><rect x="409.6" y="30" width="4" height="40" style="fill:#ff0000"/>
+<rect x="130" y="95" width="440" height="40" style="fill:url(#arc2)"/><rect x="139.0" y="95" width="4" height="40" style="fill:#000"/><rect x="165.4" y="95" width="4" height="40" style="fill:#000"/><rect x="222.6" y="95" width="4" height="40" style="fill:#000"/><rect x="409.6" y="95" width="4" height="40" style="fill:#000"/><text x="141.0" y="164" text-anchor="middle" class="petit">410</text><text x="167.4" y="152" text-anchor="middle" class="petit">434</text><text x="224.6" y="164" text-anchor="middle" class="petit">486</text><text x="411.6" y="152" text-anchor="middle" class="petit">656</text>
+<text x="122" y="56" text-anchor="end" class="gras">émission</text><text x="122" y="121" text-anchor="end" class="gras">absorption</text>
+<text x="350" y="20" text-anchor="middle" class="petit">hydrogène : mêmes λ (nm) en émission et en absorption</text>
+</svg></figure>
+    <div class="f-methode"><div class="f-etiquette">Méthode · identifier un élément avec un spectre de raies</div><ol class="f-etapes"><li>Relever les λ des raies du spectre inconnu (échelle ou pics du graphique).</li><li>Les comparer aux raies de référence : il faut retrouver <strong>toutes</strong> les raies de l'élément, aux mêmes λ.</li><li>Conclure par une phrase : « Les raies à … nm correspondent à celles de … : l'élément … est présent. »</li></ol></div>
+    <div class="tt"><h3>Teste-toi en 3 minutes</h3>
+    <div class="f-grille trois">
+      <div class="f-flip"><div><div class="recto">Lumière du Soleil → Terre : 1,50 × 10<sup>11</sup> m. Durée ?</div><div class="verso">Δt = d / c = 1,50 × 10<sup>11</sup> / 3,00 × 10<sup>8</sup> = 500 s ≈ 8 min 20 s.</div></div></div>
+      <div class="f-flip"><div><div class="recto">λ = 950 nm : visible ?</div><div class="verso">Non : &gt; 800 nm, c'est de l'infrarouge.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Étoile A : λ<sub>max</sub> = 450 nm ; étoile B : 700 nm. La plus chaude ?</div><div class="verso">A : plus λ<sub>max</sub> est petite, plus la température est élevée.</div></div></div>
+    </div></div>
+  </section>
+
+  <section class="f-section saut" id="outils" data-court="Méthode et pièges">
+    <h2><span class="n">5</span>Boîte à outils : rédiger, mesurer, éviter les pièges</h2>
+    <div class="f-grille deux">
+      <div class="f-methode"><div class="f-etiquette">Méthode · un calcul qui rapporte tous les points</div><ol class="f-etapes"><li><b>Je nomme</b> : « Soit f la fréquence et T la période. »</li><li><b>Formule littérale</b> d'abord, isolée : T = 1 / f.</li><li><b>Unités SI</b> avant de remplacer (ms → s, mL → L).</li><li><b>Application numérique</b>, puis résultat avec <b>unité</b> et bon nombre de <b>chiffres significatifs</b> (autant que la donnée la moins précise).</li><li><b>Phrase de conclusion</b> qui répond à la question.</li></ol></div>
+      <div class="f-methode"><div class="f-etiquette">Méthode · mesure et incertitudes</div><ol class="f-etapes"><li>Plusieurs groupes mesurent la même grandeur : les valeurs varient à cause de la <strong>mesure</strong> (déclenchement, lecture, appareil).</li><li>Meilleure estimation : la <strong>moyenne</strong> x̄ ; dispersion : l'<strong>écart-type</strong> s (calculatrice).</li><li>Incertitude-type : <strong>u(x̄) = s / √N</strong> (N mesures).</li><li>Écrire : v = (342 ± 24) m·s<sup>−1</sup> ; comparer à la valeur de référence (340 m·s<sup>−1</sup> est dans l'intervalle : résultat cohérent).</li></ol></div>
+    </div>
+    <div class="f-question"><div class="f-etiquette">Les bonnes questions à te poser</div><ul>
+      <li>Quelle grandeur cherche-t-on, avec quelle <strong>unité</strong> ? Mes données sont-elles dans les bonnes unités ?</li>
+      <li>Le son ou la lumière fait-il un <strong>aller-retour</strong> (écho, sonar) ? Alors d = v × Δt / 2.</li>
+      <li>Ce volume est-il celui du <strong>soluté</strong>, du <strong>solvant</strong> ou de la <strong>solution</strong> ? (γ utilise celui de la solution.)</li>
+      <li>Mon résultat est-il <strong>vraisemblable</strong> ? (Un son audible a 20 Hz &lt; f &lt; 20 kHz ; F &gt; 1 ; un λ visible entre 400 et 800 nm.)</li>
+    </ul></div>
+    <div class="f-piege"><div class="f-etiquette">À corriger dans tes notes</div><ul class="corr-notes">
+      <li><b>Ex. 5 p. 262</b> : T = 8,33 × 10<sup>−3</sup> s = <strong>8,33 ms</strong>, pas « 8,00 ms » dans ta conclusion.</li>
+      <li><b>Ex. 13 p. 263</b> : 3T = 15,0 <strong>ms</strong> et T = 5,00 <strong>ms</strong> (millisecondes, une durée), pas « m/s » (une vitesse). f = 200 Hz reste juste.</li>
+      <li><b>Intensité sonore</b> : I en <strong>W·m<sup>−2</sup></strong> (watt par mètre carré), pas W·m<sup>−1</sup>.</li>
+      <li><b>Activité vitesse du son, question a</b> : si les valeurs varient d'un groupe à l'autre (280 à 424 m/s), ce n'est pas le vent qui ralentit le son : c'est la <strong>variabilité de la mesure</strong>, d'où la moyenne et l'incertitude. Écris u(v̄) = 24 m·s<sup>−1</sup>, avec l'unité.</li>
+      <li><b>Amplitude et intensité</b> : retiens « amplitude plus grande → son plus intense, mais l'oreille ne le perçoit pas proportionnellement (d'où les dB) ». La phrase « amplitude ×2 → intensité ×2 » est approximative (en réalité ×4) : ne calcule pas avec.</li>
+      <li><b>Ex. 23 p. 51</b> : « V<sub>eau</sub> = 5,2 × 10<sup>8</sup> » sans unité : c'est <strong>5,2 × 10<sup>8</sup> L</strong>.</li>
+      <li><b>Polycopié du chapitre 2</b> : les trous ne sont pas remplis. Les réponses attendues sont dans la partie 2 ; vérifie la formulation exacte du professeur avec un camarade.</li>
+      <li><b>Domaine visible</b> : la figure du polycopié s'arrête à 700 nm, mais le cours retient <strong>400 à 800 nm</strong>.</li>
+    </ul></div>
+  </section>
+  <p class="f-fin">Fin de la fiche · Révisions Marcus · Physique-chimie seconde</p>
+</main>
+</body>
+</html>

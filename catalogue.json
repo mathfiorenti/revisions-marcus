@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-14-5",
+  "version": "2026-11-26-3",
   "matieres": [
     {
       "id": "histoire",
@@ -211,7 +211,40 @@
       "couleur": "#c25425",
       "couleurNuit": "#f08c5e",
       "pictogramme": "fiole",
-      "chapitres": []
+      "chapitres": [
+        {
+          "id": "pc-interro-son-chimie-lumiere",
+          "titre": "Interro · Son, espèces chimiques, solutions, lumière",
+          "sousTitre": "Chapitres 1 à 4",
+          "ajoute": "2026-11-26",
+          "ressources": [
+            {
+              "id": "pc-interro-fiche",
+              "type": "fiche",
+              "titre": "Fiche de révision",
+              "detail": "6 pages · formulaire, schémas, pièges de tes notes",
+              "fichier": "contenus/physique-chimie/pc-interro-son-chimie-lumiere-fiche.html",
+              "pdf": "contenus/physique-chimie/pc-interro-son-chimie-lumiere-fiche-imprimable.pdf"
+            },
+            {
+              "id": "pc-interro-qcm",
+              "type": "quiz",
+              "titre": "QCM des 4 chapitres",
+              "detail": "47 questions expliquées · par chapitre, express, refaire mes erreurs",
+              "fichier": "contenus/physique-chimie/pc-interro-son-chimie-lumiere-qcm.html",
+              "pdf": "contenus/physique-chimie/pc-interro-son-chimie-lumiere-qcm-imprimable.pdf"
+            },
+            {
+              "id": "pc-interro-exercices",
+              "type": "entrainement",
+              "titre": "Exercices types",
+              "detail": "12 exercices dont 2 exigeants · corrections à déplier",
+              "fichier": "contenus/physique-chimie/pc-interro-son-chimie-lumiere-exercices.html",
+              "pdf": "contenus/physique-chimie/pc-interro-son-chimie-lumiere-exercices-imprimable.pdf"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "svt",
