@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maths · Fiche par cœur — DST du 4 décembre</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../commun/maths.css">
+<script src="../commun/fiche.js" defer></script>
+<style>
+.tombe{display:grid;gap:10px;grid-template-columns:1fr;margin:14px 0}
+@media (min-width:640px){.tombe{grid-template-columns:repeat(3,1fr)}}
+.tombe > div{padding:14px 16px;border-radius:18px;background:var(--papier);border:1px solid var(--trait);position:relative;overflow:hidden}
+.tombe > div::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.tombe .poids{font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--c)}
+.tombe h3{margin:4px 0 6px;font-size:1.15rem}
+.tombe ul{margin:0;padding-left:1.1em;font-size:.94rem}
+.tombe .gros{border:2px solid var(--c)}
+.def-courte{margin:10px 0;padding:12px 16px;border-radius:16px;background:var(--papier);border:1px solid var(--trait);border-left:5px solid var(--c)}
+.def-courte b:first-child{display:block;font-size:.76rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--c);margin-bottom:3px}
+.def-courte p{margin:0}
+.demos{display:grid;gap:10px;grid-template-columns:1fr}
+@media (min-width:640px){.demos{grid-template-columns:1fr 1fr}}
+.demos .demo{margin:0}
+.demos .demo h4{margin:0 0 4px;font-family:var(--titre);font-weight:400;font-size:1.08rem}
+.ens td:first-child{font-weight:800;white-space:nowrap}
+.phrase{margin:8px 0;padding:10px 14px;border-radius:14px;background:var(--c-doux);font-style:italic}
+.phrase b{font-style:normal}
+.fil{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0}
+.fil span{min-width:44px;padding:6px 6px;border-radius:10px;background:var(--papier-2);border:1px solid var(--trait);text-align:center;font-variant-numeric:tabular-nums;font-size:.9rem}
+.fil span b{display:block;color:var(--c);font-size:.78rem}
+@media print{
+  .tombe{grid-template-columns:repeat(3,1fr);gap:6px}.tombe > div{padding:8px 10px;break-inside:avoid}
+  .demos{grid-template-columns:1fr 1fr;gap:6px}
+  .def-courte{padding:6px 10px;margin:5px 0;break-inside:avoid}
+  .phrase{padding:5px 10px}
+  .f-flip{display:none}
+  .teste-impr{display:block!important}
+}
+.teste-impr{display:none}
+</style>
+</head>
+<body data-matiere="maths">
+<main class="f-page">
+  <header class="f-hero">
+    <div class="f-sur">Maths · Seconde · DST du vendredi 4 décembre</div>
+    <h1>Fiche par cœur</h1>
+    <p class="f-sous">Seulement ce que tu dois savoir réciter ou refaire sans réfléchir. Les explications et les exemples sont dans le cours complet.</p>
+    <div class="f-chips"><span class="f-chip">Définitions mot pour mot</span><span class="f-chip">Propriétés et conditions</span><span class="f-chip">Squelettes des démonstrations</span><span class="f-chip">Teste-toi</span></div>
+  </header>
+
+  <section class="f-section" id="dst" data-court="Le DST">
+    <h2><span class="n">0</span>Ce qui tombe vendredi</h2>
+    <p>D'après ton prof : « apprendre le cours, revoir les démonstrations » et refaire les exercices 1 à 12 sur les racines carrées.</p>
+    <div class="tombe">
+      <div class="gros"><span class="poids">Plusieurs exercices</span><h3>Racines carrées</h3><ul><li>Définition, propriétés</li><li>Démonstrations</li><li>Calculs des exos 1 à 12</li></ul></div>
+      <div><span class="poids">Probablement 1 exercice</span><h3>Séquence 1</h3><ul><li>Développer</li><li>Factoriser</li><li>Puissances</li></ul></div>
+      <div><span class="poids">Probablement 1 exercice</span><h3>Séquence 2</h3><ul><li>Ensembles de nombres</li><li>Intervalles</li><li>\(\subset\), \(\cap\), \(\cup\)</li></ul></div>
+    </div>
+  </section>
+
+  <section class="f-section" id="rac" data-court="Racines carrées">
+    <h2><span class="n">1</span>Racines carrées</h2>
+    <div class="def-courte"><b>Définition</b><p>Soit \(a\) un nombre réel positif. La racine carrée de \(a\), notée \(\sqrt{a}\), est l'unique nombre réel positif dont le carré vaut \(a\).</p></div>
+    <div class="cartes">
+      <div class="carte-f"><h4>Signe et carré</h4>\[\sqrt{a}\geq0\qquad\left(\sqrt{a}\right)^2=a\]<span class="cond">a ≥ 0</span></div>
+      <div class="carte-f"><h4>Racine d'un carré</h4>\[\sqrt{a^2}=\begin{cases}a&\text{si }a\geq0\\-a&\text{si }a<0\end{cases}\]<span class="cond">a réel quelconque</span></div>
+      <div class="carte-f"><h4>Propriété 1 · Produit</h4>\[\sqrt{a\times b}=\sqrt{a}\times\sqrt{b}\]<span class="cond">a ≥ 0 et b ≥ 0</span></div>
+      <div class="carte-f"><h4>Propriété 2 · Quotient</h4>\[\sqrt{\frac{a}{b}}=\frac{\sqrt{a}}{\sqrt{b}}\]<span class="cond">a ≥ 0 et b &gt; 0</span></div>
+      <div class="carte-f"><h4>Propriété 3 · Somme</h4>\[\sqrt{a+b}<\sqrt{a}+\sqrt{b}\]<span class="cond">a &gt; 0 et b &gt; 0</span></div>
+      <div class="carte-f"><h4>Attention · pas de règle</h4>\[\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}\qquad\sqrt{a-b}\neq\sqrt{a}-\sqrt{b}\]<p>Contre-exemple : \(\sqrt{36+64}=10\) mais \(\sqrt{36}+\sqrt{64}=14\).</p></div>
+    </div>
+    <p>À connaître aussi : \(\sqrt{0}=0\), \(\sqrt{1}=1\), et \(\sqrt{a}\) n'existe pas si \(a<0\). Les carrés parfaits :</p>
+    <div class="fil"><span><b>1²</b>1</span><span><b>2²</b>4</span><span><b>3²</b>9</span><span><b>4²</b>16</span><span><b>5²</b>25</span><span><b>6²</b>36</span><span><b>7²</b>49</span><span><b>8²</b>64</span><span><b>9²</b>81</span><span><b>10²</b>100</span><span><b>11²</b>121</span><span><b>12²</b>144</span><span><b>13²</b>169</span><span><b>14²</b>196</span><span><b>15²</b>225</span></div>
+
+    <h3>Les démonstrations à savoir refaire</h3>
+    <div class="demos">
+      <div class="demo"><h4>Propriété 1 (produit)</h4><ol class="squelette">
+        <li>\(\sqrt{ab}\) et \(\sqrt{a}\times\sqrt{b}\) sont positifs.</li>
+        <li>D'une part \(\left(\sqrt{ab}\right)^2=ab\).</li>
+        <li>D'autre part \(\left(\sqrt{a}\times\sqrt{b}\right)^2=\left(\sqrt{a}\right)^2\times\left(\sqrt{b}\right)^2=ab\).</li>
+        <li>Deux nombres positifs qui ont le même carré sont égaux.</li></ol></div>
+      <div class="demo"><h4>Propriété 2 (quotient)</h4><ol class="squelette">
+        <li>D'une part \(\left(\sqrt{\frac{a}{b}}\right)^2=\frac{a}{b}\).</li>
+        <li>D'autre part \(\left(\frac{\sqrt{a}}{\sqrt{b}}\right)^2=\frac{\left(\sqrt{a}\right)^2}{\left(\sqrt{b}\right)^2}=\frac{a}{b}\).</li>
+        <li>Même carré, et une racine carrée est toujours positive : ils sont égaux.</li></ol></div>
+      <div class="demo"><h4>Propriété 3 · algébrique</h4><ol class="squelette">
+        <li>\(\sqrt{a+b}\) et \(\sqrt{a}+\sqrt{b}\) sont strictement positifs : on compare leurs carrés.</li>
+        <li>\(\left(\sqrt{a+b}\right)^2=a+b\) et \(\left(\sqrt{a}+\sqrt{b}\right)^2=a+b+2\sqrt{a}\sqrt{b}\).</li>
+        <li>\(\sqrt{a}>0\) et \(\sqrt{b}>0\), donc \(2\sqrt{a}\sqrt{b}>0\).</li>
+        <li>Deux nombres positifs sont rangés comme leurs carrés : \(\sqrt{a+b}<\sqrt{a}+\sqrt{b}\).</li></ol></div>
+      <div class="demo"><h4>Propriété 3 · géométrique</h4><ol class="squelette">
+        <li>Triangle ABC rectangle en A avec \(AB=\sqrt{a}\) et \(AC=\sqrt{b}\).</li>
+        <li>Pythagore : \(BC^2=a+b\), et BC est une longueur, donc \(BC=\sqrt{a+b}\).</li>
+        <li>A, B, C non alignés → inégalité triangulaire : \(BC<AB+AC\).</li></ol></div>
+    </div>
+
+    <h3>Les méthodes des exercices 1 à 12</h3>
+    <div class="cartes">
+      <div class="carte-f"><h4>Forme a√b</h4><p>Faire apparaître le plus grand carré parfait.</p>\[\sqrt{75}=\sqrt{25\times3}=5\sqrt{3}\]</div>
+      <div class="carte-f"><h4>Racine au dénominateur</h4><p>Multiplier en haut et en bas par \(\sqrt{b}\), ou par la <strong>quantité conjuguée</strong> (même expression, signe du milieu changé).</p></div>
+      <div class="carte-f"><h4>Égaux ou opposés ?</h4><p>Si \(A^2=B^2\), alors \(A=B\) ou \(A=-B\) : <strong>regarde les signes</strong> de \(A\) et \(B\).</p></div>
+      <div class="carte-f"><h4>Inverses ?</h4><p>Deux nombres sont inverses si leur produit vaut 1 : \((a-b)(a+b)=a^2-b^2\).</p></div>
+    </div>
+  </section>
+
+  <section class="f-section" id="lit" data-court="Calcul littéral">
+    <h2><span class="n">2</span>Calcul littéral (séquence 1)</h2>
+    <div class="f-grille deux">
+      <div class="def-courte"><b>Développer</b><p>Transformer un <strong>produit</strong> de facteurs en une <strong>somme</strong> de termes.</p></div>
+      <div class="def-courte"><b>Factoriser</b><p>Transformer une <strong>somme</strong> ou une <strong>différence</strong> en un <strong>produit</strong>.</p></div>
+    </div>
+    <div class="formule">\[\begin{aligned}(a+b)^2&=a^2+2ab+b^2\\(a-b)^2&=a^2-2ab+b^2\\(a+b)(a-b)&=a^2-b^2\end{aligned}\]<span class="cond">les 3 identités remarquables</span></div>
+    <div class="demos">
+      <div class="demo"><h4>Démonstration algébrique</h4><p>On écrit \((a+b)^2=(a+b)(a+b)\) et on développe par double distributivité : \(a^2+ab+ba+b^2=a^2+2ab+b^2\). Même chose pour les deux autres.</p></div>
+      <div class="demo"><h4>Démonstration géométrique de (a + b)²</h4><p>Aire d'un carré de côté \(a+b\) : d'une part \((a+b)^2\), d'autre part la somme des 4 parties \(a^2+ab+ab+b^2\).</p></div>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Factoriser : le réflexe</div>
+      <ol class="f-etapes"><li>Un facteur commun ? \(ka+kb=k(a+b)\)</li><li>Sinon, une identité remarquable ?</li><li>Réduire les crochets. La réponse est un <strong>produit</strong>, on ne développe pas.</li></ol></div>
+    <h3>Puissances <span class="etoile">a et b non nuls</span></h3>
+    <div class="cartes">
+      <div class="carte-f"><h4>Définition</h4>\[a^n=\underbrace{a\times\dots\times a}_{n\text{ facteurs}}\]</div>
+      <div class="carte-f"><h4>Exposant négatif</h4>\[a^{-n}=\frac{1}{a^n}\qquad2^{-2}=\frac{1}{4}\]</div>
+      <div class="carte-f"><h4>Produit et quotient</h4>\[a^n\times a^p=a^{n+p}\qquad\frac{a^n}{a^p}=a^{n-p}\]</div>
+      <div class="carte-f"><h4>Puissance de puissance</h4>\[\left(a^n\right)^p=a^{n\times p}\]</div>
+      <div class="carte-f"><h4>Produit et quotient de deux nombres</h4>\[(ab)^n=a^nb^n\qquad\left(\frac{a}{b}\right)^n=\frac{a^n}{b^n}\]</div>
+      <div class="carte-f"><h4>Cas particuliers</h4>\[a^0=1\qquad a^1=a\]<p>\(0^0\) n'existe pas.</p></div>
+    </div>
+  </section>
+
+  <section class="f-section" id="nb" data-court="Les nombres">
+    <h2><span class="n">3</span>Les nombres (séquence 2)</h2>
+    <div class="f-table-w"><table class="ens"><tbody>
+      <tr><td>\(\N\) entiers naturels</td><td>les entiers positifs : \(\{0\,;1\,;2\,;\dots\}\)</td></tr>
+      <tr><td>\(\Z\) entiers relatifs</td><td>les entiers négatifs et positifs</td></tr>
+      <tr><td>\(\D\) décimaux</td><td>s'écrivent \(\frac{a}{10^n}\) avec \(a\in\Z\), \(n\in\N\) : nombre <strong>fini</strong> de chiffres après la virgule</td></tr>
+      <tr><td>\(\Q\) rationnels</td><td>s'écrivent \(\frac{a}{b}\) avec \(a\) et \(b\) entiers, \(b\neq0\) ; sinon : irrationnel</td></tr>
+      <tr><td>\(\R\) réels</td><td>les abscisses des points d'une droite graduée</td></tr>
+    </tbody></table></div>
+    <div class="formule">\[\N\subset\Z\subset\D\subset\Q\subset\R\]<span class="cond">schéma d'inclusion : on place un nombre dans le plus petit ensemble auquel il appartient</span></div>
+    <div class="cartes">
+      <div class="carte-f"><h4>∈ ou ⊂ ?</h4><p>\(\in\) pour un <strong>élément</strong> : \(3\in\N\).<br>\(\subset\) pour un <strong>ensemble</strong> : \(\{3\}\subset\N\), \(\N\subset\Z\).</p></div>
+      <div class="carte-f"><h4>Propriété 1 · décimal</h4><p>Une fraction <strong>irréductible</strong> est décimale si et seulement si son dénominateur s'écrit \(2^n\times5^m\) (\(n,m\in\N\)).</p></div>
+      <div class="carte-f"><h4>Propriété 2 · racine d'un entier</h4><p>Si \(n\) est un carré parfait, \(\sqrt{n}\in\N\). Sinon, \(\sqrt{n}\) est irrationnel.</p></div>
+      <div class="carte-f"><h4>Intervalle</h4><p>Ensemble des nombres compris entre deux valeurs, les <strong>bornes</strong>, noté avec des <strong>crochets</strong> ; les bornes sont incluses ou non. <strong>Borné</strong> : les bornes sont des réels. En \(\pm\infty\), crochet toujours ouvert.</p></div>
+      <div class="carte-f"><h4>∩ · ∪ · ∖</h4><p>\(A\cap B\) : dans A <strong>et</strong> dans B.<br>\(A\cup B\) : dans A <strong>ou</strong> dans B.<br>\(A\setminus B\) : dans A, privé de B.</p></div>
+      <div class="carte-f"><h4>Vocabulaire</h4><p><strong>Singleton</strong> : un seul élément, \(\{4\}\). <strong>Ensemble vide</strong> : \(\varnothing\). <strong>Cardinal</strong> : nombre d'éléments, \(\operatorname{card}(A)\).</p></div>
+    </div>
+    <div class="f-table-w"><table><tbody>
+      <tr><td>\(\R^*=\R\setminus\{0\}\)</td><td>non nuls</td><td>\(\R^+=[0\,;+\infty[\)</td><td>positifs</td></tr>
+      <tr><td>\(\R^-=\,]-\infty\,;0]\)</td><td>négatifs</td><td>\(\R^{+*}=\,]0\,;+\infty[\)</td><td>strictement positifs</td></tr>
+      <tr><td>\(\R^{-*}=\,]-\infty\,;0[\)</td><td>strictement négatifs</td><td>\(\R\setminus\Q\)</td><td>irrationnels</td></tr>
+    </tbody></table></div>
+    <div class="f-exemple"><div class="f-etiquette">La phrase de π</div>
+      <p class="mnemo"><span>Que<small>3</small></span><span>j'<small>1</small></span><span>aime<small>4</small></span><span>à<small>1</small></span><span>faire<small>5</small></span><span>apprendre<small>9</small></span><span>un<small>2</small></span><span>nombre<small>6</small></span><span>utile<small>5</small></span><span>aux<small>3</small></span><span>sages<small>5</small></span></p>
+    </div>
+  </section>
+
+  <section class="f-section" id="phrases" data-court="Phrases types">
+    <h2><span class="n">4</span>Les phrases à savoir écrire</h2>
+    <p class="phrase"><b>Pour une égalité de racines :</b> « Ces deux nombres sont positifs et ont le même carré, donc ils sont égaux. »</p>
+    <p class="phrase"><b>Pour un décimal :</b> « \(\frac{1}{3}\) est une fraction irréductible dont le dénominateur ne peut pas s'écrire \(2^n\times5^m\). Donc, d'après la propriété 1, \(\frac{1}{3}\) n'est pas décimal. »</p>
+    <p class="phrase"><b>Pour un irrationnel :</b> « 2 n'est pas un carré parfait. Donc, d'après la propriété 2, \(\sqrt{2}\) est irrationnel. »</p>
+    <p class="phrase"><b>Pour un vrai/faux :</b> « Faux. Contre-exemple : … » (un exemple chiffré suffit pour dire faux, jamais pour dire vrai).</p>
+    <p class="phrase"><b>Pour une égalité à démontrer :</b> « D'une part… D'autre part… On obtient le même résultat, donc l'égalité est vérifiée. »</p>
+  </section>
+
+  <section class="f-section" id="teste" data-court="Teste-toi">
+    <h2><span class="n">5</span>Teste-toi en 5 minutes</h2>
+    <p>Réponds à voix haute ou sur une feuille, puis touche la carte pour vérifier.</p>
+    <div class="f-flip"><div><div class="recto">Définition de \(\sqrt{a}\) ?</div><div class="verso">Pour \(a\geq0\) : l'unique nombre réel positif dont le carré vaut \(a\).</div></div></div>
+    <div class="f-flip"><div><div class="recto">\(\sqrt{(\pi-5)^2}=\) ?</div><div class="verso">\(\pi-5<0\), donc \(\sqrt{(\pi-5)^2}=5-\pi\).</div></div></div>
+    <div class="f-flip"><div><div class="recto">Énonce la propriété 2, avec ses conditions.</div><div class="verso">Si \(a\geq0\) et \(b>0\), alors \(\sqrt{\frac{a}{b}}=\frac{\sqrt{a}}{\sqrt{b}}\).</div></div></div>
+    <div class="f-flip"><div><div class="recto">Quelle est la phrase-clé qui conclut les démonstrations des propriétés 1 et 2 ?</div><div class="verso">Deux nombres positifs qui ont le même carré sont égaux.</div></div></div>
+    <div class="f-flip"><div><div class="recto">Compare \(\sqrt{a+b}\) et \(\sqrt{a}+\sqrt{b}\) pour \(a>0\), \(b>0\).</div><div class="verso">\(\sqrt{a+b}<\sqrt{a}+\sqrt{b}\) (propriété 3).</div></div></div>
+    <div class="f-flip"><div><div class="recto">Définition de « factoriser » ?</div><div class="verso">Transformer une somme ou une différence en un produit.</div></div></div>
+    <div class="f-flip"><div><div class="recto">\(2^{-3}=\) ? et \(\left(a^2\right)^5=\) ?</div><div class="verso">\(2^{-3}=\frac{1}{8}\) et \(\left(a^2\right)^5=a^{10}\).</div></div></div>
+    <div class="f-flip"><div><div class="recto">Quand une fraction est-elle décimale ?</div><div class="verso">Quand, <strong>irréductible</strong>, son dénominateur s'écrit \(2^n\times5^m\) avec \(n\) et \(m\) entiers naturels.</div></div></div>
+    <div class="f-flip"><div><div class="recto">Définition d'un intervalle ? Et d'un intervalle borné ?</div><div class="verso">Ensemble des nombres compris entre deux valeurs (les bornes), noté avec des crochets ; les bornes peuvent être incluses ou non. Borné : les bornes sont des réels.</div></div></div>
+    <div class="f-flip"><div><div class="recto">\(\R^-\cap\R^*=\) ?</div><div class="verso">\(\R^{-*}=\,]-\infty\,;0[\)</div></div></div>
+    <div class="f-flip"><div><div class="recto">\(3\) … \(\N\) et \(\{3\}\) … \(\N\) : quels symboles ?</div><div class="verso">\(3\in\N\) (élément) et \(\{3\}\subset\N\) (ensemble).</div></div></div>
+    <div class="f-flip"><div><div class="recto">\(A^2=B^2\), \(A<0\) et \(B>0\) : que conclure ?</div><div class="verso">\(A\) et \(B\) sont opposés : \(A=-B\).</div></div></div>
+    <div class="teste-impr f-table-w"><table><thead><tr><th>Question</th><th>Réponse</th></tr></thead><tbody>
+      <tr><td>Définition de \(\sqrt{a}\)</td><td>Pour \(a\geq0\) : l'unique nombre réel positif dont le carré vaut \(a\).</td></tr>
+      <tr><td>\(\sqrt{(\pi-5)^2}\)</td><td>\(5-\pi\), car \(\pi-5<0\).</td></tr>
+      <tr><td>Propriété 2</td><td>Si \(a\geq0\) et \(b>0\) : \(\sqrt{\frac{a}{b}}=\frac{\sqrt{a}}{\sqrt{b}}\).</td></tr>
+      <tr><td>Phrase-clé des démonstrations</td><td>Deux nombres positifs qui ont le même carré sont égaux.</td></tr>
+      <tr><td>\(\sqrt{a+b}\) et \(\sqrt{a}+\sqrt{b}\)</td><td>\(\sqrt{a+b}<\sqrt{a}+\sqrt{b}\) pour \(a>0\), \(b>0\).</td></tr>
+      <tr><td>Factoriser</td><td>Transformer une somme ou une différence en un produit.</td></tr>
+      <tr><td>\(2^{-3}\) ; \(\left(a^2\right)^5\)</td><td>\(\frac{1}{8}\) ; \(a^{10}\)</td></tr>
+      <tr><td>Fraction décimale</td><td>Irréductible, dénominateur \(2^n\times5^m\).</td></tr>
+      <tr><td>Intervalle, borné</td><td>Nombres compris entre deux bornes, avec des crochets ; borné : bornes réelles.</td></tr>
+      <tr><td>\(\R^-\cap\R^*\)</td><td>\(\R^{-*}=\,]-\infty\,;0[\)</td></tr>
+      <tr><td>\(3\) et \(\{3\}\) par rapport à \(\N\)</td><td>\(3\in\N\) ; \(\{3\}\subset\N\)</td></tr>
+      <tr><td>\(A^2=B^2\), \(A<0\), \(B>0\)</td><td>Opposés : \(A=-B\).</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="f-section" id="pieges" data-court="10 pièges">
+    <h2><span class="n">6</span>Les 10 pièges</h2>
+    <ol class="pieges">
+      <li>\(2^{-2}=\frac{1}{4}\) : un exposant négatif donne un inverse, jamais un nombre négatif.</li>
+      <li>« Factoriser » : la réponse finale est un <strong>produit</strong>.</li>
+      <li>Un « − » devant une parenthèse change <strong>tous</strong> les signes.</li>
+      <li>\(\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}\) et \(\sqrt{a-b}\neq\sqrt{a}-\sqrt{b}\).</li>
+      <li>\(\sqrt{a^2}=a\) seulement si \(a\geq0\). Sinon, c'est \(-a\).</li>
+      <li>\(A^2=B^2\) : regarde les signes avant de conclure.</li>
+      <li>× ou ÷ par un <strong>négatif</strong> : on change le sens de l'inégalité. Par un positif : non.</li>
+      <li>Décimal ? D'abord rendre la fraction <strong>irréductible</strong>.</li>
+      <li>« Faux » se prouve par un contre-exemple chiffré.</li>
+      <li>\(\in\) pour un élément, \(\subset\) pour un ensemble ; crochet ouvert en \(\pm\infty\).</li>
+    </ol>
+  </section>
+  <p class="f-fin">Fin de la fiche · Révisions Marcus</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maths · Cours complet pour le DST du 4 décembre — Racines carrées et rappels</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../commun/maths.css">
+<script src="../commun/fiche.js" defer></script>
+</head>
+<body data-matiere="maths">
+<main class="f-page">
+  <header class="f-hero">
+    <div class="f-sur">Maths · Seconde · DST du vendredi 4 décembre</div>
+    <h1>Racines carrées<br>et rappels</h1>
+    <p class="f-sous">Tout ton cours, remis au propre : les racines carrées en détail (le cœur du DST), puis les rappels des séquences 1 et 2 dont tu auras besoin. Ce qui porte <span class="etoile">★ par cœur</span> doit pouvoir être récité mot pour mot. La « Fiche par cœur » regroupe ces points sur quelques pages.</p>
+    <div class="f-chips"><span class="f-chip">9 blocs à apprendre</span><span class="f-chip">Démonstrations rédigées</span><span class="f-chip">À corriger dans tes notes</span><span class="f-chip">10 pièges</span></div>
+  </header>
+
+  <section class="f-section" id="mode" data-court="Mode d'emploi">
+    <h2><span class="n">0</span>Comment apprendre ce cours</h2>
+    <p>Relire ne suffit pas : on a l'impression de savoir, puis on bloque devant la copie. Pour chaque bloc :</p>
+    <div class="f-methode"><div class="f-etiquette">La feuille blanche — 5 à 10 min par bloc</div>
+      <ol class="f-etapes">
+        <li><strong>Lis le bloc pour comprendre</strong>, sans chercher à retenir. Refais les exemples de tête.</li>
+        <li><strong>Cache le cours.</strong> Sur une feuille blanche, réécris tout ce que demande le cadre « Feuille blanche » à la fin du bloc.</li>
+        <li><strong>Compare avec le cours</strong> et complète en rouge ce qui manquait ou était faux.</li>
+        <li><strong>Recommence</strong> jusqu'à ce qu'il n'y ait plus de rouge. Le lendemain, refais-le une fois : c'est là que ça se fixe.</li>
+      </ol>
+    </div>
+    <div class="parcours">
+      <div><b>Mardi</b>Blocs A1 et A2</div>
+      <div><b>Mercredi</b>Blocs A3, A4, B1 à B3, C1 et C2, puis les questions de cours</div>
+      <div><b>Jeudi</b>Ce que tu as raté aux questions de cours</div>
+      <div><b>Vendredi matin</b>La Fiche par cœur et les 10 pièges</div>
+    </div>
+  </section>
+
+  <!-- ================= PARTIE A ================= -->
+  <section class="f-section" id="a" data-court="A · Racines carrées">
+    <h2><span class="n">A</span>Racines carrées</h2>
+
+    <div class="bloc"><b>A1</b>Définition</div>
+    <div class="f-def"><b>Racine carrée <span class="etoile">★ par cœur</span></b>Soit \(a\) un nombre réel positif. La racine carrée de \(a\), notée \(\sqrt{a}\), est <strong>l'unique nombre réel positif dont le carré vaut \(a\)</strong>.</div>
+    <p>Dans \(\sqrt{6}\), le symbole \(\sqrt{\phantom{6}}\) s'appelle le <strong>radical</strong> et le nombre sous la racine (6) s'appelle le <strong>radicande</strong>.</p>
+    <div class="f-retiens"><div class="f-etiquette">À retenir <span class="etoile">★ par cœur</span></div>
+      <div class="formule">\[\sqrt{a}\geq 0 \qquad\text{et}\qquad \left(\sqrt{a}\right)^2=a\]<span class="cond">pour tout a ≥ 0</span></div>
+      <div class="formule">\[\sqrt{a^2}=\begin{cases} a & \text{si } a\geq 0\\ -a & \text{si } a<0\end{cases}\]<span class="cond">pour tout réel a</span></div>
+      <p>Donc \(\sqrt{a^2}\neq\left(\sqrt{a}\right)^2\) en général. \(\sqrt{0}=0\) et \(\sqrt{1}=1\). Si \(a<0\), \(\sqrt{a}\) n'existe pas : \(\sqrt{-2}\) et \(\left(\sqrt{-3}\right)^2\) n'existent pas. En revanche \(\sqrt{(-3)^2}=\sqrt{9}=3\) existe.</p>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemples</div>
+      <p>\(\sqrt{16}=4\) car \(4^2=16\) et \(4\geq0\) &nbsp;·&nbsp; \(\left(\sqrt{37}\right)^2=37\) &nbsp;·&nbsp; \(\sqrt{9}=\sqrt{3^2}=3\) et \(\sqrt{9}=\sqrt{(-3)^2}=3\)</p>
+      <p><strong>Cas piège, vu en cours :</strong> \(\sqrt{(\pi-8)^2}\) est de la forme \(\sqrt{a^2}\) avec \(a=\pi-8\). Or \(\pi-8<0\), donc</p>
+      <div class="calc">\[\begin{aligned}\sqrt{(\pi-8)^2}&=-(\pi-8)\\&=\boxed{8-\pi}\end{aligned}\]</div>
+    </div>
+    <div class="f-table-w"><table class="carres"><thead><tr><th>\(x\)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th></tr></thead><tbody><tr><td>\(x^2\)</td><td>0</td><td>1</td><td>4</td><td>9</td><td>16</td><td>25</td><td>36</td><td>49</td><td>64</td><td>81</td><td>100</td><td>121</td><td>144</td><td>169</td><td>196</td><td>225</td></tr></tbody></table></div>
+    <p class="f-source">Les carrés parfaits jusqu'à 225 : à connaître sans calculatrice, ils servent dans tous les exercices.</p>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc A1</div><ul><li>La définition de \(\sqrt{a}\), mot pour mot.</li><li>Les formules \(\left(\sqrt{a}\right)^2\) et \(\sqrt{a^2}\), avec leurs conditions.</li><li>Les carrés de 0 à 15.</li></ul></div>
+
+    <div class="bloc"><b>A2</b>Produit et quotient</div>
+    <div class="f-def"><b>Propriété 1 — Produit <span class="etoile">★ par cœur</span></b>
+      <div class="formule">\[\sqrt{a\times b}=\sqrt{a}\times\sqrt{b}\]<span class="cond">si a ≥ 0 et b ≥ 0</span></div>
+      La racine carrée du produit de deux nombres positifs est égale au produit des racines carrées de ces deux nombres.</div>
+    <div class="demo"><div class="f-etiquette">Démonstration à savoir refaire</div>
+      <p>\(a\) et \(b\) sont deux réels positifs, donc \(ab\geq0\). On élève au carré chaque membre de l'égalité séparément.</p>
+      <div class="dap">
+        <div><b>D'une part</b>\[\left(\sqrt{ab}\right)^2=ab\]</div>
+        <div><b>D'autre part</b>\[\begin{aligned}\left(\sqrt{a}\times\sqrt{b}\right)^2&=\left(\sqrt{a}\right)^2\times\left(\sqrt{b}\right)^2\\&=a\times b=ab\end{aligned}\]</div>
+      </div>
+      <p>On a donc \(\left(\sqrt{ab}\right)^2=\left(\sqrt{a}\times\sqrt{b}\right)^2\).</p>
+      <p class="conclu">\(\sqrt{ab}\) et \(\sqrt{a}\times\sqrt{b}\) sont deux nombres <strong>positifs</strong> qui ont le <strong>même carré</strong> : ils sont donc égaux. Donc \(\sqrt{a\times b}=\sqrt{a}\times\sqrt{b}\).</p>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemples</div>
+      <div class="calc">\[\sqrt{16\times5}=\sqrt{16}\times\sqrt{5}=4\sqrt{5}\]\[\sqrt{50}\times\sqrt{2}=\sqrt{50\times2}=\sqrt{100}=10\]</div>
+    </div>
+
+    <div class="f-def"><b>Propriété 2 — Quotient <span class="etoile">★ par cœur</span></b>
+      <div class="formule">\[\sqrt{\frac{a}{b}}=\frac{\sqrt{a}}{\sqrt{b}}\]<span class="cond">si a ≥ 0 et b &gt; 0</span></div>
+      Attention : \(b>0\) et non \(b\geq0\), car on ne divise jamais par 0.</div>
+    <div class="demo"><div class="f-etiquette">Démonstration à savoir refaire</div>
+      <p>\(a\geq0\) et \(b>0\), donc \(\dfrac{a}{b}\geq0\). On élève au carré chaque membre de l'égalité séparément.</p>
+      <div class="dap">
+        <div><b>D'une part</b>\[\left(\sqrt{\frac{a}{b}}\right)^2=\frac{a}{b}\]</div>
+        <div><b>D'autre part</b>\[\left(\frac{\sqrt{a}}{\sqrt{b}}\right)^2=\frac{\left(\sqrt{a}\right)^2}{\left(\sqrt{b}\right)^2}=\frac{a}{b}\]</div>
+      </div>
+      <p class="conclu">Les deux nombres ont le même carré. Comme une racine carrée est toujours positive, ils sont tous les deux positifs : ils sont donc égaux. Donc \(\sqrt{\dfrac{a}{b}}=\dfrac{\sqrt{a}}{\sqrt{b}}\).</p>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemples</div>
+      <div class="calc">\[\sqrt{\frac{4}{121}}=\frac{\sqrt{4}}{\sqrt{121}}=\frac{2}{11}\]\[\sqrt{\frac{19}{36}}=\frac{\sqrt{19}}{\sqrt{36}}=\frac{\sqrt{19}}{6}\]\[\frac{\sqrt{490}}{\sqrt{10}}=\sqrt{\frac{490}{10}}=\sqrt{49}=7\]</div>
+    </div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc A2</div><ul><li>Les propriétés 1 et 2, avec leurs conditions (≥ 0 ou &gt; 0).</li><li>Les deux démonstrations, avec « D'une part / D'autre part » et la phrase de conclusion.</li></ul></div>
+
+    <div class="bloc"><b>A3</b>Somme</div>
+    <div class="f-piege"><div class="f-etiquette">Attention <span class="etoile">★ par cœur</span></div>
+      <p>Il n'y a <strong>pas de règle</strong> pour la somme ni pour la différence de deux racines. Pour \(a>0\) et \(b>0\) :</p>
+      <div class="formule">\[\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}\]\[\sqrt{a-b}\neq\sqrt{a}-\sqrt{b}\]</div>
+      <p>Contre-exemple : \(\sqrt{36+64}=\sqrt{100}=10\), alors que \(\sqrt{36}+\sqrt{64}=6+8=14\).</p>
+    </div>
+    <div class="f-def"><b>Propriété 3 — Somme <span class="etoile">★ par cœur</span></b>
+      <div class="formule">\[\sqrt{a+b}<\sqrt{a}+\sqrt{b}\]<span class="cond">si a &gt; 0 et b &gt; 0</span></div></div>
+    <div class="demo"><div class="f-etiquette">Démonstration algébrique</div>
+      <p>\(\sqrt{a+b}\) et \(\sqrt{a}+\sqrt{b}\) sont deux nombres strictement positifs. Pour les comparer, on élève chacun d'eux au carré.</p>
+      <div class="dap">
+        <div><b>D'une part</b>\[\left(\sqrt{a+b}\right)^2=a+b\]</div>
+        <div><b>D'autre part</b>\[\begin{aligned}\left(\sqrt{a}+\sqrt{b}\right)^2&=\left(\sqrt{a}\right)^2+2\sqrt{a}\sqrt{b}\\&\quad+\left(\sqrt{b}\right)^2\\&=a+b+2\sqrt{a}\sqrt{b}\end{aligned}\]</div>
+      </div>
+      <p>Pour \(a>0\) et \(b>0\), on a \(\sqrt{a}>0\) et \(\sqrt{b}>0\), donc \(2\sqrt{a}\sqrt{b}>0\).</p>
+      <p class="conclu">Le carré de \(\sqrt{a+b}\) est donc strictement inférieur à celui de \(\sqrt{a}+\sqrt{b}\). Ces deux nombres étant positifs, ils sont rangés dans le même ordre que leurs carrés. Donc \(\sqrt{a+b}<\sqrt{a}+\sqrt{b}\).</p>
+    </div>
+    <div class="demo"><div class="f-etiquette">Démonstration géométrique</div>
+      <figure class="f-schema" style="margin:6px 0 10px"><svg class="sv" viewBox="0 0 420 200" role="img" aria-label="Triangle ABC rectangle en A, AB = racine de a, AC = racine de b">
+        <path class="t" d="M60 160 L60 30 L360 160 Z"/>
+        <path class="t" d="M60 146 L74 146 L74 160"/>
+        <path class="c" d="M60 30 L360 160"/>
+        <text x="38" y="178" class="gras">A</text><text x="40" y="28" class="gras">B</text><text x="366" y="178" class="gras">C</text>
+        <text x="16" y="100" font-style="italic">√a</text><text x="196" y="186" font-style="italic">√b</text>
+        <text x="220" y="86" class="gras" style="fill:var(--c)">√(a + b)</text>
+      </svg><figcaption>Triangle ABC rectangle en A, avec AB = √a et AC = √b.</figcaption></figure>
+      <p>On considère le triangle ABC rectangle en A tel que \(AB=\sqrt{a}\) et \(AC=\sqrt{b}\).</p>
+      <p>D'après le théorème de Pythagore :</p>
+      <div class="calc">\[\begin{aligned}BC^2&=AB^2+AC^2\\&=\left(\sqrt{a}\right)^2+\left(\sqrt{b}\right)^2\\&=a+b\end{aligned}\]</div>
+      <p>BC est une longueur, donc un nombre positif : \(BC=\sqrt{a+b}\).</p>
+      <p class="conclu">Les points A, B et C ne sont pas alignés. L'inégalité triangulaire donne alors \(BC<AB+AC\), c'est-à-dire \(\sqrt{a+b}<\sqrt{a}+\sqrt{b}\).</p>
+    </div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc A3</div><ul><li>Le « Attention » avec un contre-exemple chiffré.</li><li>La propriété 3 et ses deux démonstrations : l'algébrique en entier, la géométrique avec la figure.</li></ul></div>
+
+    <div class="bloc"><b>A4</b>Les méthodes de calcul</div>
+    <div class="f-methode"><div class="f-etiquette">Écrire \(\sqrt{c}\) sous la forme \(a\sqrt{b}\), avec \(b\) le plus petit possible</div>
+      <ol class="f-etapes"><li>Écris \(c\) comme le produit de deux entiers dont l'un est un <strong>carré parfait</strong>, le plus grand possible.</li><li>Applique la propriété 1, puis calcule la racine du carré parfait.</li></ol>
+      <div class="calc">\[\sqrt{75}=\sqrt{25\times3}=\sqrt{25}\times\sqrt{3}=\boldsymbol{5\sqrt{3}}\]\[\sqrt{20}=\sqrt{4\times5}=\sqrt{4}\times\sqrt{5}=\boldsymbol{2\sqrt{5}}\]</div>
+      <p>\(\sqrt{77}=\sqrt{7\times11}\) : 7 et 11 sont premiers, 77 ne contient aucun carré parfait autre que 1. Donc \(\sqrt{77}\) <strong>n'est pas simplifiable</strong>.</p>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Réduire une somme</div>
+      <p>On écrit chaque terme sous la forme \(a\sqrt{b}\), avec le même \(b\), puis on factorise.</p>
+      <div class="calc">\[\begin{aligned}A&=\sqrt{18}+\sqrt{128}-\sqrt{50}\\A&=\sqrt{9\times2}+\sqrt{64\times2}-\sqrt{25\times2}\\A&=3\sqrt{2}+8\sqrt{2}-5\sqrt{2}\\A&=\sqrt{2}\,(3+8-5)\\A&=\boldsymbol{6\sqrt{2}}\end{aligned}\]</div>
+      <p>Vérifie toujours l'addition des coefficients : c'est là que les points se perdent.</p>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Réduire un produit</div>
+      <p>On multiplie les nombres entre eux et les racines entre elles.</p>
+      <div class="calc">\[\begin{aligned}2\sqrt{8}\times9\sqrt{2}&=2\times9\times\sqrt{8\times2}\\&=18\times\sqrt{16}=18\times4=\boldsymbol{72}\end{aligned}\]\[\begin{aligned}7\sqrt{5}\times4\sqrt{3}&=7\times4\times\sqrt{5\times3}\\&=\boldsymbol{28\sqrt{15}}\end{aligned}\]</div>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Développer avec les identités remarquables · vu en exercices</div>
+      <div class="calc">\[\begin{aligned}\left(\sqrt{5}+\sqrt{2}\right)^2&=5+2\sqrt{5}\sqrt{2}+2\\&=\boldsymbol{7+2\sqrt{10}}\end{aligned}\]\[\begin{aligned}\left(2\sqrt{3}-1\right)^2&=4\times3-2\times2\sqrt{3}\times1+1\\&=\boldsymbol{13-4\sqrt{3}}\end{aligned}\]\[\begin{aligned}\left(\sqrt{7}-2\right)\left(\sqrt{7}+2\right)&=\left(\sqrt{7}\right)^2-2^2\\&=7-4=\boldsymbol{3}\end{aligned}\]</div>
+      <p class="com">Dans la 2<sup>e</sup> ligne : \(\left(2\sqrt{3}\right)^2=2^2\times\left(\sqrt{3}\right)^2=4\times3\). On n'oublie pas de mettre le 2 au carré.</p>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Enlever la racine du dénominateur · vu en exercices</div>
+      <p><strong>Une racine seule en bas</strong> : on multiplie en haut et en bas par cette racine.</p>
+      <div class="calc">\[\frac{5}{\sqrt{3}}=\frac{5\times\sqrt{3}}{\sqrt{3}\times\sqrt{3}}=\boldsymbol{\frac{5\sqrt{3}}{3}}\]</div>
+      <p><strong>Une somme ou une différence en bas</strong> : on multiplie en haut et en bas par la <strong>quantité conjuguée</strong>, c'est-à-dire la même expression avec le signe du milieu changé. La conjuguée de \(\sqrt{6}-2\) est \(\sqrt{6}+2\). Leur produit \((a-b)(a+b)=a^2-b^2\) ne contient plus de racine.</p>
+      <div class="calc">\[\begin{aligned}\frac{4}{\sqrt{6}-2}&=\frac{4\left(\sqrt{6}+2\right)}{\left(\sqrt{6}-2\right)\left(\sqrt{6}+2\right)}\\&=\frac{4\left(\sqrt{6}+2\right)}{6-4}=\frac{4\left(\sqrt{6}+2\right)}{2}\\&=\boldsymbol{2\sqrt{6}+4}\end{aligned}\]</div>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Comparer deux nombres par leurs carrés · vu en exercices</div>
+      <p>Si \(A^2=B^2\), alors <strong>\(A=B\) ou \(A=-B\)</strong>. Il faut donc <strong>regarder les signes</strong> avant de conclure :</p>
+      <ul><li>\(A\) et \(B\) de même signe → ils sont <strong>égaux</strong> ;</li><li>\(A\) et \(B\) de signes contraires → ils sont <strong>opposés</strong> ;</li><li>\(A^2\neq B^2\) → ni égaux ni opposés.</li></ul>
+      <p><strong>Exemple :</strong> \(A=2-\sqrt{5}\) et \(B=\sqrt{9-4\sqrt{5}}\).</p>
+      <div class="calc">\[\begin{aligned}A^2&=\left(2-\sqrt{5}\right)^2\\&=4-4\sqrt{5}+5=9-4\sqrt{5}\end{aligned}\]\[B^2=\left(\sqrt{9-4\sqrt{5}}\right)^2=9-4\sqrt{5}\]</div>
+      <p>Donc \(A^2=B^2\). Or \(\sqrt{5}>\sqrt{4}=2\), donc \(A<0\) ; et \(B>0\), car c'est une racine carrée. <span class="res">A et B sont de signes contraires et ont le même carré : ils sont opposés.</span></p>
+    </div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc A4</div><ul><li>Les 6 méthodes, chacune avec un exemple que tu inventes toi-même.</li><li>La définition de la quantité conjuguée.</li><li>La règle « \(A^2=B^2\) → égaux ou opposés ».</li></ul></div>
+  </section>
+
+  <!-- ================= PARTIE B ================= -->
+  <section class="f-section saut" id="b" data-court="B · Calcul littéral">
+    <h2><span class="n">B</span>Rappels de la séquence 1 : calcul littéral</h2>
+
+    <div class="bloc"><b>B1</b>Développer</div>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Développer <span class="etoile">★ par cœur</span></b>C'est transformer un <strong>produit</strong> de facteurs en une <strong>somme</strong> de termes.</div>
+      <div class="f-def"><b>Factoriser <span class="etoile">★ par cœur</span></b>C'est transformer une <strong>somme</strong> ou une <strong>différence</strong> en un <strong>produit</strong>.</div>
+    </div>
+    <div class="f-retiens"><div class="f-etiquette">Distributivité et identités remarquables <span class="etoile">★ par cœur</span></div>
+      <p>Pour tous nombres \(a\), \(b\), \(c\), \(d\) et \(k\) :</p>
+      <div class="formule">\[\begin{aligned}k(a+b)&=ka+kb\\(a+b)(c+d)&=ac+ad+bc+bd\\(a+b)^2&=a^2+2ab+b^2\\(a-b)^2&=a^2-2ab+b^2\\(a+b)(a-b)&=a^2-b^2\end{aligned}\]</div>
+    </div>
+    <div class="demo"><div class="f-etiquette">Démonstrations algébriques</div>
+      <div class="calc">\[\begin{aligned}(a+b)^2&=(a+b)(a+b)\\&=a^2+ab+ba+b^2\\&=a^2+2ab+b^2\end{aligned}\]\[\begin{aligned}(a-b)^2&=(a-b)(a-b)\\&=a^2-ab-ba+b^2\\&=a^2-2ab+b^2\end{aligned}\]\[\begin{aligned}(a+b)(a-b)&=a^2-ab+ba-b^2\\&=a^2-b^2\end{aligned}\]</div>
+    </div>
+    <div class="demo"><div class="f-etiquette">Démonstration géométrique de \((a+b)^2\), avec \(a\) et \(b\) positifs</div>
+      <figure class="f-schema" style="margin:6px 0 10px"><svg class="sv" viewBox="0 0 300 250" role="img" aria-label="Carré de côté a plus b découpé en quatre parties">
+        <rect x="40" y="20" width="200" height="200" class="t"/>
+        <rect x="40" y="20" width="140" height="140" class="zone"/>
+        <rect x="180" y="160" width="60" height="60" class="zone2"/>
+        <path class="t" d="M180 20 V220 M40 160 H240"/>
+        <text x="98" y="96" class="gras" font-style="italic">a²</text><text x="196" y="96" font-style="italic">ab</text><text x="96" y="196" font-style="italic">ab</text><text x="198" y="196" class="gras" font-style="italic">b²</text>
+        <text x="106" y="242" class="petit" font-style="italic">a</text><text x="206" y="242" class="petit" font-style="italic">b</text>
+        <text x="22" y="96" class="petit" font-style="italic">a</text><text x="22" y="196" class="petit" font-style="italic">b</text>
+      </svg><figcaption>Un carré de côté a + b, découpé en 4 parties.</figcaption></figure>
+      <p>On considère un carré de côté \(a+b\) et on exprime son aire de deux façons.</p>
+      <div class="dap">
+        <div><b>1<sup>re</sup> façon</b>\[\text{Aire}=\text{côté}^2=(a+b)^2\]</div>
+        <div><b>2<sup>e</sup> façon : les 4 parties</b>\[\begin{aligned}\text{Aire}&=a^2+ab+ab+b^2\\&=a^2+2ab+b^2\end{aligned}\]</div>
+      </div>
+      <p class="conclu">Donc \((a+b)^2=a^2+2ab+b^2\).</p>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Montrer qu'une égalité est vraie : 2 méthodes</div>
+      <ol class="f-etapes">
+        <li><strong>On part d'un membre pour arriver à l'autre</strong>, par une suite d'égalités.</li>
+        <li><strong>On calcule chaque membre séparément</strong> (« D'une part… D'autre part… ») et on constate qu'on obtient le même résultat. Conclusion : « On obtient le même résultat, donc l'égalité est vérifiée. »</li>
+      </ol>
+      <p>Ne jamais écrire au début l'égalité à démontrer comme si elle était déjà vraie.</p>
+    </div>
+    <div class="f-piege"><div class="f-etiquette">Le signe « moins » devant une parenthèse</div>
+      <div class="calc">\[\begin{aligned}-(9x+6)(9x-6)&=-\left(81x^2-36\right)\\&=\boldsymbol{-81x^2+36}\end{aligned}\]\[\begin{aligned}(-x+3)^2&=(-x)^2+2\times(-x)\times3+3^2\\&=x^2-6x+9\end{aligned}\]</div>
+      <p class="com">On calcule d'abord le produit entre parenthèses, puis le « − » change TOUS les signes.</p>
+    </div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc B1</div><ul><li>Les définitions de développer et de factoriser.</li><li>Les 5 formules et les 3 démonstrations algébriques.</li><li>La démonstration géométrique de \((a+b)^2\), avec la figure.</li><li>Les 2 méthodes pour montrer une égalité.</li></ul></div>
+
+    <div class="bloc"><b>B2</b>Factoriser</div>
+    <div class="f-methode"><div class="f-etiquette">Méthode : se poser les questions dans cet ordre</div>
+      <ol class="f-etapes">
+        <li><strong>Y a-t-il un facteur commun ?</strong> Un nombre, \(x\), ou une parenthèse entière. Si oui : \(ka+kb=k(a+b)\), et \(k\) s'appelle le <strong>facteur commun</strong>.</li>
+        <li><strong>Sinon, est-ce une identité remarquable ?</strong> Trois termes dont deux carrés → \((a+b)^2\) ou \((a-b)^2\). Une différence de deux carrés → \((a-b)(a+b)\).</li>
+        <li><strong>Réduis l'intérieur des crochets</strong>, puis regarde si un nouveau facteur commun apparaît (« le plus possible »).</li>
+      </ol>
+      <p><strong>On ne développe pas</strong> : à la fin, il faut un <strong>produit</strong>. Si ta réponse se termine par « + quelque chose », ce n'est pas factorisé. C'est ce qui t'a coûté 6 points à l'interro n°1.</p>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemples du cours</div>
+      <p>Facteur commun \((2x+3)\) :</p>
+      <div class="calc">\[\begin{aligned}E&=(2x+3)(x+1)+(2x+3)(5-3x)\\E&=(2x+3)\big[(x+1)+(5-3x)\big]\\E&=(2x+3)(-2x+6)\\E&=\boldsymbol{2(2x+3)(-x+3)}\end{aligned}\]</div>
+      <p>Facteur commun \((x-7)\), avec un « − » devant le 2<sup>e</sup> crochet qui change les signes de \(6-4x\) :</p>
+      <div class="calc">\[\begin{aligned}F&=(3x+8)(x-7)-(x-7)(6-4x)\\F&=(x-7)\big[(3x+8)-(6-4x)\big]\\F&=\boldsymbol{(x-7)(7x+2)}\end{aligned}\]</div>
+      <p>Identités remarquables :</p>
+      <div class="calc">\[\begin{aligned}x^2+12x+36&=x^2+2\times x\times6+6^2\\&=\boldsymbol{(x+6)^2}\end{aligned}\]\[\begin{aligned}16x^2-81&=(4x)^2-9^2\\&=\boldsymbol{(4x-9)(4x+9)}\end{aligned}\]\[\begin{aligned}&(3x+1)^2-(x+8)^2\\&=\big[(3x+1)-(x+8)\big]\\&\quad\times\big[(3x+1)+(x+8)\big]\\&=\boldsymbol{(2x-7)(4x+9)}\end{aligned}\]</div>
+    </div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc B2</div><ul><li>Les 3 questions de la méthode, dans l'ordre.</li><li>Deux exemples de ton choix : un avec facteur commun, un avec une identité.</li></ul></div>
+
+    <div class="bloc"><b>B3</b>Puissances</div>
+    <div class="f-def"><b>Définition <span class="etoile">★ par cœur</span></b>Pour tout nombre \(a\) et tout entier \(n\geq2\)&nbsp;:
+      <div class="formule">\[a^n=\underbrace{a\times a\times\dots\times a}_{n\text{ facteurs}}\]</div>
+      On lit « \(a\) puissance \(n\) » ou « \(a\) exposant \(n\) ». \(a\) est la base, \(n\) l'exposant.</div>
+    <div class="f-retiens"><div class="f-etiquette">Propriétés — \(a\) et \(b\) non nuls, \(n\) et \(p\) entiers relatifs <span class="etoile">★ par cœur</span></div>
+      <div class="cartes">
+        <div class="carte-f"><h4>Inverse</h4>\[a^{-n}=\frac{1}{a^n}\]</div>
+        <div class="carte-f"><h4>Produit</h4>\[a^n\times a^p=a^{n+p}\]</div>
+        <div class="carte-f"><h4>Quotient</h4>\[\frac{a^n}{a^p}=a^{n-p}\]</div>
+        <div class="carte-f"><h4>Puissance de puissance</h4>\[\left(a^n\right)^p=a^{n\times p}\]</div>
+        <div class="carte-f"><h4>Produit de deux nombres</h4>\[(a\times b)^n=a^n\times b^n\]</div>
+        <div class="carte-f"><h4>Quotient de deux nombres</h4>\[\left(\frac{a}{b}\right)^n=\frac{a^n}{b^n}\]</div>
+        <div class="carte-f"><h4>Cas particuliers</h4>\[a^0=1\ (a\neq0)\qquad a^1=a\]<p>\(0^0\) n'existe pas.</p></div>
+      </div>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemples</div>
+      <div class="calc">\[2^{-3}=\frac{1}{2^3}=\frac{1}{8}\qquad10^{-2}=\frac{1}{100}=0{,}01\]\[a^3\times a^5=a^8\qquad\frac{a^7}{a^2}=a^5\]\[\left(a^2\right)^3=a^6\qquad(2a)^3=8a^3\]</div>
+      <p>Écrire sous la forme \(2^n\times3^m\) : on décompose d'abord chaque nombre en facteurs premiers.</p>
+      <div class="calc">\[12^3=\left(2^2\times3\right)^3=\boldsymbol{2^6\times3^3}\]</div>
+    </div>
+    <div class="f-piege"><div class="f-etiquette">Pièges</div><ul>
+      <li>\(2^{-2}=\dfrac{1}{4}\). Ce n'est ni \(-4\), ni \(8\) : un exposant négatif donne un <strong>inverse</strong>, pas un nombre négatif.</li>
+      <li>\((-2)^4=16\) mais \(-2^4=-16\) : sans parenthèses, l'exposant ne porte que sur le 2.</li>
+      <li>Aucune règle pour une somme : \(a^n+a^p\) ne se simplifie pas.</li>
+    </ul></div>
+    <div class="f-question"><div class="f-etiquette">Rappel : quotients et valeurs interdites</div><p>Un quotient existe seulement si son dénominateur est différent de 0. Avant d'écrire une somme sous un seul quotient, on cherche les <strong>valeurs interdites</strong> : celles qui annulent un dénominateur.</p></div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc B3</div><ul><li>La définition de \(a^n\) et les 7 cartes de propriétés, avec la condition « non nuls ».</li><li>Les 3 pièges.</li></ul></div>
+  </section>
+
+  <!-- ================= PARTIE C ================= -->
+  <section class="f-section saut" id="c" data-court="C · Les nombres">
+    <h2><span class="n">C</span>Rappels de la séquence 2 : les nombres</h2>
+
+    <div class="bloc"><b>C1</b>Ensembles de nombres</div>
+    <div class="f-table-w"><table>
+      <thead><tr><th>Ensemble</th><th>Définition <span class="etoile">★ par cœur</span></th><th>Exemples</th></tr></thead>
+      <tbody>
+        <tr><td>\(\N\)<br>entiers naturels</td><td>Les entiers positifs : \(\N=\{0\,;1\,;2\,;3\,;\dots\}\). 0 est le plus petit ; il n'y a pas de plus grand.</td><td>\(0\) ; \(2026\) ; \(\sqrt{25}\) ; \(\frac{8}{4}\)</td></tr>
+        <tr><td>\(\Z\)<br>entiers relatifs</td><td>Les entiers négatifs et positifs : \(\Z=\{\dots;-2\,;-1\,;0\,;1\,;2\,;\dots\}\). 0 est à la fois positif et négatif.</td><td>\(-2\) ; \(-10^5\)</td></tr>
+        <tr><td>\(\D\)<br>décimaux</td><td>Les nombres pouvant s'écrire \(\frac{a}{10^n}\) avec \(a\in\Z\) et \(n\in\N\) : ce sont les nombres ayant un nombre <strong>fini</strong> de chiffres après la virgule.</td><td>\(5{,}5\) ; \(10^{-3}\)</td></tr>
+        <tr><td>\(\Q\)<br>rationnels</td><td>Les nombres pouvant s'écrire comme le quotient \(\frac{a}{b}\) de deux entiers, avec \(b\neq0\). Un nombre qui n'est pas rationnel est <strong>irrationnel</strong>.</td><td>\(\frac{1}{3}\)</td></tr>
+        <tr><td>\(\R\)<br>réels</td><td>L'ensemble des abscisses des points d'une droite graduée : tous les nombres, rationnels ou irrationnels.</td><td>\(\pi\) ; \(\sqrt{2}\)</td></tr>
+      </tbody>
+    </table></div>
+    <figure class="f-schema"><svg class="sv couronnes" viewBox="0 0 560 300" role="img" aria-label="Schéma d'inclusion des ensembles de nombres en cinq couronnes">
+      <ellipse cx="280" cy="150" rx="270" ry="140" class="anneau"/>
+      <ellipse cx="300" cy="155" rx="215" ry="112" class="anneau"/>
+      <ellipse cx="315" cy="160" rx="160" ry="85" class="anneau"/>
+      <ellipse cx="325" cy="163" rx="108" ry="60" class="anneau"/>
+      <ellipse cx="330" cy="165" rx="58" ry="36" class="anneau"/>
+      <g style="font-size:18px"><text x="274" y="28" class="gras">ℝ</text><text x="293" y="60" class="gras">ℚ</text><text x="307" y="94" class="gras">𝔻</text><text x="316" y="120" class="gras">ℤ</text><text x="322" y="147" class="gras">ℕ</text></g>
+      <g style="font-size:16px"><text x="306" y="172">0 ; 7</text><text x="234" y="170">−3</text><text x="398" y="170">−12</text>
+      <text x="164" y="170">2,5</text><text x="420" y="200">10⁻³</text>
+      <text x="104" y="170">1/3</text><text x="477" y="170">−2/7</text>
+      <text x="40" y="170">π</text><text x="110" y="232">√2</text></g>
+      <text x="300" y="191" class="petit">√25 = 5</text>
+    </svg><figcaption>Le schéma d'inclusion : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ</figcaption></figure>
+    <div class="f-retiens"><div class="f-etiquette">Règle de placement et symboles <span class="etoile">★ par cœur</span></div>
+      <ul>
+        <li><strong>Règle</strong> : on place un nombre dans le <strong>plus petit ensemble</strong> auquel il appartient. Ce schéma s'appelle le <strong>schéma d'inclusion des ensembles de nombres</strong>.</li>
+        <li>Un <strong>élément appartient</strong> (\(\in\)) ou n'appartient pas (\(\notin\)) à un ensemble : \(3\in\N\) ; \(-3\notin\N\).</li>
+        <li>Un <strong>ensemble est inclus</strong> (\(\subset\)) ou non inclus (\(\not\subset\)) dans un ensemble : \(\{5\,;10\}\subset\N\) ; \(\{-3\,;4\}\not\subset\N\) ; \(\N\subset\Z\).</li>
+      </ul>
+      <div class="formule">\[\N\subset\Z\subset\D\subset\Q\subset\R\]</div>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Avant de placer un nombre : le simplifier d'abord</div>
+      <div class="calc">\[\begin{aligned}2^{-2}&=\tfrac{1}{4}=0{,}25&&\to\ \D\\ \tfrac{2{,}8}{-0{,}7}&=-4&&\to\ \Z\\ \left(\tfrac{1}{\sqrt{30}}\right)^2&=\tfrac{1}{30}&&\to\ \Q\\ \sqrt{169}&=13&&\to\ \N\\ \tfrac{5\pi}{6}&&&\to\ \R\end{aligned}\]<p class="com">\(\frac{5\pi}{6}\) est irrationnel car \(\pi\) l'est.</p></div>
+    </div>
+    <div class="f-def"><b>Propriété 1 — Savoir si un rationnel est décimal <span class="etoile">★ par cœur</span></b>Une fraction <strong>irréductible</strong> est décimale si et seulement si son dénominateur peut s'écrire sous la forme \(2^n\times5^m\), avec \(n\in\N\) et \(m\in\N\).</div>
+    <div class="f-def"><b>Propriété 2 — Racine d'un entier <span class="etoile">★ par cœur</span></b>Soit \(n\) un entier naturel. Si \(n\) est un carré parfait, alors \(\sqrt{n}\) est un entier naturel. Si \(n\) n'est pas un carré parfait, alors \(\sqrt{n}\) est un nombre irrationnel.</div>
+    <div class="demo"><div class="f-etiquette">Rédactions types à savoir refaire</div>
+      <p><strong>Démontrer que \(\frac{1}{3}\) n'est pas décimal.</strong> \(\frac{1}{3}\) est une fraction irréductible. Son dénominateur 3 ne peut pas s'écrire sous la forme \(2^n\times5^m\) avec \(n\in\N\) et \(m\in\N\). Donc, d'après la propriété 1, \(\frac{1}{3}\) n'est pas un nombre décimal.</p>
+      <p><strong>Démontrer que \(\frac{56}{350}\) est décimal.</strong> On rend d'abord la fraction irréductible :</p>
+      <div class="calc">\[\frac{56}{350}=\frac{8\times7}{50\times7}=\frac{8}{50}=\frac{4}{25}\]</div>
+      <p>\(\frac{4}{25}\) est irréductible et \(25=2^0\times5^2\). Donc, d'après la propriété 1, \(\frac{56}{350}\) est un nombre décimal.</p>
+      <p><strong>Démontrer que \(\sqrt{2}\) est irrationnel.</strong> 2 est un entier naturel qui n'est pas un carré parfait (\(1^2=1\) et \(2^2=4\)). Donc, d'après la propriété 2, \(\sqrt{2}\) est un nombre irrationnel.</p>
+    </div>
+    <div class="f-question"><div class="f-etiquette">Vrai ou faux : la règle</div><p>Pour prouver qu'une affirmation est <strong>fausse</strong>, un seul <strong>contre-exemple chiffré</strong> suffit. Par exemple, « tout rationnel est décimal » est faux : \(\frac{1}{3}\) est rationnel mais pas décimal. Pour prouver qu'elle est <strong>vraie</strong>, il faut un raisonnement général : un exemple ne suffit pas.</p></div>
+    <div class="f-exemple"><div class="f-etiquette">La mnémotechnique de π (demandée à l'interro n°2)</div>
+      <p class="mnemo"><span>Que<small>3</small></span><span>j'<small>1</small></span><span>aime<small>4</small></span><span>à<small>1</small></span><span>faire<small>5</small></span><span>apprendre<small>9</small></span><span>un<small>2</small></span><span>nombre<small>6</small></span><span>utile<small>5</small></span><span>aux<small>3</small></span><span>sages<small>5</small></span></p>
+      <p>Chaque mot compte autant de lettres que le chiffre correspondant : \(\pi\approx3{,}1415926535\). N'oublie pas le premier mot, « Que » : il donne le 3.</p>
+    </div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc C1</div><ul><li>Les 5 ensembles avec leur définition, le schéma des couronnes et la règle de placement.</li><li>\(\in\) ou \(\subset\) : quand utiliser lequel.</li><li>Les propriétés 1 et 2, et les 3 rédactions types.</li><li>La phrase de \(\pi\).</li></ul></div>
+
+    <div class="bloc"><b>C2</b>Intervalles, intersection, réunion</div>
+    <div class="f-def"><b>Intervalle <span class="etoile">★ par cœur</span></b>Pour noter un ensemble de nombres compris entre deux valeurs, on utilise des <strong>crochets</strong>. Cette notation s'appelle un <strong>intervalle</strong>, et les deux valeurs sont appelées les <strong>bornes</strong>. Elles peuvent être incluses ou non dans l'intervalle. Un intervalle est <strong>borné</strong> lorsque les valeurs qui l'encadrent sont des réels.</div>
+    <p>\([13\,;15[\) est <strong>fermé en 13</strong> (crochet tourné vers l'intérieur) et <strong>ouvert en 15</strong> (crochet tourné vers l'extérieur). 13 est la <strong>borne inférieure</strong>, 15 la <strong>borne supérieure</strong>. On écrit \(x\in[13\,;15[\iff13\leq x<15\), où \(\iff\) est le symbole d'équivalence.</p>
+    <div class="f-table-w"><table>
+      <thead><tr><th>Intervalle</th><th>Inégalité</th><th>En français</th></tr></thead>
+      <tbody>
+        <tr><td>\([a\,;b]\)</td><td>\(a\leq x\leq b\)</td><td>\(x\) est compris entre \(a\) et \(b\), bornes incluses</td></tr>
+        <tr><td>\(]a\,;b[\)</td><td>\(a<x<b\)</td><td>\(x\) est strictement compris entre \(a\) et \(b\)</td></tr>
+        <tr><td>\([a\,;+\infty[\)</td><td>\(x\geq a\)</td><td>\(x\) est supérieur ou égal à \(a\)</td></tr>
+        <tr><td>\(]a\,;+\infty[\)</td><td>\(x>a\)</td><td>\(x\) est strictement supérieur à \(a\)</td></tr>
+        <tr><td>\(]-\infty\,;b]\)</td><td>\(x\leq b\)</td><td>\(x\) est inférieur ou égal à \(b\)</td></tr>
+        <tr><td>\(]-\infty\,;b[\)</td><td>\(x<b\)</td><td>\(x\) est strictement inférieur à \(b\)</td></tr>
+      </tbody>
+    </table></div>
+    <div class="f-retiens"><div class="f-etiquette">À retenir <span class="etoile">★ par cœur</span></div><ul>
+      <li>En \(+\infty\) et en \(-\infty\), le crochet est <strong>toujours ouvert</strong>.</li>
+      <li>L'ordre des bornes compte : \(]15\,;13]\) n'existe pas.</li>
+      <li>Un ensemble à un seul élément est un <strong>singleton</strong> : \([4\,;4]=\{4\}\). L'ensemble qui ne contient aucun élément est l'<strong>ensemble vide</strong>, noté \(\varnothing\) : \(]4\,;4[\,=\varnothing\).</li>
+      <li>Le nombre d'éléments d'un ensemble fini \(A\) est son <strong>cardinal</strong>, noté \(\operatorname{card}(A)\). Exemple : \(\operatorname{card}(\{3\,;4\})=2\).</li>
+    </ul></div>
+    <div class="f-def"><b>Intersection, réunion, privé de <span class="etoile">★ par cœur</span></b>
+      <p>\(A\cap B\) (« A inter B ») : les éléments qui sont <strong>à la fois</strong> dans \(A\) <strong>et</strong> dans \(B\).</p>
+      <p>\(A\cup B\) (« A union B ») : les éléments qui sont dans \(A\) <strong>ou</strong> dans \(B\) (au moins l'un des deux). C'est le symbole qui permet de réunir deux ensembles.</p>
+      <p>\(A\setminus B\) (« A privé de B ») : les éléments de \(A\) qui ne sont pas dans \(B\).</p></div>
+    <figure class="f-schema"><svg class="sv" viewBox="0 0 560 190" role="img" aria-label="Droite graduée avec A = [-1 ; 3[ et B = [1 ; 5]">
+      <line x1="20" y1="120" x2="540" y2="120" class="ax"/>
+      <g class="petit"><text x="74" y="146">−2</text><text x="134" y="146">−1</text><text x="198" y="146">0</text><text x="258" y="146">1</text><text x="318" y="146">2</text><text x="378" y="146">3</text><text x="438" y="146">4</text><text x="498" y="146">5</text></g>
+      <path class="ax" d="M80 114v12M140 114v12M200 114v12M260 114v12M320 114v12M380 114v12M440 114v12M500 114v12"/>
+      <path class="c" d="M140 70 H380"/><path class="c" d="M148 60 H140 V80 H148"/><path class="c" d="M388 60 H380 V80 H388"/>
+      <text x="220" y="54" class="gras" style="fill:var(--c)">A = [−1 ; 3[</text>
+      <path class="c2" d="M260 96 H500"/><path class="c2" d="M268 86 H260 V106 H268"/><path class="c2" d="M492 86 H500 V106 H492"/>
+      <text x="410" y="84" class="gras" style="fill:var(--mid)">B = [1 ; 5]</text>
+      <rect x="260" y="160" width="120" height="10" rx="4" style="fill:var(--ok)"/>
+      <text x="390" y="170" class="petit">les deux à la fois : A ∩ B</text>
+    </svg><figcaption>On trace A et B sur la même droite, chacun d'une couleur, puis on lit.</figcaption></figure>
+    <div class="f-exemple"><div class="f-etiquette">Lecture</div>
+      <p>\(A\cap B=[1\,;3[\) : là où les deux traits se superposent. 1 est dans B (fermé) et dans A ; 3 n'est pas dans A (ouvert), donc pas dans l'intersection.</p>
+      <p>\(A\cup B=[-1\,;5]\) : tout ce qui est couvert par au moins un trait.</p>
+      <p>\(]-\infty\,;0[\,\cap\,[2\,;+\infty[\,=\varnothing\) : les traits ne se touchent pas.</p>
+    </div>
+    <div class="f-retiens"><div class="f-etiquette">Les notations de \(\R\) <span class="etoile">★ par cœur</span></div>
+      <div class="f-table-w"><table><tbody>
+        <tr><td>\(\R^*=\R\setminus\{0\}=\,]-\infty\,;0[\,\cup\,]0\,;+\infty[\)</td><td>les réels non nuls</td></tr>
+        <tr><td>\(\R^+=[0\,;+\infty[\)</td><td>les réels positifs</td></tr>
+        <tr><td>\(\R^-=\,]-\infty\,;0]\)</td><td>les réels négatifs</td></tr>
+        <tr><td>\(\R^{+*}=\,]0\,;+\infty[\)</td><td>les réels strictement positifs</td></tr>
+        <tr><td>\(\R^{-*}=\,]-\infty\,;0[\)</td><td>les réels strictement négatifs</td></tr>
+        <tr><td>\(\R\setminus\Q\)</td><td>les nombres irrationnels</td></tr>
+      </tbody></table></div>
+      <p>Exemples : \(\R^-\cap\R^*=\R^{-*}\) (0 est retiré par \(\R^*\)) · \(\R^-\cup\R^*=\R\) · \(\N\cap\Z=\N\) · \(\N\cup\Z=\Z\).</p>
+    </div>
+    <div class="f-piege"><div class="f-etiquette">Pièges vus dans ton DST</div><ul>
+      <li>\([2\,;5]\not\subset\,]2\,;5]\) : 2 est dans le premier, pas dans le second.</li>
+      <li>\(0{,}5\notin\R^-\) : 0,5 est positif.</li>
+      <li>Pour \(x\leq-3\), écris « \(x\) est inférieur ou égal à \(-3\) », et non « compris entre \(-\infty\) et \(-3\) ».</li>
+    </ul></div>
+    <div class="blanche"><div class="f-etiquette">Feuille blanche — bloc C2</div><ul><li>La définition d'un intervalle et d'un intervalle borné, mot pour mot.</li><li>Le tableau intervalle / inégalité / français.</li><li>\(\cap\), \(\cup\), \(\setminus\), singleton, \(\varnothing\), cardinal, et le tableau des notations de \(\R\).</li></ul></div>
+  </section>
+
+  <!-- ================= CORRECTIONS ================= -->
+  <section class="f-section saut" id="notes" data-court="À corriger dans tes notes">
+    <h2><span class="n">!</span>À corriger dans tes notes</h2>
+    <p>En relisant ton cahier, j'ai trouvé ces erreurs. Corrige-les au stylo rouge <strong>dans ton cahier</strong>, pour ne pas apprendre une version fausse.</p>
+    <div class="f-table-w"><table class="corr">
+      <thead><tr><th>Ce qui est écrit</th><th>Ce qu'il faut écrire</th><th>Où</th></tr></thead>
+      <tbody>
+        <tr><td>« On divise par un nombre positif, on change donc le sens de l'inégalité »</td><td>On divise par un nombre positif : on <strong>ne change pas</strong> le sens de l'inégalité.</td><td>Cours, séq. 2, « 3. Inéquations »</td></tr>
+        <tr><td>« 2 est un nombre irrationnel »</td><td>« 2 n'est pas un carré parfait. Donc, d'après la propriété 2, \(\sqrt{2}\) est un nombre irrationnel. »</td><td>Cours, séq. 2, Application b)</td></tr>
+        <tr><td>\(\left(\sqrt{a}+\sqrt{b}\right)^2=\left(\sqrt{a}\right)^2+2\times\sqrt{a}+\sqrt{b}+\dots\)</td><td>\(\left(\sqrt{a}+\sqrt{b}\right)^2=\left(\sqrt{a}\right)^2+2\sqrt{a}\sqrt{b}+\left(\sqrt{b}\right)^2\)</td><td>Démonstration de la propriété 3</td></tr>
+        <tr><td>« \(\sqrt{b}=0\) donc \(2\sqrt{a}\sqrt{b}>0\) »</td><td>« \(\sqrt{b}>0\) donc \(2\sqrt{a}\sqrt{b}>0\) »</td><td>Démonstration de la propriété 3</td></tr>
+        <tr><td>\(\frac{7}{5}\notin\D\)</td><td>\(\frac{7}{5}=1{,}4=\frac{14}{10}\), donc \(\frac{7}{5}\in\D\)</td><td>Exercice 4, séq. 2</td></tr>
+        <tr><td>« \(\Q\not\subset\D\) donc tout rationnel n'est pas décimal »</td><td>« Faux : \(\frac{1}{3}\) est rationnel mais n'est pas décimal » (un contre-exemple)</td><td>Exercice 6 c), séq. 2</td></tr>
+        <tr><td>\(10{,}5\times10^{-5}=\frac{105}{10^4}\)</td><td>\(10{,}5\times10^{-5}=105\times10^{-6}=\frac{105}{10^6}\)</td><td>Exercice 3, 2), séq. 2</td></tr>
+        <tr><td>\(-12{,}817<-\sqrt{164}<12{,}816\)</td><td>\(-12{,}807<-\sqrt{164}<-12{,}806\)</td><td>Exercice 15 e), séq. 2</td></tr>
+        <tr><td>\(C=9\sqrt{6}+4\sqrt{6}+20\sqrt{6}=23\sqrt{6}\)</td><td>\(C=33\sqrt{6}\), car \(9+4+20=33\)</td><td>Exercice 3, racines carrées</td></tr>
+        <tr><td>Ex. 6.3 : « ils sont égaux », sans justification</td><td>Montrer d'abord que \(A>0\) : \(5\sqrt{6}=\sqrt{150}>\sqrt{49}=7\), donc \(A=5\sqrt{6}-7>0\).</td><td>Exercice 6, racines carrées</td></tr>
+      </tbody>
+    </table></div>
+    <p class="f-source">Il manque aussi dans ton cahier le symbole \(\cap\) (intersection), que ton prof annonce pour le DST : il est dans le bloc C2.</p>
+  </section>
+
+  <section class="f-section" id="pieges" data-court="10 pièges">
+    <h2><span class="n">10</span>Les 10 pièges à relire vendredi matin</h2>
+    <ol class="pieges">
+      <li>\(2^{-2}=\frac{1}{4}\). Un exposant négatif donne un inverse, jamais un nombre négatif.</li>
+      <li>« Factoriser » : la réponse finale est un <strong>produit</strong>. Si elle finit par « + … », recommence.</li>
+      <li>Un « − » devant une parenthèse change <strong>tous</strong> les signes à l'intérieur.</li>
+      <li>\(\sqrt{a+b}\neq\sqrt{a}+\sqrt{b}\) et \(\sqrt{a-b}\neq\sqrt{a}-\sqrt{b}\).</li>
+      <li>\(\sqrt{a^2}=a\) seulement si \(a\geq0\). Sinon, c'est \(-a\).</li>
+      <li>\(A^2=B^2\) : regarde les signes avant de dire « égaux » ou « opposés ».</li>
+      <li>Multiplier ou diviser par un <strong>négatif</strong> : on change le sens de l'inégalité. Par un positif : on ne le change pas.</li>
+      <li>Décimal ? D'abord rendre la fraction <strong>irréductible</strong>, ensuite chercher \(2^n\times5^m\).</li>
+      <li>« Faux » se prouve par un contre-exemple chiffré. Toute réponse non justifiée vaut 0.</li>
+      <li>\(\in\) pour un élément, \(\subset\) pour un ensemble ; en \(\pm\infty\), le crochet est toujours ouvert.</li>
+    </ol>
+    <div class="f-question"><div class="f-etiquette">Le jour du DST</div><ul>
+      <li>Les exercices peuvent se traiter dans le désordre : <strong>commence par ce que tu sais faire</strong> et ne laisse aucun exercice entièrement blanc.</li>
+      <li>Une démonstration du cours, ce sont des points sûrs si tu l'as apprise.</li>
+      <li>Garde 5 minutes à la fin pour relire les signes et les additions.</li>
+    </ul></div>
+  </section>
+  <p class="f-fin">Fin du cours · Révisions Marcus</p>
+</main>
+</body>
+</html>

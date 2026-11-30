@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30-2",
+  "version": "2026-11-30-4",
   "matieres": [
     {
       "id": "histoire",
@@ -213,10 +213,18 @@
             {
               "id": "math-dst0412-cours",
               "type": "fiche",
-              "titre": "Cours à apprendre",
-              "detail": "9 blocs · démonstrations · à corriger dans tes notes · 10 pièges",
+              "titre": "Cours complet au propre",
+              "detail": "Tout le cours en 9 blocs · démonstrations · à corriger dans tes notes",
               "fichier": "contenus/maths/dst-04-12-cours.html",
-              "pdf": "contenus/maths/dst-04-12-cours-imprimable.pdf"
+              "pdf": "contenus/maths/dst-04-12-cours-imprimable-v2.pdf"
+            },
+            {
+              "id": "math-dst0412-fiche",
+              "type": "fiche",
+              "titre": "Fiche par cœur",
+              "detail": "L'essentiel à réciter · squelettes des démonstrations · Teste-toi",
+              "fichier": "contenus/maths/dst-04-12-fiche.html",
+              "pdf": "contenus/maths/dst-04-12-fiche-imprimable.pdf"
             }
           ]
         },
@@ -232,7 +240,7 @@
               "titre": "Coup de pouce pour le DM",
               "detail": "Méthodes et exemples corrigés · exos 1 à 3 et 4.1)a)",
               "fichier": "contenus/maths/fonctions-dm-coup-de-pouce.html",
-              "pdf": "contenus/maths/fonctions-dm-coup-de-pouce-imprimable.pdf"
+              "pdf": "contenus/maths/fonctions-dm-coup-de-pouce-imprimable-v2.pdf"
             }
           ]
         }
