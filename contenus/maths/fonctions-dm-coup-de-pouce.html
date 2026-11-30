@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maths · Coup de pouce pour le DM — Notion de fonction</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<script src="../commun/fiche.js" defer></script>
+<style>
+.m{font-variant-numeric:tabular-nums;white-space:nowrap}
+.r{white-space:nowrap}
+.r > span{border-top:1.6px solid currentColor;padding:1px 2px 0;margin-left:1px}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.9em;line-height:1.15;margin:0 2px}
+.fr > span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}
+.fr > span:last-child{padding:1px 3px 0}
+.calc{margin:10px 0;padding:10px 14px;border-radius:14px;background:var(--papier-2);border:1px solid var(--trait);display:grid;gap:7px;overflow-x:auto}
+.calc > div{white-space:normal}
+.calc .com{display:block;color:var(--doux);font-size:.84rem;font-style:italic}
+.calc .res{font-weight:800;color:var(--c)}
+.tab{display:block;width:fit-content;max-width:100%;margin:6px 0}
+.tab table{width:auto;text-align:center}
+.tab th,.tab td{text-align:center;padding:7px 14px;border-right:1px solid var(--trait)}
+.tab th:first-child,.tab td:first-child{font-style:italic}
+.ton{margin-top:10px;padding:10px 14px;border-radius:14px;border:1px dashed color-mix(in srgb,var(--c) 55%,transparent)}
+.ton b:first-child{color:var(--c)}
+.coche{list-style:none;padding:0}
+.coche li{padding-left:30px;position:relative;margin:8px 0}
+.coche li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:6px;border:2px solid var(--c)}
+@media print{
+  body{font-size:10.5pt;line-height:1.42}
+  .f-hero{padding:0 0 4px}.f-hero h1{font-size:21pt}.f-chips{display:none}
+  .f-carte,.f-def,.f-retiens,.f-piege,.f-methode,.f-exemple,.f-question{padding:8px 12px;margin:7px 0;break-inside:avoid}
+  .calc{padding:6px 10px;gap:4px;break-inside:avoid}
+  .f-exemple{break-inside:auto}
+}
+</style>
+</head>
+<body data-matiere="maths">
+<main class="f-page">
+  <header class="f-hero">
+    <div class="f-sur">Maths · Seconde · Séquence 4</div>
+    <h1>Coup de pouce pour ton DM</h1>
+    <p class="f-sous">Notion de fonction — exercices 1 à 3 et 4.1)a). Ici, tu as les méthodes et des exemples corrigés sur d'<strong>autres</strong> énoncés. Les réponses, c'est toi qui les trouves.</p>
+    <div class="f-chips"><span class="f-chip">Méthodes, pas les réponses</span><span class="f-chip">Exemples corrigés</span><span class="f-chip">Pièges à éviter</span></div>
+  </header>
+
+  <section class="f-section" id="s0" data-court="Vocabulaire">
+    <h2><span class="n">0</span>Les 4 mots à avoir en tête</h2>
+    <p>Tout le DM repose sur ces mots. Relis-les dans ton cours avant de commencer : si ton prof a une formulation précise, c'est la sienne qui compte.</p>
+    <div class="f-def"><b>Fonction</b>Une fonction <em>f</em> associe à <strong>chaque</strong> nombre <em>x</em> de son ensemble de définition <strong>un seul</strong> nombre, noté <em>f</em>(<em>x</em>). On écrit <em>f</em>&nbsp;: <em>x</em> ⟼ <em>f</em>(<em>x</em>).</div>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Image</b><em>f</em>(<em>x</em>) est l'image de <em>x</em>. Un nombre a <strong>une seule</strong> image.</div>
+      <div class="f-def"><b>Antécédent</b><em>x</em> est un antécédent de <em>y</em> si <em>f</em>(<em>x</em>) = <em>y</em>. Un nombre peut avoir 0, 1 ou plusieurs antécédents.</div>
+    </div>
+    <div class="f-def"><b>Ensemble de définition</b>L'ensemble de tous les nombres <em>x</em> qui ont une image par <em>f</em>. On le note 𝒟<sub><em>f</em></sub> : c'est un intervalle ou un ensemble entre accolades, comme en séquence 2.</div>
+    <div class="f-retiens"><div class="f-etiquette">Le réflexe</div><p><strong>Image</strong> : je pars de <em>x</em> et je trouve <em>f</em>(<em>x</em>). <strong>Antécédent</strong> : je pars de <em>f</em>(<em>x</em>) et je cherche <em>x</em>. Ne les inverse jamais : c'est le piège n°1 du chapitre.</p></div>
+  </section>
+
+  <section class="f-section" id="s1" data-court="Exo 1">
+    <h2><span class="n">1</span>Définir une fonction à partir d'une situation</h2>
+    <div class="f-methode"><div class="f-etiquette">Méthode — 3 choses à donner</div>
+      <ol class="f-etapes">
+        <li><strong>La variable</strong> : quelle grandeur change ? Donne-lui une lettre et dis ce qu'elle représente, avec son unité.</li>
+        <li><strong>L'ensemble de définition</strong> : quelles valeurs peut-elle prendre (minimum, maximum) ? Écris-le sous forme d'intervalle. Crochet fermé si la borne est autorisée.</li>
+        <li><strong>L'expression</strong> : comment calcule-t-on le résultat à partir de la variable ? Puis rédige la phrase complète.</li>
+      </ol>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemple corrigé (autre situation)</div>
+      <p><em>Un parking coûte 2,40 € de l'heure. On peut y rester au minimum 1 h et au maximum 12 h.</em></p>
+      <p>① La variable : <em>t</em>, la durée de stationnement en heures.<br>② <em>t</em> peut aller de 1 à 12, bornes comprises : <span class="m"><em>t</em> ∈ [1 ; 12]</span>.<br>③ Le prix, c'est 2,40 € multiplié par le nombre d'heures.</p>
+      <p><strong>Rédaction :</strong> « Soit <em>p</em> la fonction définie sur [1 ; 12] par <em>p</em>(<em>t</em>) = 2,40<em>t</em>, où <em>t</em> est la durée en heures et <em>p</em>(<em>t</em>) le prix payé en euros. »</p>
+    </div>
+    <div class="ton"><b>À toi :</b> même démarche pour la station-service. Repère dans l'énoncé le minimum, le maximum et le prix unitaire.</div>
+  </section>
+
+  <section class="f-section" id="s2" data-court="Exo 2">
+    <h2><span class="n">2</span>Est-ce que c'est une fonction ?</h2>
+    <div class="f-retiens"><div class="f-etiquette">Le test</div><p>C'est une fonction si <strong>chaque valeur de départ donne un seul résultat</strong>. Pose-toi la question : « Pour <em>une</em> valeur de départ, peut-il y avoir <em>deux</em> résultats ? » Si oui, ce n'est pas une fonction.</p></div>
+    <div class="f-exemple"><div class="f-etiquette">Exemple corrigé (autre situation)</div>
+      <p><em>Pendant une journée, on relève la température toutes les heures.</em></p>
+      <p><strong>a)</strong> On associe à chaque heure la température. À une heure donnée, le thermomètre n'indique qu'<strong>une seule</strong> température. <strong>C'est une fonction.</strong></p>
+      <p><strong>b)</strong> On associe à chaque température la ou les heures. La température peut monter le matin puis redescendre le soir : 14 °C peut être relevée à 10 h <strong>et</strong> à 19 h. Une même valeur de départ donne deux résultats. <strong>Ce n'est pas une fonction.</strong></p>
+    </div>
+    <div class="ton"><b>À toi :</b> imagine toute la plongée de Benoît, de la descente à la remontée. Une même pression peut-elle se retrouver à deux moments différents ? Justifie par une phrase, comme dans l'exemple.</div>
+  </section>
+
+  <section class="f-section" id="s3" data-court="Exo 3">
+    <h2><span class="n">3</span>Lire un tableau de valeurs (vrai ou faux)</h2>
+    <div class="f-exemple"><div class="f-etiquette">Exemple corrigé (autre tableau)</div>
+      <div class="f-table-w tab"><table><thead><tr><th>x</th><th>−3</th><th>0</th><th>2</th><th>5</th><th>7</th></tr></thead><tbody><tr><td>g(x)</td><td>6</td><td>1</td><td>6</td><td>0</td><td>2</td></tr></tbody></table></div>
+      <ul>
+        <li><strong>Ensemble de définition</strong> : seulement les nombres de la <strong>1<sup>re</sup> ligne</strong> → 𝒟<sub><em>g</em></sub> = {−3 ; 0 ; 2 ; 5 ; 7}. Ce n'est <strong>pas</strong> l'intervalle [−3 ; 7] : le nombre 1, par exemple, n'a pas d'image.</li>
+        <li><strong>Image de 2</strong> : je cherche 2 sur la 1<sup>re</sup> ligne et je lis en dessous → <em>g</em>(2) = 6.</li>
+        <li><strong>Antécédents de 6</strong> : je cherche 6 sur la 2<sup>e</sup> ligne et je lis au-dessus → −3 et 2. 6 a deux antécédents, c'est permis.</li>
+        <li>« <em>g</em>(6) = 5 » ? <strong>Faux</strong> : 6 n'est pas sur la 1<sup>re</sup> ligne, donc <em>g</em>(6) n'existe pas.</li>
+      </ul>
+    </div>
+    <div class="f-piege"><div class="f-etiquette">Pièges</div>
+      <ul>
+        <li>« Un nombre a deux images » : c'est <strong>toujours faux</strong>, par définition d'une fonction.</li>
+        <li>Lire dans le mauvais sens : l'image se lit <strong>en dessous</strong>, l'antécédent <strong>au-dessus</strong>.</li>
+      </ul>
+    </div>
+    <div class="f-question"><div class="f-etiquette">Rédaction attendue</div><p>Comme dans tes DST : <strong>toute réponse non justifiée ne compte pas</strong>. Écris « Vrai, car… » ou « Faux, car… » et cite la case du tableau. Pour un « faux », donne la bonne valeur.</p></div>
+  </section>
+
+  <section class="f-section" id="s4" data-court="Exo 4.1)a)">
+    <h2><span class="n">4</span>Calculer des images avec des racines carrées</h2>
+    <p>C'est exactement ce qui tombera <strong>vendredi</strong> : identités remarquables et racines carrées. Prends ton temps et détaille chaque ligne.</p>
+    <div class="f-methode"><div class="f-etiquette">Méthode</div>
+      <ol class="f-etapes">
+        <li><strong>Remplace <em>x</em> par le nombre, entre parenthèses</strong>, partout dans l'expression.</li>
+        <li><strong>Calcule le carré</strong> : identité remarquable si c'est (<em>a</em> + <em>b</em>)² ou (<em>a</em> − <em>b</em>)², et (<span class="r">√<span>a</span></span>)² = <em>a</em>.</li>
+        <li><strong>Distribue</strong> le coefficient devant <em>x</em>, avec son signe.</li>
+        <li><strong>Regroupe</strong> d'un côté les nombres entiers, de l'autre les termes en √.</li>
+        <li>S'il reste une racine au dénominateur, <strong>multiplie en haut et en bas par cette racine</strong>, puis mets tout au même dénominateur.</li>
+      </ol>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Exemples corrigés avec une autre fonction</div>
+      <p>On prend <em>k</em>(<em>x</em>) = <em>x</em>² − 4<em>x</em> + 2.</p>
+      <p><strong>Avec un « moins racine » :</strong></p>
+      <div class="calc">
+        <div><em>k</em>(−<span class="r">√<span>5</span></span>) = (−<span class="r">√<span>5</span></span>)² − 4 × (−<span class="r">√<span>5</span></span>) + 2</div>
+        <div>= 5 + 4<span class="r">√<span>5</span></span> + 2 <span class="com">(−√5)² = 5 ; −4 × (−√5) = +4√5</span></div>
+        <div class="res">= 7 + 4<span class="r">√<span>5</span></span></div>
+      </div>
+      <p><strong>Avec une identité remarquable :</strong></p>
+      <div class="calc">
+        <div><em>k</em>(2 − <span class="r">√<span>3</span></span>) = (2 − <span class="r">√<span>3</span></span>)² − 4(2 − <span class="r">√<span>3</span></span>) + 2</div>
+        <div>= (4 − 4<span class="r">√<span>3</span></span> + 3) − 8 + 4<span class="r">√<span>3</span></span> + 2 <span class="com">(a − b)² = a² − 2ab + b² avec a = 2, b = √3</span></div>
+        <div>= 7 − 4<span class="r">√<span>3</span></span> − 8 + 4<span class="r">√<span>3</span></span> + 2</div>
+        <div class="res">= 1</div>
+      </div>
+      <p><strong>Avec une racine au dénominateur :</strong></p>
+      <div class="calc">
+        <div><em>k</em>(<span class="fr"><span>1</span><span><span class="r">√<span>3</span></span></span></span>) = (<span class="fr"><span>1</span><span><span class="r">√<span>3</span></span></span></span>)² − 4 × <span class="fr"><span>1</span><span><span class="r">√<span>3</span></span></span></span> + 2</div>
+        <div>= <span class="fr"><span>1</span><span>3</span></span> − <span class="fr"><span>4</span><span><span class="r">√<span>3</span></span></span></span> + 2</div>
+        <div>= <span class="fr"><span>1</span><span>3</span></span> − <span class="fr"><span>4<span class="r">√<span>3</span></span></span><span>3</span></span> + <span class="fr"><span>6</span><span>3</span></span> <span class="com">on multiplie 4/√3 en haut et en bas par √3 ; 2 = 6/3</span></div>
+        <div class="res">= <span class="fr"><span>7 − 4<span class="r">√<span>3</span></span></span><span>3</span></span></div>
+      </div>
+    </div>
+    <div class="f-piege"><div class="f-etiquette">Pièges (déjà vus dans tes copies)</div>
+      <ul>
+        <li><strong>Les parenthèses</strong> : (−<span class="r">√<span>2</span></span>)² = 2, mais sans parenthèses, −<span class="r">√<span>2</span></span>² = −2.</li>
+        <li><strong>Le double produit</strong> : (1 − <span class="r">√<span>3</span></span>)² n'est pas 1 − 3. Il y a toujours le terme −2<em>ab</em>.</li>
+        <li><strong>Le signe devant la parenthèse</strong> : −3(1 − <span class="r">√<span>3</span></span>) = −3 <strong>+</strong> 3<span class="r">√<span>3</span></span>.</li>
+      </ul>
+    </div>
+    <div class="ton"><b>Vérifie-toi :</b> ton prof a donné les résultats de l'exercice 4. Si tu ne trouves pas pareil, ne recopie pas le résultat : cherche d'abord une erreur de signe ou un double produit oublié.</div>
+  </section>
+
+  <section class="f-section" id="s5" data-court="Avant de rendre">
+    <h2><span class="n">5</span>Avant de rendre ton DM</h2>
+    <ul class="coche">
+      <li>Exo 1 : j'ai donné la variable, l'ensemble de définition <strong>et</strong> l'expression, dans une phrase complète.</li>
+      <li>Exo 2 : chaque réponse est justifiée par une phrase avec un exemple de situation.</li>
+      <li>Exo 3 : chaque « vrai » ou « faux » est justifié avec la case du tableau.</li>
+      <li>Exo 4 : une ligne par étape, les « = » alignés, résultat simplifié au maximum.</li>
+    </ul>
+  </section>
+  <p class="f-fin">Fin du coup de pouce · Révisions Marcus</p>
+</main>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-26-3",
+  "version": "2026-11-30-1",
   "matieres": [
     {
       "id": "histoire",
@@ -203,7 +203,24 @@
       "couleur": "#2a62c4",
       "couleurNuit": "#7fa6ff",
       "pictogramme": "compas",
-      "chapitres": []
+      "chapitres": [
+        {
+          "id": "fonctions-1",
+          "titre": "Notion de fonction (1re partie)",
+          "sousTitre": "Séquence 4 · DM du 1er décembre",
+          "ajoute": "2026-11-30",
+          "ressources": [
+            {
+              "id": "math-fonctions-dm-pouce",
+              "type": "fiche",
+              "titre": "Coup de pouce pour le DM",
+              "detail": "Méthodes et exemples corrigés · exos 1 à 3 et 4.1)a)",
+              "fichier": "contenus/maths/fonctions-dm-coup-de-pouce.html",
+              "pdf": "contenus/maths/fonctions-dm-coup-de-pouce-imprimable.pdf"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "physique-chimie",
