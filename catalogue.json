@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-06-3",
+  "version": "2026-12-06-6",
   "matieres": [
     {
       "id": "histoire",
@@ -172,26 +172,26 @@
             {
               "id": "fr-justice-fiche",
               "type": "fiche",
-              "titre": "Fiche de révision",
-              "detail": "Notions, exposés, L'Auberge rouge, méthode",
+              "titre": "1 · Rappel de cours",
+              "detail": "Le savoir à mobiliser · la méthodologie",
               "fichier": "contenus/francais/justice-fiche.html",
-              "pdf": "contenus/francais/justice-fiche-imprimable.pdf"
+              "pdf": "contenus/francais/justice-fiche-v2-imprimable.pdf"
             },
             {
               "id": "fr-justice-sujet",
               "type": "entrainement",
-              "titre": "Entraînement DST · sujet",
+              "titre": "2 · Énoncés",
               "detail": "3 dissertations · Hugo, Stendhal, Zola",
               "fichier": "contenus/francais/justice-entrainement-sujet.html",
-              "pdf": "contenus/francais/justice-entrainement-sujet-imprimable.pdf"
+              "pdf": "contenus/francais/justice-entrainement-sujet-v2-imprimable.pdf"
             },
             {
               "id": "fr-justice-corrige",
               "type": "corrige",
-              "titre": "Entraînement DST · corrigé",
-              "detail": "À ouvrir après avoir fait le sujet",
+              "titre": "3 · Corrigés",
+              "detail": "À ouvrir après avoir fait les énoncés",
               "fichier": "contenus/francais/justice-entrainement-corrige.html",
-              "pdf": "contenus/francais/justice-entrainement-corrige-imprimable.pdf"
+              "pdf": "contenus/francais/justice-entrainement-corrige-v2-imprimable.pdf"
             }
           ]
         }
