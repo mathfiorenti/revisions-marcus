@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30-4",
+  "version": "2026-12-06-3",
   "matieres": [
     {
       "id": "histoire",
@@ -160,6 +160,38 @@
               "detail": "À ouvrir après avoir fait le sujet",
               "fichier": "contenus/francais/evaluation-blanche-roman-realiste-corrige.html",
               "pdf": "contenus/francais/evaluation-blanche-roman-realiste-corrige-imprimable.pdf"
+            }
+          ]
+        },
+        {
+          "id": "justice",
+          "titre": "Qu'est-ce que la justice ?",
+          "sousTitre": "Exposés · L'Auberge rouge · DST du 11 décembre",
+          "ajoute": "2026-12-06",
+          "ressources": [
+            {
+              "id": "fr-justice-fiche",
+              "type": "fiche",
+              "titre": "Fiche de révision",
+              "detail": "Notions, exposés, L'Auberge rouge, méthode",
+              "fichier": "contenus/francais/justice-fiche.html",
+              "pdf": "contenus/francais/justice-fiche-imprimable.pdf"
+            },
+            {
+              "id": "fr-justice-sujet",
+              "type": "entrainement",
+              "titre": "Entraînement DST · sujet",
+              "detail": "3 dissertations · Hugo, Stendhal, Zola",
+              "fichier": "contenus/francais/justice-entrainement-sujet.html",
+              "pdf": "contenus/francais/justice-entrainement-sujet-imprimable.pdf"
+            },
+            {
+              "id": "fr-justice-corrige",
+              "type": "corrige",
+              "titre": "Entraînement DST · corrigé",
+              "detail": "À ouvrir après avoir fait le sujet",
+              "fichier": "contenus/francais/justice-entrainement-corrige.html",
+              "pdf": "contenus/francais/justice-entrainement-corrige-imprimable.pdf"
             }
           ]
         }
