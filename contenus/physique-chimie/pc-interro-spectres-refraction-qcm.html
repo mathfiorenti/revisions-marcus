@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>QCM physique-chimie · Spectres, réflexion et réfraction</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<script>try{const t=JSON.parse(localStorage.getItem("rev.theme")||'"dark"');document.documentElement.dataset.theme=(t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches))?"dark":"light"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<style>
+.q-wrap{max-width:640px;margin:0 auto;padding:22px 16px calc(40px + env(safe-area-inset-bottom,0px))}
+.q-sur{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--c)}
+.q-wrap h1{font-size:clamp(1.7rem,6vw,2.3rem);margin:6px 0 8px}
+.q-sous{color:var(--doux);margin:0 0 18px}
+.modes{display:flex;flex-direction:column;gap:10px}
+.mode{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--papier);border:1px solid var(--trait);font-weight:700;transition:transform .15s,border-color .15s}
+.mode:active{transform:scale(.98)}.mode:hover{border-color:var(--c)}
+.mode small{display:block;font-weight:400;color:var(--doux);font-size:.85rem;margin-top:2px}
+.mode .nb{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--c);background:var(--c-doux);padding:4px 10px;border-radius:999px}
+.mode.principal{background:var(--c);color:#fff;border-color:var(--c)}.mode.principal small{color:rgb(255 255 255 / .85)}.mode.principal .nb{background:rgb(255 255 255 / .22);color:#fff}
+.mode[disabled]{opacity:.45;pointer-events:none}
+.haut{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.quitter{all:unset;cursor:pointer;font-weight:800;font-size:.85rem;padding:7px 12px;border-radius:999px;background:var(--papier-2);border:1px solid var(--trait)}
+.barre{flex:1;height:7px;border-radius:9px;background:var(--papier-2);overflow:hidden}.barre span{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
+.compte{font-size:.85rem;color:var(--doux);font-variant-numeric:tabular-nums}
+.carte{background:var(--papier);border:1px solid var(--trait);border-radius:20px;padding:18px 16px;animation:entre .35s cubic-bezier(.2,.75,.25,1)}
+@keyframes entre{from{opacity:0;transform:translateY(12px)}}
+.partie{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.enonce{font-size:1.15rem;font-weight:700;margin:6px 0 14px;line-height:1.45}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{all:unset;cursor:pointer;display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-radius:14px;border:1.5px solid var(--trait);background:var(--papier-2);min-height:26px;line-height:1.4}
+.opt .l{flex-shrink:0;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.85rem;border:1.5px solid var(--doux);color:var(--doux)}
+.opt.bon{border-color:var(--ok);background:var(--ok-doux)}.opt.bon .l{border-color:var(--ok);color:var(--ok)}
+.opt.faux{border-color:var(--ko);background:var(--ko-doux)}.opt.faux .l{border-color:var(--ko);color:var(--ko)}
+.opt.eteint{opacity:.5}.opt:disabled,.opt[aria-disabled="true"]{cursor:default}
+.retour{margin-top:14px;padding:12px 14px;border-radius:14px;animation:entre .3s}
+.retour.ok{background:var(--ok-doux)}.retour.ko{background:var(--ko-doux)}
+.retour b{display:block;margin-bottom:3px}.retour.ok b{color:var(--ok)}.retour.ko b{color:var(--ko)}
+.btn{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:block;text-align:center;margin-top:14px;padding:14px;border-radius:14px;background:var(--c);color:#fff;font-weight:800}
+.btn.second{background:var(--papier-2);color:var(--encre);border:1px solid var(--trait)}
+.score{font-family:var(--titre);font-size:3.6rem;color:var(--c);line-height:1}
+.parties{display:flex;flex-direction:column;gap:8px;margin:16px 0}
+.lp{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:.92rem}
+.lp .j{height:7px;border-radius:9px;background:var(--papier-2);grid-column:1/-1;overflow:hidden}.lp .j span{display:block;height:100%;background:var(--c)}
+.erreurs{margin-top:10px}.erreurs div{border-top:1px solid var(--trait);padding:10px 0;font-size:.93rem}
+.erreurs .r{color:var(--ok);font-weight:700}
+</style>
+</head>
+<body data-matiere="physique-chimie">
+<div class="q-wrap" id="app"></div>
+<script>
+const PARTIES = [["spectres", "Ch. 4 · Lumière et spectres"], ["refraction", "Ch. 5 · Réflexion et réfraction"], ["dispersion", "Ch. 5 · Dispersion"]];
+const Q = [["spectres", "Contrairement aux sons, les ondes lumineuses…", ["peuvent se propager dans le vide", "ont besoin d'un milieu matériel", "se propagent toujours à 340 m·s⁻¹", "ne transportent pas d'énergie"], 0, "La lumière est une onde électromagnétique : elle se propage dans le vide (c'est ainsi que la lumière du Soleil nous parvient). Le son, onde mécanique, a besoin d'un milieu matériel."], ["spectres", "Dans le vide et dans l'air, la vitesse de la lumière vaut environ…", ["3,00 × 10⁸ m·s⁻¹", "3,00 × 10⁸ km·s⁻¹", "340 m·s⁻¹", "3,00 × 10⁵ m·s⁻¹"], 0, "c = 3,00 × 10⁸ m·s⁻¹ (soit 300 000 km·s⁻¹ : attention à l'unité). Cette valeur est constante dans un milieu donné."], ["spectres", "Un avion de ligne vole à 250 m·s⁻¹. Le rapport c / v vaut…", ["1,20 × 10⁶", "7,50 × 10¹⁰", "8,82 × 10⁵", "1,20 × 10⁻⁶"], 0, "c / v = 3,00 × 10⁸ / 250 = 1,20 × 10⁶ : la lumière va environ un million de fois plus vite qu'un avion. 7,50 × 10¹⁰ serait le produit, pas le rapport."], ["spectres", "Le son se propage à 340 m·s⁻¹ dans l'air. Le rapport c / v vaut…", ["8,82 × 10⁵", "1,13 × 10⁻⁶", "1,20 × 10⁶", "1,02 × 10¹¹"], 0, "c / v = 3,00 × 10⁸ / 340 ≈ 8,82 × 10⁵ : la lumière est près d'un million de fois plus rapide que le son. C'est pour ça qu'on voit l'éclair avant d'entendre le tonnerre."], ["spectres", "Le spectre de la lumière blanche est dit continu car…", ["il ne manque aucune composante colorée entre ses extrémités", "il ne contient qu'une seule couleur", "il est formé de raies colorées sur fond noir", "il ne change jamais d'intensité"], 0, "Entre le violet et le rouge, toutes les couleurs sont présentes, sans trou : spectre continu. Des raies sur fond noir, c'est un spectre de raies d'émission."], ["spectres", "Une radiation monochromatique est caractérisée par…", ["sa longueur d'onde λ, la même dans le vide et dans l'air", "sa vitesse, différente pour chaque couleur dans le vide", "le nombre de couleurs qu'elle contient", "sa température"], 0, "Une seule couleur = une radiation = une longueur d'onde λ (lambda), exprimée en général en nanomètres (nm), la même dans le vide et dans l'air."], ["spectres", "La lumière blanche est polychromatique : elle contient des radiations de longueurs d'onde comprises entre…", ["400 nm (violet) et 800 nm (rouge) environ", "400 nm (rouge) et 800 nm (violet) environ", "20 Hz et 20 000 Hz", "4 nm et 8 nm"], 0, "Visible : environ 400 nm pour le violet, 800 nm pour le rouge. Piège : l'ordre des couleurs est inversé dans la 2e réponse ; 20 Hz–20 kHz, ce sont les sons audibles."], ["spectres", "Lequel de ces corps chauds n'émet pas de lumière visible ?", ["Le corps humain", "Le filament d'une lampe à incandescence", "Le Soleil", "Un morceau de fer chauffé au rouge"], 0, "À 37 °C, le corps humain émet surtout de l'infrarouge, invisible à l'œil (les caméras thermiques le captent). Pour un exemple de corps chaud qui émet de la lumière, cite plutôt le filament, le Soleil ou des braises."], ["spectres", "Quand la température de surface d'un corps chaud augmente…", ["le spectre devient plus lumineux et s'enrichit vers le violet", "le spectre s'enrichit vers le rouge", "λ de la radiation la plus intense augmente", "le spectre devient un spectre de raies"], 0, "Plus chaud : intensité lumineuse plus grande, spectre enrichi vers le violet, et la longueur d'onde de la radiation émise avec le maximum d'intensité diminue (se raccourcit)."], ["spectres", "Une étoile bleutée et une étoile rougeâtre : laquelle a la température de surface la plus élevée ?", ["L'étoile bleutée", "L'étoile rougeâtre", "Elles ont la même", "On ne peut pas savoir sans spectre de raies"], 0, "L'étoile bleutée émet son maximum d'intensité à une plus petite longueur d'onde (vers le violet-bleu) : elle est plus chaude."], ["spectres", "Une entité chimique excitée émet une lumière dont le spectre…", ["n'est pas continu : c'est un spectre de raies d'émission", "est continu, comme celui du Soleil", "est toujours le même quelle que soit l'entité", "ne contient que du blanc"], 0, "Spectre discontinu : quelques raies colorées à des longueurs d'onde précises, sur fond noir."], ["spectres", "Traversée par la lumière blanche, cette même entité chimique (non excitée)…", ["absorbe les mêmes radiations que celles qu'elle émet", "absorbe toutes les radiations sauf celles qu'elle émet", "n'absorbe aucune radiation", "émet de la lumière blanche"], 0, "On obtient un spectre d'absorption : raies noires sur le fond coloré, exactement aux longueurs d'onde des raies d'émission."], ["spectres", "Pourquoi dit-on que les spectres de raies sont caractéristiques d'une espèce chimique ?", ["Chaque espèce a ses propres raies, comme une empreinte digitale", "Toutes les espèces ont les mêmes raies", "Les raies dépendent seulement de la température", "Ils ne contiennent que du violet"], 0, "Les longueurs d'onde des raies permettent d'identifier l'espèce à l'origine de la lumière, même très loin (atmosphère d'une étoile)."], ["spectres", "Une lampe à vapeur de mercure a des raies à 404,6 ; 435,8 ; 546 ; 577 et 579 nm. Un spectre inconnu présente des raies à 404,6 ; 435,8 ; 546 ; 577 ; 579 et 589 nm. On conclut que…", ["la source contient du mercure et au moins une autre espèce", "la source ne contient pas de mercure", "la source contient uniquement du mercure", "on ne peut rien conclure"], 0, "Toutes les raies du mercure sont présentes : il y a du mercure. La raie à 589 nm n'appartient pas au mercure : une autre espèce est présente."], ["refraction", "Dans un milieu transparent et homogène, la lumière…", ["se propage en ligne droite", "se propage en zigzag", "ne se propage pas", "change de direction en permanence"], 0, "Propagation rectiligne de la lumière. Un faisceau lumineux étroit est modélisé par un rayon lumineux (une droite fléchée)."], ["refraction", "La réfraction est…", ["le changement de direction d'un rayon lumineux qui passe d'un milieu de propagation à un autre", "le renvoi de la lumière dans le premier milieu", "la décomposition de la lumière blanche", "l'absorption de la lumière par un milieu"], 0, "Réfraction : le rayon traverse la surface et change de direction en entrant dans le second milieu (exemple : la paille qui semble cassée dans un verre d'eau)."], ["refraction", "La réflexion est…", ["le changement de direction d'un rayon qui atteint la surface entre deux milieux et reste dans le premier milieu", "le passage de la lumière d'un milieu à un autre", "la séparation des couleurs par un prisme", "la propagation en ligne droite"], 0, "Réflexion : le rayon « rebondit » sur la surface et repart dans le milieu d'où il vient (miroir, surface de l'eau)."], ["refraction", "Les angles d'incidence, de réflexion et de réfraction sont mesurés…", ["entre la normale et le rayon", "entre la surface de séparation et le rayon", "entre le rayon incident et le rayon réfracté", "entre la normale et la surface"], 0, "Chaque angle est défini entre la normale (droite perpendiculaire à la surface au point d'incidence) et son rayon. Piège classique : mesurer l'angle avec la surface."], ["refraction", "Un rayon arrive sur une vitre en faisant un angle de 50° avec la surface de la vitre. L'angle d'incidence i₁ vaut…", ["40°", "50°", "130°", "90°"], 0, "La normale est perpendiculaire à la surface : i₁ = 90° − 50° = 40°."], ["refraction", "D'après la loi de Snell-Descartes pour la réfraction, le rayon incident et le rayon réfracté sont…", ["dans un même plan, de part et d'autre de la normale", "dans deux plans perpendiculaires", "du même côté de la normale", "toujours parallèles"], 0, "Les deux rayons et la normale sont dans un même plan (le plan d'incidence), et les rayons sont de part et d'autre de la normale."], ["refraction", "Quelle relation traduit la loi de Snell-Descartes pour la réfraction ?", ["n₁ × sin(i₁) = n₂ × sin(i₂)", "n₁ × i₁ = n₂ × i₂", "n₁ × sin(i₂) = n₂ × sin(i₁)", "sin(i₁) = sin(i₂)"], 0, "n₁ × sin(i₁) = n₂ × sin(i₂) : chaque indice est associé à l'angle dans son propre milieu. On travaille avec les sinus, pas avec les angles directement."], ["refraction", "L'indice de réfraction d'un milieu est…", ["un nombre sans unité, toujours supérieur ou égal à 1", "un angle en degrés", "une vitesse en m·s⁻¹", "un nombre toujours inférieur à 1"], 0, "L'indice (ou indice optique) caractérise le milieu : il est sans unité et vaut au moins 1 (exactement 1 dans le vide)."], ["refraction", "Laquelle de ces valeurs ne peut pas être un indice de réfraction ?", ["0,85", "1,00", "1,33", "1,52"], 0, "Un indice est toujours supérieur ou égal à 1. Air : 1,00 ; eau : 1,33 ; verre : environ 1,5. 0,85 est impossible."], ["refraction", "Dans l'air, l'indice de réfraction est approximé à…", ["1,00", "0", "1,33", "3,00 × 10⁸"], 0, "Il vaut précisément 1 dans le vide, et dans l'air on prend 1,00."], ["refraction", "Selon la loi de Snell-Descartes pour la réflexion, si l'angle d'incidence vaut 35°, l'angle de réflexion r vaut…", ["35°", "55°", "70°", "145°"], 0, "Loi de la réflexion : i₁ = r. Les deux rayons sont dans le même plan, de part et d'autre de la normale."], ["refraction", "Un rayon passe de l'air (n₁ = 1,00) dans l'eau (n₂ = 1,33) avec i₁ = 30°. L'angle de réfraction i₂ vaut environ…", ["22°", "30°", "40°", "42°"], 0, "sin(i₂) = n₁ × sin(i₁) / n₂ = 1,00 × sin(30°) / 1,33 = 0,376, donc i₂ = arcsin(0,376) ≈ 22°."], ["refraction", "Un rayon passe de l'air (n₁ = 1,00) dans un verre avec i₁ = 40° ; on mesure i₂ = 25°. L'indice du verre vaut environ…", ["1,52", "1,60", "0,66", "1,00"], 0, "n₂ = n₁ × sin(i₁) / sin(i₂) = 1,00 × sin(40°) / sin(25°) = 0,643 / 0,423 ≈ 1,52. Piège : 40 / 25 = 1,60, on ne divise pas les angles mais leurs sinus."], ["refraction", "Quand la lumière passe de l'air dans l'eau (n₂ > n₁), le rayon réfracté…", ["se rapproche de la normale (i₂ < i₁)", "s'écarte de la normale (i₂ > i₁)", "n'est pas dévié", "repart dans l'air"], 0, "n₁ sin(i₁) = n₂ sin(i₂) avec n₂ > n₁ : sin(i₂) est plus petit que sin(i₁), donc i₂ < i₁, le rayon se rapproche de la normale."], ["refraction", "Un rayon passe de l'eau (n₁ = 1,33) dans l'air (n₂ = 1,00) avec i₁ = 30°. L'angle de réfraction vaut environ…", ["42°", "22°", "30°", "60°"], 0, "sin(i₂) = 1,33 × sin(30°) / 1,00 = 0,665, donc i₂ ≈ 42° : en sortant vers un milieu d'indice plus petit, le rayon s'écarte de la normale."], ["refraction", "Un rayon arrive perpendiculairement à la surface de l'eau (i₁ = 0°). Le rayon réfracté…", ["n'est pas dévié (i₂ = 0°)", "est dévié de 90°", "est dévié de 30°", "est entièrement réfléchi"], 0, "sin(0°) = 0, donc n₂ × sin(i₂) = 0 et i₂ = 0° : le rayon traverse sans changer de direction."], ["refraction", "Avant de calculer sin(30°) à la calculatrice, il faut vérifier qu'elle est en mode…", ["degrés", "radians", "grades", "statistique"], 0, "Les angles du cours sont en degrés. En mode radians, sin(30) donne −0,988 au lieu de 0,5 : tout le calcul est faux."], ["dispersion", "Un prisme ou un réseau permet…", ["de décomposer un faisceau de lumière blanche en un faisceau du violet au rouge", "de transformer une lumière colorée en lumière blanche", "d'arrêter toute la lumière", "de faire propager la lumière dans le vide"], 0, "Le prisme sépare les radiations de la lumière blanche selon leur longueur d'onde : on obtient le spectre, du violet au rouge."], ["dispersion", "La dispersion d'une lumière est…", ["la séparation des différentes radiations qui composent cette lumière", "le changement de direction d'un seul rayon", "le renvoi de la lumière par un miroir", "l'absorption des radiations par un gaz"], 0, "Dispersion = séparation des radiations (des couleurs) qui composent la lumière."], ["dispersion", "Dans un milieu dispersif, l'indice de réfraction…", ["dépend de la longueur d'onde de la radiation qui le traverse", "est le même pour toutes les couleurs", "vaut toujours 1", "dépend uniquement de l'angle d'incidence"], 0, "Dans le verre d'un prisme, n n'est pas tout à fait le même pour le rouge et pour le violet : c'est ce qui rend le milieu dispersif."], ["dispersion", "Un faisceau de lumière blanche entre dans un prisme avec un angle i₁. Pourquoi le rouge et le violet ne sont-ils pas déviés de la même façon ?", ["Car n(rouge) ≠ n(violet), donc i₂,r ≠ i₂,v d'après Snell-Descartes", "Car ils n'arrivent pas avec le même angle i₁", "Car le violet est réfléchi et le rouge réfracté", "Car la lumière rouge va plus vite dans le vide"], 0, "Même i₁ pour toutes les couleurs, mais n(air) sin(i₁) = n(rouge) sin(i₂,r) = n(violet) sin(i₂,v) avec n(rouge) ≠ n(violet) : les angles de réfraction diffèrent, les couleurs se séparent."], ["dispersion", "On envoie le faisceau d'un laser rouge (monochromatique) sur un prisme. On observe…", ["un faisceau rouge dévié mais non décomposé", "un spectre du violet au rouge", "un faisceau blanc", "plusieurs faisceaux de couleurs différentes"], 0, "Une lumière monochromatique ne contient qu'une radiation : le prisme la dévie (réfraction) mais n'a rien à séparer."]];
+const LS = "pc-interro-spectres-refraction-qcm.erreurs";
+const $ = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) { if (n.startsWith("on")) e[n] = v; else if (n === "html") e.innerHTML = v; else e.setAttribute(n, v); } k.flat().forEach(c => c != null && e.append(c)); return e; };
+const app = document.getElementById("app");
+const lire = () => { try { return JSON.parse(localStorage.getItem(LS) || "[]"); } catch (e) { return []; } };
+const ecrire = v => { try { localStorage.setItem(LS, JSON.stringify(v)); } catch (e) {} };
+const melange = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const nomPartie = id => (PARTIES.find(p => p[0] === id) || [, ""])[1];
+let serie = [], pos = 0, res = [];
+
+function accueil() {
+  const err = lire();
+  app.replaceChildren(
+    $("div", { class: "q-sur" }, "Physique-chimie · Seconde · QCM"),
+    $("h1", {}, "Prêt pour l'interro ?"),
+    $("p", { class: "q-sous" }, `${Q.length} questions sur les spectres (fin du chapitre 4) et la réflexion-réfraction (chapitre 5). Une question par écran, la bonne réponse et l'explication s'affichent dès que tu as répondu.`),
+    $("div", { class: "modes" },
+      bouton("Tout le QCM", "Tout le cours, dans le désordre", Q.length, () => lancer(melange(Q.map((_, i) => i))), true),
+      bouton("Révision express", "12 questions au hasard", 12, () => lancer(melange(Q.map((_, i) => i)).slice(0, 12))),
+      ...PARTIES.map(([id, nom]) => { const ids = Q.map((q, i) => q[0] === id ? i : -1).filter(i => i >= 0); return bouton(nom, "Une seule partie du cours", ids.length, () => lancer(melange(ids))); }),
+      bouton("Refaire mes erreurs", err.length ? "Les questions ratées la dernière fois" : "Aucune erreur enregistrée", err.length, () => lancer(melange(err)), false, !err.length)
+    ));
+}
+function bouton(t, s, n, f, principal, off) {
+  const b = $("button", { class: "mode" + (principal ? " principal" : ""), onclick: f }, $("span", {}, t, $("small", {}, s)), $("span", { class: "nb" }, String(n)));
+  if (off) b.setAttribute("disabled", "");
+  return b;
+}
+function lancer(ids) { serie = ids; pos = 0; res = []; question(); scrollTo(0, 0); }
+function question() {
+  const i = serie[pos], [part, enonce, opts, bonne, expl] = Q[i];
+  const ordre = melange(opts.map((_, k) => k));
+  const barre = $("span"); barre.style.width = (pos / serie.length * 100) + "%";
+  const zone = $("div");
+  const boutons = ordre.map((k, n) => $("button", { class: "opt", onclick: () => repondre(k) }, $("span", { class: "l" }, "ABCD"[n]), $("span", {}, opts[k])));
+  function repondre(k) {
+    const ok = k === bonne; res.push({ i, ok, k });
+    boutons.forEach((b, n) => { b.setAttribute("aria-disabled", "true"); b.onclick = null; const kk = ordre[n]; if (kk === bonne) b.classList.add("bon"); else if (kk === k) b.classList.add("faux"); else b.classList.add("eteint"); });
+    zone.append($("div", { class: "retour " + (ok ? "ok" : "ko") }, $("b", {}, ok ? "Juste !" : "Pas tout à fait."), expl),
+      $("button", { class: "btn", onclick: () => { pos++; pos < serie.length ? question() : bilan(); scrollTo(0, 0); } }, pos + 1 < serie.length ? "Question suivante" : "Voir mon score"));
+  }
+  app.replaceChildren(
+    $("div", { class: "haut" }, $("button", { class: "quitter", onclick: accueil }, "✕ Quitter"), $("div", { class: "barre" }, barre), $("span", { class: "compte" }, `${pos + 1} / ${serie.length}`)),
+    $("div", { class: "carte" }, $("div", { class: "partie" }, nomPartie(part)), $("p", { class: "enonce" }, enonce), $("div", { class: "opts" }, boutons), zone));
+}
+function bilan() {
+  const bons = res.filter(r => r.ok).length, ratees = res.filter(r => !r.ok);
+  const anciennes = lire().filter(i => !res.some(r => r.i === i));
+  ecrire([...new Set([...anciennes, ...ratees.map(r => r.i)])]);
+  const note = Math.round(bons / res.length * 20 * 10) / 10;
+  const parts = PARTIES.map(([id, nom]) => { const r = res.filter(x => Q[x.i][0] === id); return r.length ? [nom, r.filter(x => x.ok).length, r.length] : null; }).filter(Boolean);
+  app.replaceChildren(
+    $("div", { class: "q-sur" }, "Bilan"),
+    $("div", { class: "score" }, `${bons} / ${res.length}`),
+    $("p", { class: "q-sous" }, `Soit ${String(note).replace(".", ",")} / 20. ` + (bons === res.length ? "Parfait, rien à revoir !" : bons / res.length >= .75 ? "Très bien : relis les explications ci-dessous." : "Relis la fiche sur les parties les plus faibles, puis refais tes erreurs.")),
+    $("div", { class: "parties" }, parts.map(([n, b, t]) => { const j = $("span"); j.style.width = (b / t * 100) + "%"; return $("div", { class: "lp" }, $("span", {}, n), $("b", {}, `${b} / ${t}`), $("div", { class: "j" }, j)); })),
+    ratees.length ? $("button", { class: "btn", onclick: () => lancer(melange(ratees.map(r => r.i))) }, `Refaire mes ${ratees.length} erreur${ratees.length > 1 ? "s" : ""}`) : "",
+    $("button", { class: "btn second", onclick: accueil }, "Retour au menu"),
+    ratees.length ? $("div", { class: "erreurs" }, $("h3", {}, "À revoir"), ratees.map(r => { const q = Q[r.i]; return $("div", {}, $("b", {}, q[1]), $("br"), $("span", {}, "Ta réponse : " + q[2][r.k]), $("br"), $("span", { class: "r" }, "Bonne réponse : " + q[2][q[3]]), $("br"), $("span", { style: "color:var(--doux)" }, q[4])); })) : "");
+}
+accueil();
+</script>
+</body>
+</html>
