@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13-1",
+  "version": "2026-12-13-2",
   "matieres": [
     {
       "id": "histoire",
@@ -448,6 +448,22 @@
               "detail": "À ouvrir après avoir fait le sujet",
               "fichier": "contenus/anglais/interro-comparatifs-influence-for-corrige.html",
               "pdf": "contenus/anglais/interro-comparatifs-influence-for-corrige-imprimable.pdf"
+            }
+          ]
+        },
+        {
+          "id": "interro-travail-textes",
+          "titre": "Interro · Le monde du travail (3 textes)",
+          "sousTitre": "Textes · vocabulaire · idées",
+          "ajoute": "2026-12-13",
+          "ressources": [
+            {
+              "id": "ang-travail-fiche",
+              "type": "fiche",
+              "titre": "Fiche de révision",
+              "detail": "Idées des 3 textes, formulations en anglais, vocabulaire",
+              "fichier": "contenus/anglais/interro-travail-fiche.html",
+              "pdf": "contenus/anglais/interro-travail-fiche-imprimable.pdf"
             }
           ]
         }
