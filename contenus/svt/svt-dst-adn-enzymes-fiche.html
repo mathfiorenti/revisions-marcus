@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SVT · DST — Métabolisme, enzymes et ADN — Fiche de révision</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<script src="../commun/fiche.js" defer></script>
+<style>
+.f-def .src{display:inline-block;font-family:var(--texte);font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--c-doux);color:var(--c);margin-left:8px;vertical-align:middle}
+.f-def .src.plus{background:var(--mid-doux);color:var(--mid)}
+.sv{display:block;width:100%;height:auto;margin:0 auto}
+.sv text{font-family:var(--texte);fill:var(--encre);font-size:14px}
+.sv .p{font-size:12px;fill:var(--doux)}
+.sv .g{font-weight:800}
+.bA{fill:#e2574c}.bT{fill:#f2b33d}.bG{fill:#3f9a3a}.bC{fill:#3d7fd6}
+.chaine{display:flex;flex-direction:column;max-width:480px;margin:0 auto}
+.chaine > div{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center;padding:10px 14px;border-radius:14px;background:var(--c-doux)}
+.chaine > div > b{color:var(--c);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.chaine > div span{font-size:.95rem}
+.chaine > div.mal{background:var(--ko-doux)}
+.chaine > div.mal > b{color:var(--ko)}
+.chaine .fl{text-align:center;color:var(--c);font-weight:800;line-height:1.5}
+.duo{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:640px){.duo{grid-template-columns:1fr 1fr}}
+.voie3 ul{margin:.4em 0 0;padding-left:1.1em;font-size:.95rem}
+.verif{list-style:none;padding:0;margin:.4em 0 0}
+.verif li{position:relative;padding:10px 12px 10px 40px;margin:8px 0;border-radius:12px;background:var(--papier);border:1px solid var(--trait);display:flex;flex-direction:column;gap:3px}
+.verif li::before{content:"";position:absolute;left:12px;top:13px;width:16px;height:16px;border-radius:5px;border:2px solid var(--doux)}
+.verif .ou{font-weight:800}.verif .ecrit{color:var(--doux);font-size:.93rem}.verif .juste{font-size:.97rem}
+.lex td:first-child{font-weight:800;color:var(--c);white-space:nowrap}
+.legende{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px;font-size:.88rem;font-weight:700}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.legende i{display:inline-block;width:14px;height:14px;border-radius:4px}
+@media print{.f-schema .sv{max-width:330px!important}#helice{max-width:190px!important}.duo{grid-template-columns:1fr 1fr!important}body{font-size:9.5pt;line-height:1.38}.f-def,.f-carte,.f-retiens,.f-piege,.f-methode,.f-exemple,.f-question{padding:6px 10px;margin:5px 0}.f-schema{padding:8px;margin:8px 0}h3{margin:10px 0 4px}.f-flip .recto,.f-flip .verso{padding:6px 10px}}
+</style>
+</head>
+<body data-matiere="svt">
+<main class="f-page">
+  <header class="f-hero">
+    <div class="f-sur">SVT · Seconde · DST de vendredi</div>
+    <h1>Métabolisme, enzymes et ADN</h1>
+    <p class="f-sous">L'essentiel des trois derniers cours en fiches, avec les schémas à savoir refaire et les définitions à connaître mot pour mot.</p>
+    <div class="f-chips"><span class="f-chip">DST · 1 h</span><span class="f-chip">Enzymes</span><span class="f-chip">ADN</span><span class="f-chip">Gènes et mucoviscidose</span><span class="f-chip">À vérifier dans tes notes</span></div>
+  </header>
+
+  <section class="f-section" id="vue" data-court="Le DST">
+    <h2><span class="n">0</span>Le DST en un coup d'œil</h2>
+    <div class="f-grille trois">
+      <div class="f-carte"><b>1 · Le métabolisme et les enzymes</b><br><span style="color:var(--doux)">Les voies métaboliques (photosynthèse, respiration, fermentation) et les enzymes qui les permettent.</span></div>
+      <div class="f-carte"><b>2 · L'ADN, la molécule</b><br><span style="color:var(--doux)">Nucléotides, complémentarité des bases, double hélice, où se trouve l'ADN.</span></div>
+      <div class="f-carte"><b>3 · Les gènes et leur expression</b><br><span style="color:var(--doux)">Séquence, gène, allèle, génome ; la mucoviscidose de la molécule à l'organisme.</span></div>
+    </div>
+    <div class="f-retiens"><div class="f-etiquette">Le fil rouge du chapitre</div>
+      <p>Le <strong>gène</strong> (dans l'ADN) commande la fabrication d'une <strong>protéine</strong>, par exemple une <strong>enzyme</strong>. Cette enzyme permet une <strong>réaction du métabolisme</strong>. Si le gène est modifié (mutation), la protéine ne fonctionne plus, et on en voit les conséquences sur la <strong>cellule</strong> puis sur l'<strong>organisme</strong>.</p>
+    </div>
+    <div class="f-question"><div class="f-etiquette">Comment lire cette fiche</div>
+      <ul><li><span class="src" style="display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--c-doux);color:var(--c)">Dans ton cours</span> : définition de ton professeur, à savoir mot pour mot.</li><li><b style="color:var(--mid)">Complément</b> : précise ton cours, utile pour gagner des points.</li><li>À la fin, la liste des <b>points à corriger dans tes notes</b>.</li></ul>
+    </div>
+  </section>
+
+  <section class="f-section" id="metabolisme" data-court="Métabolisme et enzymes">
+    <h2><span class="n">1</span>Le métabolisme et les enzymes</h2>
+    <div class="f-def"><b>Métabolisme</b>Ensemble des transformations biochimiques qui se déroulent dans une cellule pour assurer ses besoins. <span class="src">Dans ton cours</span></div>
+    <div class="f-def"><b>Voie métabolique</b>Succession de transformations chimiques permise par l'action d'<strong>enzymes spécifiques</strong>, qui transforme une molécule en une autre. <span class="src">Dans ton cours</span></div>
+
+    <h3>Les trois voies à connaître</h3>
+    <div class="f-grille trois">
+      <div class="f-carte voie3" style="border-top:5px solid #3f9a3a"><b style="color:#3f9a3a;font-size:1.1rem">Photosynthèse</b><ul><li>CO₂ + eau + <b>lumière</b> → glucose (+ O₂)</li><li>dans les <b>chloroplastes</b></li><li>organismes <b>autotrophes</b></li></ul></div>
+      <div class="f-carte voie3" style="border-top:5px solid #c8673a"><b style="color:#c8673a;font-size:1.1rem">Respiration</b><ul><li>glucose + O₂ → CO₂ + eau + <b>beaucoup</b> d'énergie</li><li>dégradation <b>totale</b>, dans les <b>mitochondries</b></li><li>cellules <b>hétérotrophes</b> (et végétales)</li></ul></div>
+      <div class="f-carte voie3" style="border-top:5px solid #8b6fe0"><b style="color:#8b6fe0;font-size:1.1rem">Fermentation</b><ul><li>glucose → éthanol ou acide lactique + <b>peu</b> d'énergie</li><li>dégradation <b>partielle</b>, sans O₂ (<b>anaérobie</b>)</li><li>levures, muscles en effort intense</li></ul></div>
+    </div>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Autotrophe</b>Organisme qui fabrique sa matière organique à partir de la matière minérale (photosynthèse). <span class="src">Dans ton cours</span></div>
+      <div class="f-def"><b>Hétérotrophe</b>Cellule ou organisme qui utilise des molécules organiques pour produire ses propres molécules. <span class="src">Dans ton cours</span></div>
+    </div>
+    <div class="f-exemple"><div class="f-etiquette">Levures (ex. 5 p. 49) : à savoir raconter</div><p>Avec du dioxygène, les levures <b>respirent</b> : peu d'éthanol, beaucoup de levures produites. Sans dioxygène, elles <b>fermentent</b> : beaucoup d'éthanol, très peu de levures, car la fermentation fournit beaucoup moins d'énergie.</p></div>
+
+    <h3>Les enzymes</h3>
+    <div class="f-def"><b>Enzyme</b>Macromolécule produite par les cellules vivantes, qui agit comme <strong>accélérateur (catalyseur)</strong> de réactions chimiques. <span class="src">Dans ton cours</span></div>
+    <figure class="f-schema">
+      <svg class="sv" viewBox="0 0 360 170" style="max-width:520px" role="img" aria-label="Une enzyme fixe la tyrosine dans son site actif et libère de la mélanine, sans être modifiée">
+        <defs><marker id="fe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--doux)"/></marker></defs>
+        <path d="M120 150 L120 92 L150 92 L150 72 L120 72 L120 40 Q120 20 140 20 L220 20 Q240 20 240 40 L240 150 Z" style="fill:var(--c-doux);stroke:var(--c);stroke-width:3"/>
+        <text x="200" y="118" text-anchor="middle" class="g" style="fill:var(--c)">enzyme</text>
+        <text x="200" y="137" text-anchor="middle" class="p">(tyrosinase)</text>
+        <g>
+          <rect x="20" y="72" width="30" height="20" rx="4" style="fill:#f2b33d"/>
+          <animateTransform attributeName="transform" type="translate" values="0 0;100 0;100 0;100 0" keyTimes="0;.35;.6;1" dur="4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.55;.6;1" dur="4s" repeatCount="indefinite"/>
+        </g>
+        <g opacity="0">
+          <circle cx="135" cy="82" r="11" style="fill:#6b4226"/>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0;160 0" keyTimes="0;.55;.62;1" dur="4s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.58;.62;1" dur="4s" repeatCount="indefinite"/>
+        </g>
+        <text x="35" y="112" text-anchor="middle" class="p">tyrosine</text>
+        <text x="35" y="127" text-anchor="middle" class="p">(substrat)</text>
+        <text x="300" y="112" text-anchor="middle" class="p">mélanine</text>
+        <text x="300" y="127" text-anchor="middle" class="p">(produit)</text>
+        <text x="96" y="60" text-anchor="middle" class="p">site actif</text><line x1="110" y1="64" x2="122" y2="74" style="stroke:var(--doux);stroke-width:1.5"/>
+      </svg>
+      <figcaption>Le substrat se fixe dans le site actif, il est transformé, le produit est libéré. <b>L'enzyme ressort intacte</b> et peut recommencer.</figcaption>
+    </figure>
+
+    <div class="duo">
+      <div class="f-carte"><b>TP 1 · La mélanine</b>
+        <svg class="sv" viewBox="0 0 300 150" role="img" aria-label="Trois tubes : non coloré, un peu coloré, coloré">
+          <g style="stroke:var(--encre);stroke-width:2;fill:none"><path d="M40 20v95a18 18 0 0 0 36 0V20"/><path d="M132 20v95a18 18 0 0 0 36 0V20"/><path d="M224 20v95a18 18 0 0 0 36 0V20"/></g>
+          <path d="M41 60h34v55a17 17 0 0 1-34 0z" style="fill:var(--papier-2)"/>
+          <path d="M133 60h34v55a17 17 0 0 1-34 0z" style="fill:#c9a27a;opacity:.55"/>
+          <path d="M225 60h34v55a17 17 0 0 1-34 0z" style="fill:#5a3620"/>
+          <text x="58" y="148" text-anchor="middle" class="p">1</text><text x="150" y="148" text-anchor="middle" class="p">2</text><text x="242" y="148" text-anchor="middle" class="p">3</text>
+        </svg>
+        <ol style="margin:.2em 0 0;font-size:.92rem"><li>tyrosine + eau : <b>non coloré</b></li><li>eau + enzyme : <b>peu coloré</b></li><li>tyrosine + enzyme : <b>coloré</b> (mélanine)</li></ol>
+        <p style="font-size:.92rem;margin:.4em 0 0">Il faut <b>le substrat ET l'enzyme</b> pour produire la mélanine. Chez l'humain, seuls les <b>mélanocytes</b> (cellules de la peau) ont cette enzyme : la mélanine n'est produite que dans ces cellules spécialisées.</p>
+      </div>
+      <div class="f-carte"><b>TP 2 · La maltase est spécifique</b>
+        <svg class="sv" viewBox="0 0 300 150" role="img" aria-label="Quatre tubes avec bandelette : seul maltose plus maltase donne du glucose">
+          <g style="stroke:var(--encre);stroke-width:2;fill:none"><path d="M24 30v80a14 14 0 0 0 28 0V30"/><path d="M98 30v80a14 14 0 0 0 28 0V30"/><path d="M172 30v80a14 14 0 0 0 28 0V30"/><path d="M246 30v80a14 14 0 0 0 28 0V30"/></g>
+          <g style="fill:var(--c-doux)"><path d="M25 60h26v50a13 13 0 0 1-26 0z"/><path d="M99 60h26v50a13 13 0 0 1-26 0z"/><path d="M173 60h26v50a13 13 0 0 1-26 0z"/><path d="M247 60h26v50a13 13 0 0 1-26 0z"/></g>
+          <rect x="34" y="8" width="8" height="40" rx="2" style="fill:#3f9a3a"/><rect x="108" y="8" width="8" height="40" rx="2" style="fill:#e8e0a8"/><rect x="182" y="8" width="8" height="40" rx="2" style="fill:#e8e0a8"/><rect x="256" y="8" width="8" height="40" rx="2" style="fill:#e8e0a8"/>
+          <text x="38" y="142" text-anchor="middle" class="p">maltose</text><text x="112" y="142" text-anchor="middle" class="p">lactose</text><text x="186" y="142" text-anchor="middle" class="p">saccharose</text><text x="260" y="142" text-anchor="middle" class="p">témoin</text>
+        </svg>
+        <p style="font-size:.92rem;margin:.2em 0 0">Tubes à 37 °C avec maltase (sauf le témoin : maltose seul). Bandelette de glucose <b>positive seulement pour maltose + maltase</b> (résultat attendu).</p>
+        <p style="font-size:.92rem;margin:.4em 0 0">Une enzyme est <b>spécifique</b> : elle n'agit que sur <b>un</b> substrat (la maltase coupe le maltose en glucose, pas le lactose ni le saccharose).</p>
+      </div>
+    </div>
+    <div class="f-retiens"><div class="f-etiquette">Bilan du cours</div>
+      <p>Les réactions du métabolisme dans une cellule donnée dépendent de son <strong>équipement en organites et en enzymes</strong>. Deux cellules d'un même organisme n'ont pas le même métabolisme parce qu'elles n'ont pas les mêmes enzymes.</p>
+    </div>
+    <div class="f-methode"><div class="f-etiquette">Méthode · exploiter une expérience sur les enzymes</div>
+      <ol class="f-etapes"><li><b>Repère le témoin</b> : le tube où il manque l'enzyme (ou le substrat). Il prouve que le résultat vient bien de l'enzyme.</li><li><b>Compare</b> chaque tube au témoin, <b>un seul facteur</b> doit changer.</li><li><b>Conclus</b> : « l'enzyme X permet la transformation de Y en Z » ou « l'enzyme X est spécifique de son substrat ».</li></ol>
+    </div>
+  </section>
+
+  <section class="f-section" id="adn" data-court="L'ADN">
+    <h2><span class="n">2</span>L'ADN, la molécule de l'information génétique</h2>
+    <p><b>ADN</b> = acide désoxyribonucléique. C'est un enchaînement de <strong>nucléotides</strong>.</p>
+    <div class="duo">
+      <figure class="f-schema" style="margin:0">
+        <svg class="sv" viewBox="0 0 220 190" style="max-width:300px" role="img" aria-label="Un nucléotide : phosphate, sucre et base azotée">
+          <circle cx="45" cy="60" r="24" style="fill:#e8743b"/><text x="45" y="65" text-anchor="middle" class="g" style="fill:#fff">P</text>
+          <line x1="69" y1="60" x2="95" y2="60" style="stroke:var(--encre);stroke-width:3"/>
+          <path d="M120 35 L145 52 L136 82 L104 82 L95 52 Z" style="fill:#9aa3b5"/><text x="120" y="67" text-anchor="middle" class="g" style="fill:#fff">S</text>
+          <line x1="145" y1="60" x2="165" y2="60" style="stroke:var(--encre);stroke-width:3"/>
+          <rect x="165" y="42" width="44" height="36" rx="6" class="bA"/><text x="187" y="66" text-anchor="middle" class="g" style="fill:#fff">A</text>
+          <text x="45" y="110" text-anchor="middle" class="p">phosphate</text><text x="120" y="110" text-anchor="middle" class="p">sucre</text><text x="187" y="110" text-anchor="middle" class="p">base</text>
+          <text x="110" y="150" text-anchor="middle" class="g">1 nucléotide =</text>
+          <text x="110" y="172" text-anchor="middle" class="p">phosphate + sucre + base azotée</text>
+        </svg>
+      </figure>
+      <figure class="f-schema" style="margin:0">
+        <svg class="sv" id="helice" viewBox="0 0 220 260" style="max-width:300px" role="img" aria-label="Double hélice d'ADN qui tourne, avec les paires A-T et G-C"></svg>
+        <div class="legende"><span><i class="bA" style="background:#e2574c"></i>A</span><span><i style="background:#f2b33d"></i>T</span><span><i style="background:#3f9a3a"></i>G</span><span><i style="background:#3d7fd6"></i>C</span></div>
+      </figure>
+    </div>
+    <div class="f-def"><b>Nucléotide</b>Unité de l'ADN, formée d'une <strong>base azotée</strong> (adénine A, thymine T, guanine G ou cytosine C), d'un <strong>sucre</strong> et d'un <strong>phosphate</strong>. <span class="src">Dans ton cours</span></div>
+    <div class="f-retiens"><div class="f-etiquette">La complémentarité des bases</div>
+      <p>Les bases d'un brin sont <strong>complémentaires</strong> de celles de l'autre brin : <strong>A avec T</strong>, <strong>G avec C</strong>. Si on connaît un brin, on peut écrire l'autre.</p>
+      <p style="font-family:ui-monospace,Menlo,monospace;font-size:1.05rem;letter-spacing:.18em;margin:.3em 0 0">brin 1 : A T G C C T A<br>brin 2 : T A C G G A T</p>
+    </div>
+
+    <h3>Une découverte en plusieurs étapes</h3>
+    <ol class="f-frise">
+      <li><span class="f-quand">1944</span><b>Avery</b> montre que l'ADN est la molécule qui porte l'information génétique.</li>
+      <li><span class="f-quand">1950</span><b>Chargaff</b> découvre la composition de la molécule : autant de A que de T, autant de G que de C.</li>
+      <li><span class="f-quand">1953</span><b>Watson et Crick</b> démontrent sa structure en <strong>double hélice</strong> (grâce aux clichés aux rayons X de Rosalind Franklin).</li>
+    </ol>
+
+    <h3>Où se trouve l'ADN ?</h3>
+    <figure class="f-schema">
+      <svg class="sv" viewBox="0 0 360 170" style="max-width:520px" role="img" aria-label="Cellule eucaryote avec ADN dans le noyau ; cellule procaryote avec ADN dans le cytoplasme">
+        <ellipse cx="95" cy="80" rx="80" ry="62" style="fill:var(--c-doux);stroke:var(--c);stroke-width:3"/>
+        <circle cx="95" cy="80" r="30" style="fill:var(--papier);stroke:#7a63c9;stroke-width:3"/>
+        <path d="M78 72 q8 -12 16 0 t16 0 M80 88 q8 -10 16 0 t14 0" style="fill:none;stroke:#e2574c;stroke-width:3;stroke-linecap:round"/>
+        <text x="95" y="160" text-anchor="middle" class="g">eucaryote</text>
+        <text x="150" y="30" class="p">noyau</text>
+        <rect x="215" y="48" width="130" height="64" rx="32" style="fill:var(--c-doux);stroke:var(--c);stroke-width:3"/>
+        <path d="M250 80 q10 -16 22 -4 t20 6 t16 -8" style="fill:none;stroke:#e2574c;stroke-width:3;stroke-linecap:round"/>
+        <text x="280" y="160" text-anchor="middle" class="g">procaryote (bactérie)</text>
+        <text x="280" y="132" text-anchor="middle" class="p">ADN dans le cytoplasme</text>
+      </svg>
+      <figcaption>L'ADN est dans le <b>noyau</b> des cellules eucaryotes, dans le <b>cytoplasme</b> des cellules procaryotes (sans noyau).</figcaption>
+    </figure>
+    <div class="f-retiens"><div class="f-etiquette">À retenir</div><p>La structure de l'ADN est <strong>universelle</strong> : la même chez tous les êtres vivants (bactérie, plante, humain). C'est un argument de la parenté de tous les êtres vivants.</p></div>
+    <div class="f-exemple"><div class="f-etiquette">Complément · TP extraction (compare avec ton corrigé)</div><p>Le principe habituel : on écrase des cellules (fruit, oignon) dans de l'eau salée avec un détergent qui détruit les membranes, on filtre, puis on verse de l'alcool froid : l'ADN, insoluble dans l'alcool, apparaît en filaments blanchâtres.</p></div>
+  </section>
+
+  <section class="f-section" id="genes" data-court="Gènes">
+    <h2><span class="n">3</span>Les gènes et leur expression</h2>
+    <div class="f-grille deux">
+      <div class="f-def"><b>Séquence</b>L'élément variable de l'ADN : elle est caractérisée par le <strong>nombre</strong> et l'<strong>ordre d'enchaînement</strong> des nucléotides. <span class="src">Dans ton cours</span></div>
+      <div class="f-def"><b>Gène</b>Portion de la séquence d'ADN qui constitue un message (une information), par exemple la fabrication d'une protéine. <span class="src">Dans ton cours</span></div>
+      <div class="f-def"><b>Allèles</b>Les différentes versions d'un même gène. <span class="src">Dans ton cours</span></div>
+      <div class="f-def"><b>Génome</b>L'ensemble de nos gènes. <span class="src">Dans ton cours</span></div>
+    </div>
+
+    <h3>Chaque cellule a tout le génome, mais n'en utilise qu'une partie</h3>
+    <figure class="f-schema">
+      <svg class="sv" viewBox="0 0 360 185" style="max-width:540px" role="img" aria-label="Trois cellules avec les mêmes gènes ; chacune n'exprime que certains gènes">
+        <g style="font-family:var(--texte)">
+          <g transform="translate(10,20)">
+            <rect width="104" height="130" rx="18" style="fill:var(--c-doux);stroke:var(--c);stroke-width:2"/>
+            <rect x="14" y="20" width="76" height="16" rx="4" style="fill:#3d7fd6"/><text x="52" y="32" text-anchor="middle" style="fill:#fff;font-size:12.5px;font-weight:800">CFTR</text>
+            <rect x="14" y="44" width="76" height="16" rx="4" style="fill:var(--trait)"/><text x="52" y="56" text-anchor="middle" class="p" style="font-size:12.5px">tyrosinase</text>
+            <rect x="14" y="68" width="76" height="16" rx="4" style="fill:var(--trait)"/><text x="52" y="80" text-anchor="middle" class="p" style="font-size:12.5px">insuline</text>
+            <text x="52" y="160" text-anchor="middle" class="g" style="font-size:13px">poumon</text>
+          </g>
+          <g transform="translate(128,20)">
+            <rect width="104" height="130" rx="18" style="fill:var(--c-doux);stroke:var(--c);stroke-width:2"/>
+            <rect x="14" y="20" width="76" height="16" rx="4" style="fill:var(--trait)"/><text x="52" y="32" text-anchor="middle" class="p" style="font-size:13px">CFTR</text>
+            <rect x="14" y="44" width="76" height="16" rx="4" style="fill:#6b4226"/><text x="52" y="56" text-anchor="middle" style="fill:#fff;font-size:12.5px;font-weight:800">tyrosinase</text>
+            <rect x="14" y="68" width="76" height="16" rx="4" style="fill:var(--trait)"/><text x="52" y="80" text-anchor="middle" class="p" style="font-size:12.5px">insuline</text>
+            <text x="52" y="160" text-anchor="middle" class="g" style="font-size:13px">mélanocyte</text>
+          </g>
+          <g transform="translate(246,20)">
+            <rect width="104" height="130" rx="18" style="fill:var(--c-doux);stroke:var(--c);stroke-width:2"/>
+            <rect x="14" y="20" width="76" height="16" rx="4" style="fill:var(--trait)"/><text x="52" y="32" text-anchor="middle" class="p" style="font-size:13px">CFTR</text>
+            <rect x="14" y="44" width="76" height="16" rx="4" style="fill:var(--trait)"/><text x="52" y="56" text-anchor="middle" class="p" style="font-size:12.5px">tyrosinase</text>
+            <rect x="14" y="68" width="76" height="16" rx="4" style="fill:#3f9a3a"/><text x="52" y="80" text-anchor="middle" style="fill:#fff;font-size:12.5px;font-weight:800">insuline</text>
+            <text x="52" y="160" text-anchor="middle" class="g" style="font-size:13px">pancréas</text>
+          </g>
+        </g>
+      </svg>
+      <figcaption>Gène en couleur : gène exprimé. Gène gris : présent dans la cellule mais non exprimé.</figcaption>
+    </figure>
+    <div class="f-retiens"><div class="f-etiquette">Phrase-clé du cours</div><p>Chaque cellule spécialisée contient l'<strong>intégralité du génome</strong>, mais n'en <strong>exprime qu'une partie</strong>. C'est pourquoi une mutation présente dans <em>toutes</em> les cellules ne touche que <em>certains</em> organes : ceux où le gène est exprimé.</p></div>
+
+    <h3>L'exemple de la mucoviscidose (p. 30-31)</h3>
+    <p>La mucoviscidose est une <strong>maladie génétique</strong>, due à une <strong>mutation</strong> du gène qui commande la fabrication de la <strong>protéine CFTR</strong>.</p>
+    <div class="chaine">
+      <div><b>Gène</b><span>Gène CFTR muté : <b>délétion de 3 nucléotides (CTT)</b> au lieu du gène CFTR normal</span></div>
+      <span class="fl">↓</span>
+      <div><b>Molécule</b><span>Protéine CFTR <b>modifiée et non fonctionnelle</b></span></div>
+      <span class="fl">↓</span>
+      <div><b>Cellule</b><span>La protéine CFTR ne joue plus son rôle dans la <b>membrane</b> des cellules : le mucus qu'elles produisent devient <b>épais et collant</b></span></div>
+      <span class="fl">↓</span>
+      <div class="mal"><b>Organisme</b><span>Difficultés respiratoires (poumons), anomalies du pancréas et du foie, troubles digestifs</span></div>
+    </div>
+    <figure class="f-schema">
+      <svg class="sv" viewBox="0 0 360 170" style="max-width:520px" role="img" aria-label="Membrane avec la protéine CFTR : chez l'individu sain les ions sortent et le mucus est fluide ; chez l'individu atteint, pas de passage et mucus épais">
+        <g style="font-family:var(--texte)">
+          <text x="90" y="16" text-anchor="middle" class="g" style="font-size:13px">individu sain</text>
+          <text x="270" y="16" text-anchor="middle" class="g" style="font-size:13px;fill:var(--ko)">individu atteint</text>
+          <rect x="10" y="80" width="160" height="22" style="fill:#e8c07a;opacity:.6"/><rect x="190" y="80" width="160" height="22" style="fill:#e8c07a;opacity:.6"/>
+          <rect x="78" y="74" width="24" height="34" rx="6" style="fill:#3d7fd6"/><text x="90" y="128" text-anchor="middle" class="p" style="font-size:13px">CFTR</text>
+          <g><circle r="5" style="fill:#3f9a3a"><animateMotion dur="2s" repeatCount="indefinite" path="M90 140 L90 40"/></circle><circle r="5" style="fill:#3f9a3a"><animateMotion dur="2s" begin="1s" repeatCount="indefinite" path="M90 140 L90 40"/></circle></g>
+          <path d="M20 50 q20 -8 40 0 t40 0 t40 0" style="fill:none;stroke:#8ec3e6;stroke-width:4"/>
+          <text x="150" y="36" text-anchor="middle" class="p" style="font-size:13px">mucus fluide</text>
+          <rect x="268" y="114" width="20" height="24" rx="5" style="fill:#3d7fd6;opacity:.45"/><text x="278" y="160" text-anchor="middle" class="p" style="font-size:13px">CFTR anormale</text>
+          <circle cx="240" cy="132" r="5" style="fill:#3f9a3a"/><circle cx="310" cy="126" r="5" style="fill:#3f9a3a"/><circle cx="300" cy="148" r="5" style="fill:#3f9a3a"/>
+          <rect x="200" y="36" width="140" height="36" rx="12" style="fill:#c7b98a;opacity:.85"/>
+          <text x="270" y="58" text-anchor="middle" style="font-size:13px;font-weight:800;fill:#4a3f1f">mucus épais</text>
+          <text x="180" y="184" text-anchor="middle" class="p" style="font-size:12.5px">points verts : ions qui doivent sortir de la cellule</text>
+        </g>
+      </svg>
+      <figcaption>Schéma simplifié : la protéine CFTR est un canal de la membrane qui laisse sortir des ions. Sans elle, le mucus s'épaissit et bouche les bronches et les canaux du pancréas.</figcaption>
+    </figure>
+    <div class="f-methode"><div class="f-etiquette">Méthode · raisonner aux 4 échelles (question type de DST)</div>
+      <p>Toujours dans l'ordre : <b>gène</b> (quelle mutation ?) → <b>molécule</b> (quelle protéine modifiée ?) → <b>cellule</b> (quelle fonction perdue ?) → <b>organisme</b> (quels symptômes ?). Une phrase par échelle, reliées par « donc », « ce qui entraîne ».</p>
+    </div>
+  </section>
+
+  <section class="f-section" id="lexique" data-court="Lexique">
+    <h2><span class="n">4</span>Lexique · les définitions du DST</h2>
+    <div class="f-table-w"><table class="lex"><tbody>
+      <tr><td>Métabolisme</td><td>Ensemble des transformations biochimiques d'une cellule.</td></tr>
+      <tr><td>Voie métabolique</td><td>Succession de transformations chimiques permise par des enzymes spécifiques.</td></tr>
+      <tr><td>Enzyme</td><td>Macromolécule produite par les cellules, catalyseur (accélérateur) de réactions chimiques.</td></tr>
+      <tr><td>Substrat / produit</td><td>Molécule transformée par l'enzyme / molécule obtenue.</td></tr>
+      <tr><td>Spécifique</td><td>Une enzyme n'agit que sur un substrat donné.</td></tr>
+      <tr><td>Autotrophe</td><td>Fabrique sa matière organique à partir de matière minérale.</td></tr>
+      <tr><td>Hétérotrophe</td><td>Utilise des molécules organiques pour produire ses propres molécules.</td></tr>
+      <tr><td>ADN</td><td>Acide désoxyribonucléique : double hélice de nucléotides, support de l'information génétique.</td></tr>
+      <tr><td>Nucléotide</td><td>Base azotée (A, T, G, C) + sucre + phosphate.</td></tr>
+      <tr><td>Complémentarité</td><td>A avec T, G avec C, d'un brin à l'autre.</td></tr>
+      <tr><td>Séquence</td><td>Nombre et ordre d'enchaînement des nucléotides.</td></tr>
+      <tr><td>Gène</td><td>Portion d'ADN qui porte une information (fabrication d'une protéine).</td></tr>
+      <tr><td>Allèles</td><td>Différentes versions d'un même gène.</td></tr>
+      <tr><td>Génome</td><td>Ensemble des gènes d'un individu.</td></tr>
+      <tr><td>Mutation</td><td>Modification de la séquence d'un gène (ex. : délétion de nucléotides).</td></tr>
+      <tr><td>Eucaryote / procaryote</td><td>Cellule avec noyau / sans noyau (bactérie).</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="f-section" id="teste" data-court="Teste-toi">
+    <h2><span class="n">5</span>Teste-toi</h2>
+    <p style="color:var(--doux)">Touche une carte pour la retourner.</p>
+    <div class="f-grille deux">
+      <div class="f-flip"><div><div class="recto">Définis une enzyme.</div><div class="verso">Macromolécule produite par les cellules vivantes, qui agit comme accélérateur (catalyseur) de réactions chimiques.</div></div></div>
+      <div class="f-flip"><div><div class="recto">TP mélanine : pourquoi faut-il un tube « tyrosine + eau » ?</div><div class="verso">C'est un témoin : sans enzyme, pas de mélanine. La coloration du tube 3 vient donc bien de l'enzyme.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Pourquoi la maltase ne donne-t-elle pas de glucose avec le lactose ?</div><div class="verso">Une enzyme est spécifique de son substrat : la maltase n'agit que sur le maltose.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Écris le brin complémentaire de : A A G C T C</div><div class="verso">T T C G A G (A avec T, G avec C).</div></div></div>
+      <div class="f-flip"><div><div class="recto">Qu'est-ce qu'un nucléotide ?</div><div class="verso">Une base azotée (A, T, G ou C) + un sucre + un phosphate.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Où est l'ADN chez une bactérie ? chez toi ?</div><div class="verso">Bactérie (procaryote) : dans le cytoplasme. Humain (eucaryote) : dans le noyau.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Gène, allèle, génome : quelle différence ?</div><div class="verso">Gène = portion d'ADN porteuse d'une information ; allèles = versions d'un même gène ; génome = ensemble des gènes.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Pourquoi la mucoviscidose touche-t-elle surtout les poumons, alors que la mutation est dans toutes les cellules ?</div><div class="verso">Toutes les cellules ont le gène, mais seules certaines l'expriment (poumons, pancréas…) : la protéine CFTR n'y fonctionne plus.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Qui a démontré la double hélice, et quand ?</div><div class="verso">Watson et Crick, en 1953.</div></div></div>
+      <div class="f-flip"><div><div class="recto">Respiration ou fermentation : laquelle fournit le plus d'énergie, et pourquoi ?</div><div class="verso">La respiration : elle dégrade totalement le glucose, la fermentation seulement partiellement.</div></div></div>
+    </div>
+  </section>
+
+  <section class="f-section" id="verifier" data-court="À vérifier">
+    <h2><span class="n">6</span>Avant le DST : vérifie ces points dans tes notes</h2>
+    <p>En relisant ton classeur, j'ai repéré quelques erreurs ou formulations imprécises. Corrige-les (au stylo vert par exemple) et coche chaque point.</p>
+    <ul class="verif">
+      <li><span class="ou">Mucoviscidose, partie 2</span><span class="ecrit">Tu as écrit : « certains organes comme les poumons et les reins sont plus touchés »</span><span class="juste">Ce sont surtout les <b>poumons</b>, le <b>pancréas</b> (et le système digestif) et le foie, comme dans ton propre tableau. Les reins ne font pas partie des organes typiquement touchés.</span></li>
+      <li><span class="ou">Mucoviscidose, tableau, ligne « cellule »</span><span class="ecrit">Tu as écrit : « plus petite membrane, diminution de la taille du cytoplasme et de l'organite »</span><span class="juste">Ce qu'il faut retenir : la protéine CFTR anormale <b>ne fonctionne plus dans la membrane</b> des cellules ; leur mucus devient épais et collant. Relis le document p. 30-31 pour vérifier ce qu'il montrait exactement.</span></li>
+      <li><span class="ou">TP mélanine, interprétation</span><span class="ecrit">Tu as écrit : « l'enzyme au contact de la tyrosine crée de la mélanine »</span><span class="juste">Plus précis : l'enzyme <b>permet (catalyse) la transformation</b> de la tyrosine en mélanine. C'est la tyrosine qui est transformée ; l'enzyme, elle, ressort intacte.</span></li>
+      <li><span class="ou">TP mélanine, conclusion</span><span class="ecrit">Tu as écrit : « ne se réalise pas dans tous les types cellulaires car tous les composants sont nécessaires »</span><span class="juste">Conclusion attendue : la mélanine n'est produite que dans les cellules qui possèdent l'<b>enzyme</b> qui transforme la tyrosine, c'est-à-dire les <b>mélanocytes</b> de la peau.</span></li>
+      <li><span class="ou">Fiche ADN, découverte</span><span class="ecrit">Sur le document : « En 1944, Thomas Avery identifie l'ADN »</span><span class="juste">Le chercheur s'appelle <b>Oswald</b> Avery. Si on te demande un nom, « Avery » suffit.</span></li>
+      <li><span class="ou">Métabolisme, définition</span><span class="ecrit">À côté de « voie métabolique » : « (c'est l'ensemble des réactions chimiques) »</span><span class="juste">L'ensemble des réactions, c'est le <b>métabolisme</b>. Une voie métabolique est <b>une</b> succession de réactions, permise par des enzymes spécifiques.</span></li>
+      <li><span class="ou">Photosynthèse et respiration</span><span class="ecrit">« CO² »</span><span class="juste">On écrit <b>CO₂</b> : le 2 est en bas (en indice).</span></li>
+      <li><span class="ou">Exercice 5 p. 49, question 2</span><span class="ecrit">« c'est la fermentation alcoolique car les levures ne produisent pas d'éthanol »</span><span class="juste">C'est l'inverse : la fermentation alcoolique <b>produit</b> de l'éthanol.</span></li>
+    </ul>
+  </section>
+  <p class="f-fin">Fin de la fiche · Révisions Marcus · SVT</p>
+</main>
+<script>
+// double hélice qui tourne (image fixe à l'impression ou si les animations sont réduites)
+(function () {
+  const svg = document.getElementById("helice"); if (!svg) return;
+  const ns = "http://www.w3.org/2000/svg", N = 11, cx = 110, R = 52, top = 18, dy = 22;
+  const paires = ["AT", "GC", "TA", "CG", "AT", "AT", "GC", "CG", "TA", "GC", "AT"], coul = { A: "#e2574c", T: "#f2b33d", G: "#3f9a3a", C: "#3d7fd6" };
+  const mk = (t, a) => { const e = document.createElementNS(ns, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const s1 = mk("polyline", { fill: "none", "stroke-width": 5, "stroke-linecap": "round", style: "stroke:var(--doux)" });
+  const s2 = mk("polyline", { fill: "none", "stroke-width": 5, "stroke-linecap": "round", style: "stroke:var(--encre)" });
+  const rungs = paires.map(p => { const g = mk("g", {}); const a = mk("line", { "stroke-width": 7, "stroke-linecap": "round", stroke: coul[p[0]] }), b = mk("line", { "stroke-width": 7, "stroke-linecap": "round", stroke: coul[p[1]] }); g.append(a, b); return [g, a, b]; });
+  svg.append(s1); rungs.forEach(r => svg.append(r[0])); svg.append(s2);
+  function dessin(t) {
+    const p1 = [], p2 = [];
+    for (let k = 0; k <= (N - 1) * 4; k++) { const y = top + k * dy / 4, ph = t + k * 0.15; p1.push(`${cx + R * Math.sin(ph)},${y}`); p2.push(`${cx - R * Math.sin(ph)},${y}`); }
+    s1.setAttribute("points", p1.join(" ")); s2.setAttribute("points", p2.join(" "));
+    rungs.forEach(([g, a, b], i) => { const y = top + i * dy, ph = t + i * 0.6, x1 = cx + R * Math.sin(ph), x2 = cx - R * Math.sin(ph), m = (x1 + x2) / 2;
+      a.setAttribute("x1", x1); a.setAttribute("y1", y); a.setAttribute("x2", m); a.setAttribute("y2", y);
+      b.setAttribute("x1", m); b.setAttribute("y1", y); b.setAttribute("x2", x2); b.setAttribute("y2", y);
+      g.setAttribute("opacity", (0.55 + 0.45 * Math.abs(Math.cos(ph))).toFixed(2)); });
+  }
+  const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  dessin(0.6);
+  if (!calme) { let t0 = null; const pas = ts => { if (t0 === null) t0 = ts; dessin(0.6 + (ts - t0) / 1400); requestAnimationFrame(pas); }; requestAnimationFrame(pas); }
+  addEventListener("beforeprint", () => dessin(0.6));
+})();
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13-3",
+  "version": "2026-12-13-8",
   "matieres": [
     {
       "id": "histoire",
@@ -342,6 +342,46 @@
       "couleurNuit": "#8fc66a",
       "pictogramme": "feuille",
       "chapitres": [
+        {
+          "id": "svt-dst-adn-enzymes",
+          "titre": "DST · Métabolisme, enzymes et ADN",
+          "sousTitre": "DST de vendredi 18 décembre · 1 h",
+          "ajoute": "2026-12-13",
+          "ressources": [
+            {
+              "id": "svt-dst-adn-fiche",
+              "type": "fiche",
+              "titre": "Fiche de révision",
+              "detail": "Enzymes, ADN, gènes et mucoviscidose, métabolisme · schémas animés",
+              "fichier": "contenus/svt/svt-dst-adn-enzymes-fiche.html",
+              "pdf": "contenus/svt/svt-dst-adn-enzymes-fiche-imprimable.pdf"
+            },
+            {
+              "id": "svt-dst-adn-qcm",
+              "type": "quiz",
+              "titre": "QCM animé",
+              "detail": "34 questions · schémas animés et simulateurs (brin d'ADN, enzyme, CFTR, levures)",
+              "fichier": "contenus/svt/svt-dst-adn-enzymes-qcm.html",
+              "pdf": "contenus/svt/svt-dst-adn-enzymes-qcm-imprimable.pdf"
+            },
+            {
+              "id": "svt-dst-adn-sujet",
+              "type": "entrainement",
+              "titre": "DST type · sujet",
+              "detail": "1 h · sur 20 · cours, albinisme, intolérance au lactose",
+              "fichier": "contenus/svt/svt-dst-adn-enzymes-sujet.html",
+              "pdf": "contenus/svt/svt-dst-adn-enzymes-sujet-imprimable.pdf"
+            },
+            {
+              "id": "svt-dst-adn-corrige",
+              "type": "corrige",
+              "titre": "DST type · corrigé",
+              "detail": "À ouvrir après avoir fait le sujet",
+              "fichier": "contenus/svt/svt-dst-adn-enzymes-corrige.html",
+              "pdf": "contenus/svt/svt-dst-adn-enzymes-corrige-imprimable.pdf"
+            }
+          ]
+        },
         {
           "id": "svt-interro-mec-metabolisme",
           "titre": "Interro · MEC et métabolisme",
