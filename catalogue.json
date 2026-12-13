@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13-2",
+  "version": "2026-12-13-3",
   "matieres": [
     {
       "id": "histoire",
@@ -327,9 +327,9 @@
               "id": "pc-spectres-refraction-qcm",
               "type": "quiz",
               "titre": "QCM · Spectres, réflexion et réfraction",
-              "detail": "36 questions · réponse et explication après chaque question, refaire mes erreurs",
+              "detail": "52 questions dont 14 à schémas animés · simulateur de réfraction · explication après chaque réponse",
               "fichier": "contenus/physique-chimie/pc-interro-spectres-refraction-qcm.html",
-              "pdf": "contenus/physique-chimie/pc-interro-spectres-refraction-qcm-imprimable.pdf"
+              "pdf": "contenus/physique-chimie/pc-interro-spectres-refraction-qcm-v2-imprimable.pdf"
             }
           ]
         }
