@@ -641,6 +641,7 @@ body.locked .tabbar{display:none}
 /* Prochains DST (accueil) */
 .dst{gap:14px}
 .dst .sec-head a{color:var(--accent);font-weight:600}
+.dst-mois::first-letter{text-transform:uppercase}
 .dst-sem{display:flex;flex-direction:column;gap:6px}
 .dst-w{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .dst-w .small{text-transform:none;letter-spacing:0;font-weight:500}

@@ -245,6 +245,7 @@ function render() {
   else if (v === "session") { setTab("accueil"); view = vSession(q); }
   else if (v === "exo") { setTab("accueil"); view = vExo(parts[1]); }
   else if (v === "ajouter") { setTab("accueil"); view = vAdd(q.get("m")); }
+  else if (v === "dst") { setTab("accueil"); view = vTousDst(); }
   else if (v === "suivi") { setTab("suivi"); view = vStats(); }
   else if (v === "reglages") { setTab("reglages"); view = vSettings(); }
   else { setTab("accueil"); view = vHome(); }
@@ -305,20 +306,34 @@ function vHome() {
 /* ---------------- prochains DST (dst.js) ---------------- */
 function vDst() {
   if (!window.DST) return null;
-  const l = DST.prochains(2); dstVu = JSON.stringify(l);
+  const l = DST.prochains(2);
   if (!l.length) return null;
-  const lignes = l.flatMap(d => d.epreuves.map(e => {
+  return h("section", { class: "dst card" }, h("div", { class: "sec-head" }, h("h2", null, "Prochains DST"), h("a", { class: "small", href: "#/dst" }, "Tous les DST")), h("div", { class: "dst-sem" }, l.flatMap(lignesDst)));
+}
+function lignesDst(d) {
+  return d.epreuves.map(e => {
     const m = e.id && S.matieres.find(x => x.id === e.id);
     const inner = [h("span", { class: "dst-dot", style: { background: m ? subjColor(m) : "var(--muted)" } }),
       h("span", { class: "dst-t" }, h("b", null, e.nom), h("span", { class: "small" }, frDate(d.date, { weekday: "long", day: "numeric", month: "short" }) + (d.heure ? " · " + d.heure : "") + " · " + e.heures + " h")),
       h("span", { class: "dst-q" + (d.dans <= 1 ? " urgent" : "") }, d.dans <= 0 ? "Aujourd'hui" : d.dans === 1 ? "Demain" : "Dans " + d.dans + " jours")];
     return m ? h("a", { class: "dst-e", href: "#/m/" + m.id }, inner) : h("div", { class: "dst-e" }, inner);
-  }));
-  return h("section", { class: "dst card" }, h("div", { class: "sec-head" }, h("h2", null, "Prochains DST")), h("div", { class: "dst-sem" }, ...lignes));
+  });
+}
+// Tous les DST à venir jusqu'à la fin de l'année scolaire, mois par mois.
+function vTousDst() {
+  const l = window.DST ? DST.prochains(Infinity) : [], mois = new Map();
+  for (const d of l) { const k = d.date.slice(0, 7); if (!mois.has(k)) mois.set(k, []); mois.get(k).push(d); }
+  return h("div", { class: "view" }, ...stag([
+    topbar("Accueil", "#/"),
+    h("header", null, h("div", { class: "eyebrow" }, "Jusqu'à la fin de l'année"), h("h1", null, "Tous les DST")),
+    ...(l.length ? [...mois].map(([k, ds]) => h("section", { class: "dst card" }, h("h2", { class: "dst-mois" }, frDate(k + "-01", { month: "long", year: "numeric" })), h("div", { class: "dst-sem" }, ds.flatMap(lignesDst))))
+      : [h("div", { class: "empty-box" }, "Aucun DST à venir dans le planning.")])
+  ]));
 }
 // Encart tenu à jour sans rien toucher : un DST terminé laisse sa place au suivant, le compte à rebours suit la date.
-let dstVu = "";
-setInterval(() => { if (window.DST && surAccueil() && !document.hidden && JSON.stringify(DST.prochains(2)) !== dstVu) render(); }, 30000);
+const etatDst = () => window.DST ? JSON.stringify(DST.prochains(Infinity)) : "";
+let dstVu = etatDst();
+setInterval(() => { const e = etatDst(); if (e !== dstVu && surDst() && !document.hidden) { dstVu = e; render(); } }, 30000);
 
 function resHref(r, m, c) { if (r._href) return r._href; return r.type === "flashcards" ? "#/cartes/" + m.id + "?c=" + encodeURIComponent(c.id) : "#/r/" + r.id; }
 // Titre de la cartouche sans répéter l'étiquette du type (« QCM Athènes et Rome » → « Athènes et Rome »).
@@ -1263,8 +1278,8 @@ document.addEventListener("pointermove", e => { const t = e.target.closest && e.
 applyTheme();
 splash();
 render();
-const surAccueil = () => S.loaded && !sess && /^#?\/?$/.test(location.hash);
-function chargerDst() { return window.DST ? DST.charger(SYNC.code).then(() => { if (surAccueil()) render(); }) : Promise.resolve(); }
+const surDst = () => S.loaded && !sess && /^#?\/?(dst)?$/.test(location.hash); // écrans qui montrent les DST
+function chargerDst() { return window.DST ? DST.charger(SYNC.code).then(() => { dstVu = etatDst(); if (surDst()) render(); }) : Promise.resolve(); }
 chargerDst();
 loadCatalogue().then(() => { render(); syncNow({ rerender: true }); chargerExos().then(() => { if (!sess && /^#?\/?(m\/|$)/.test(location.hash.replace(/^#/, ""))) render(); }); refreshDemandes().then(() => { if (!sess && (location.hash === "" || location.hash === "#/")) render(); }); }).catch(() => { app.replaceChildren(h("div", { class: "empty-box" }, h("strong", null, "Impossible de charger les contenus"), "Vérifie la connexion, puis rouvre l'appli.")); });
 })();
