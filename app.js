@@ -305,25 +305,20 @@ function vHome() {
 /* ---------------- prochains DST (dst.js) ---------------- */
 function vDst() {
   if (!window.DST) return null;
-  const classe = lsGet("rev.classe", ""), sems = DST.prochains(classe);
-  if (!sems.length) return null;
-  const quandTxt = e => !e.date ? null : e.passe ? "Fait" : e.dans === 0 ? "Aujourd'hui" : e.dans === 1 ? "Demain" : e.dans > 1 && e.date ? "Dans " + e.dans + " jours" : null;
-  const lignes = sems.map(sw => {
-    const titre = h("div", { class: "dst-w" }, h("span", null, sw.quand), h("span", { class: "small" }, "du " + frDate(sw.lundi, { day: "numeric", month: "short" }) + " au " + frDate(addDays(sw.lundi, 4), { day: "numeric", month: "short" })));
-    const contenu = sw.vacances && !sw.epreuves.length ? [h("div", { class: "dst-vide" }, "🌴 " + sw.vacances)] : !sw.epreuves.length ? [h("div", { class: "dst-vide" }, "Pas de DST")] :
-      sw.epreuves.map(e => {
-        const m = e.id && S.matieres.find(x => x.id === e.id), q = quandTxt(e);
-        const inner = [h("span", { class: "dst-dot", style: { background: m ? subjColor(m) : "var(--muted)" } }),
-          h("span", { class: "dst-t" }, h("b", null, e.nom), h("span", { class: "small" }, e.heures + " h" + (e.date ? " · " + frDate(e.date, { weekday: "long", day: "numeric", month: "short" }) + " · " + e.heure : ""))),
-          q ? h("span", { class: "dst-q" + (e.passe ? " passe" : e.dans <= 1 ? " urgent" : "") }, q) : null];
-        return m ? h("a", { class: "dst-e" + (e.passe ? " passe" : ""), href: "#/m/" + m.id }, inner) : h("div", { class: "dst-e" + (e.passe ? " passe" : "") }, inner);
-      });
-    return h("div", { class: "dst-sem" }, titre, ...contenu);
-  });
-  return h("section", { class: "dst card" },
-    h("div", { class: "sec-head" }, h("h2", null, "Prochains DST"), !classe ? h("a", { class: "small", href: "#/reglages" }, "Indique ta classe pour avoir le jour") : null),
-    ...lignes);
+  const l = DST.prochains(2); dstVu = JSON.stringify(l);
+  if (!l.length) return null;
+  const lignes = l.flatMap(d => d.epreuves.map(e => {
+    const m = e.id && S.matieres.find(x => x.id === e.id);
+    const inner = [h("span", { class: "dst-dot", style: { background: m ? subjColor(m) : "var(--muted)" } }),
+      h("span", { class: "dst-t" }, h("b", null, e.nom), h("span", { class: "small" }, frDate(d.date, { weekday: "long", day: "numeric", month: "short" }) + (d.heure ? " · " + d.heure : "") + " · " + e.heures + " h")),
+      h("span", { class: "dst-q" + (d.dans <= 1 ? " urgent" : "") }, d.dans <= 0 ? "Aujourd'hui" : d.dans === 1 ? "Demain" : "Dans " + d.dans + " jours")];
+    return m ? h("a", { class: "dst-e", href: "#/m/" + m.id }, inner) : h("div", { class: "dst-e" }, inner);
+  }));
+  return h("section", { class: "dst card" }, h("div", { class: "sec-head" }, h("h2", null, "Prochains DST")), h("div", { class: "dst-sem" }, ...lignes));
 }
+// Encart tenu à jour sans rien toucher : un DST terminé laisse sa place au suivant, le compte à rebours suit la date.
+let dstVu = "";
+setInterval(() => { if (window.DST && surAccueil() && !document.hidden && JSON.stringify(DST.prochains(2)) !== dstVu) render(); }, 30000);
 
 function resHref(r, m, c) { if (r._href) return r._href; return r.type === "flashcards" ? "#/cartes/" + m.id + "?c=" + encodeURIComponent(c.id) : "#/r/" + r.id; }
 // Titre de la cartouche sans répéter l'étiquette du type (« QCM Athènes et Rome » → « Athènes et Rome »).
@@ -1164,9 +1159,6 @@ function vSettings() {
       h("p", { class: "small", style: { margin: 0 } }, "Le même code sur le téléphone et sur l'iPad : la progression se retrouve sur les deux, et le suivi est visible depuis n'importe quel appareil."),
       h("div", { class: "field" }, h("label", { for: "code" }, "Code"), input), status,
       h("div", { class: "row" }, h("button", { class: "btn", onclick: save }, "Enregistrer"), SYNC.code ? h("button", { class: "btn quiet", onclick: async () => { await syncNow({ rerender: false }); paint(); toast(SYNC.state === "ok" ? "Synchronisé." : "Synchro impossible pour l'instant."); } }, "Synchroniser maintenant") : null)),
-    h("section", { class: "card" }, h("h2", null, "Ma classe (DST)"),
-      h("p", { class: "small", style: { margin: 0 } }, "Pour afficher le jour et l'heure exacts de tes DST sur l'accueil."),
-      h("div", { class: "segmented", role: "group", "aria-label": "Classe" }, (window.DST ? DST.classes() : []).map(c => h("button", { "aria-pressed": lsGet("rev.classe", "") === c.id ? "true" : "false", onclick: () => { lsSet("rev.classe", lsGet("rev.classe", "") === c.id ? "" : c.id); render(); } }, c.nom.replace("2nde ", ""))))),
     h("section", { class: "card" }, h("h2", null, "Apparence"), seg),
     carteVoix(),
     h("section", { class: "card" }, h("h2", null, "Correction par une IA"),

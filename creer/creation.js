@@ -79,7 +79,7 @@
   }
   function dstTexte() {
     if (!window.DST) return "";
-    return DST.prochains(lsGet("par.classe", "")).map(s => s.quand + " : " + (s.epreuves.length ? s.epreuves.map(e => e.nom + " (" + e.heures + " h" + (e.date ? ", " + frDate(e.date, { weekday: "long", day: "numeric", month: "long" }) : "") + ")").join(", ") : s.vacances || "pas de DST")).join(" ; ");
+    return DST.prochains(2).map(d => d.epreuves.map(e => e.nom + " (" + e.heures + " h)").join(" et ") + " le " + frDate(d.date, { weekday: "long", day: "numeric", month: "long" })).join(" ; ");
   }
 
   /* ---------- conversation (gardée sur l'appareil) ---------- */
@@ -394,8 +394,7 @@
     const fragiles = Object.values(mn).map(o => { const n = o.ok + o.ko + o.mid; return { ...o, n, rate: n ? (o.ok + o.mid * .5) / n : 1 }; }).filter(o => o.n >= 3 && o.rate < .75).sort((a, b) => a.rate - b.rate).slice(0, 8);
     const sessions = (pr.sessions || []).slice(-8).reverse();
     const notes = ((t.exercices) || []).flatMap(e => (e.resultats || []).map(r => ({ e, r }))).sort((a, b) => Date.parse(b.r.ts) - Date.parse(a.r.ts)).slice(0, 8);
-    const classe = lsGet("par.classe", "");
-    const dst = window.DST ? DST.prochains(classe) : [];
+    const dst = window.DST ? DST.prochains(2) : [];
     const u = t.usage || {};
     return h("div", { class: "view" },
       h("header", null, h("div", { class: "eyebrow" }, "Suivi"), h("h1", null, "Où en est " + (CFG.prenom || "Marcus")),
@@ -405,9 +404,8 @@
         h("div", { class: "kpi" }, h("b", null, sept), h("span", null, "cartes révisées sur 7 jours")),
         h("div", { class: "kpi" }, h("b", null, notes.length ? note(notes[0].r.score, notes[0].r.total) : "–"), h("span", null, "dernière note d'exercice")),
         h("div", { class: "kpi" }, h("b", null, (pr.alertes || []).length), h("span", null, "réponse" + ((pr.alertes || []).length > 1 ? "s" : "") + " signalée" + ((pr.alertes || []).length > 1 ? "s" : "")))),
-      h("section", { class: "card" }, h("div", { class: "sec-head" }, h("h2", null, "Prochains DST"),
-          h("div", { class: "segmented petit", role: "group", "aria-label": "Classe" }, (window.DST ? DST.classes() : []).map(c => h("button", { "aria-pressed": classe === c.id ? "true" : "false", onclick: () => { lsSet("par.classe", classe === c.id ? "" : c.id); render(); } }, c.nom.replace("2nde ", ""))))),
-        dst.map(s => h("div", { class: "dst-ligne" }, h("b", null, s.quand), h("span", null, s.epreuves.length ? s.epreuves.map(e => e.nom + " (" + e.heures + " h" + (e.date ? ", " + frDate(e.date, { weekday: "short", day: "numeric", month: "short" }) + " " + e.heure : "") + ")").join(" · ") : s.vacances || "Pas de DST")))),
+      h("section", { class: "card" }, h("div", { class: "sec-head" }, h("h2", null, "Prochains DST")),
+        dst.length ? dst.map(d => h("div", { class: "dst-ligne" }, h("b", null, d.epreuves.map(e => e.nom + " (" + e.heures + " h)").join(" · ")), h("span", null, frDate(d.date, { weekday: "short", day: "numeric", month: "short" }) + (d.heure ? " · " + d.heure : "")))) : h("p", { class: "small" }, "Aucun DST à venir.")),
       h("section", { class: "card" }, h("h2", null, "Cartes révisées, 14 derniers jours"),
         h("div", { class: "bars", role: "img", "aria-label": barres.map(x => x.d + " : " + x.n).join(", ") }, barres.map(x => h("div", { title: frDate(x.d, { weekday: "short", day: "numeric" }) + " : " + x.n }, h("i", { class: x.n ? "" : "zero", style: { height: (x.n / max * 100) + "%" } }), h("span", null, frDate(x.d, { weekday: "narrow" })))))),
       h("section", { class: "card" }, h("h2", null, "Notions fragiles"),

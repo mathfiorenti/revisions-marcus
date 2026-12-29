@@ -1,6 +1,7 @@
-/* Prochains DST (devoirs sur table) : semaine en cours et semaine suivante.
+/* Prochains DST (devoirs sur table) : les deux prochains, mis à jour tout seuls.
    Le planning est dans la base (fonction lire_planning, protégée par le code famille), jamais dans ce dépôt public.
-   Partagé entre l'appli de Marcus et l'espace parents. window.DST.charger(code) puis window.DST.prochains(classe). */
+   Partagé entre l'appli de Marcus et l'espace parents. window.DST.charger(code) puis window.DST.prochains().
+   La classe de l'élève est dans le planning (champ « classe ») : l'appli ne la demande pas. */
 (function () {
   "use strict";
   const CFG = window.REV_CONFIG || {};
@@ -9,7 +10,6 @@
   const ymd = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   const parse = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d, 12); };
   const plus = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return ymd(d); };
-  function lundiDe(d) { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12); const wd = (x.getDay() + 6) % 7; x.setDate(x.getDate() - wd); return ymd(x); }
 
   async function charger(code) {
     if (!code || !navigator.onLine) return data;
@@ -21,25 +21,19 @@
     return data;
   }
 
-  // Renvoie [{ quand: "Cette semaine" | "Semaine prochaine", lundi, vacances, epreuves: [{ code, nom, id, heures, date, heure, passe, dans }] }]
-  function prochains(classe, maintenant) {
-    if (!data) return [];
-    const now = maintenant || new Date(), auj = ymd(now), l0 = lundiDe(now);
-    const cl = classe && data.classes[classe];
-    return [[l0, "Cette semaine"], [plus(l0, 7), "Semaine prochaine"]].map(([lundi, quand]) => {
-      const sem = data.semaines.find(s => s.lundi === lundi);
-      const vac = (data.vacances || []).find(v => v.lundi === lundi);
-      const epreuves = (sem ? sem.epreuves : []).map(([code, heures]) => {
-        const m = data.matieres[code] || { nom: code, id: null };
-        const date = cl ? plus(lundi, cl.jour) : null;
-        const ref = date || plus(lundi, 4);
-        const dans = Math.round((parse(ref) - parse(auj)) / 864e5);
-        return { code, nom: m.nom, id: m.id, heures, date, heure: cl ? cl.heure : null, passe: date ? date < auj : false, dans };
-      });
-      return { quand, lundi, vacances: vac ? vac.nom : null, epreuves };
-    });
+  // Fin de l'épreuve d'après l'horaire (« 14 h 30 – 16 h 30 ») : après cette heure, le DST quitte la liste. Sans horaire : fin de la journée.
+  function finDe(date, heure) {
+    const d = parse(date), m = /(\d{1,2}) ?h ?(\d{2})?\s*$/.exec(heure || "");
+    d.setHours(m ? +m[1] : 23, m ? +(m[2] || 0) : 59, 0, 0); return d;
   }
-  function classes() { return data ? Object.entries(data.classes).map(([id, c]) => ({ id, ...c })) : []; }
+  // Les n prochains DST : [{ date, heure, dans, epreuves: [{ code, nom, id, heures }] }] (une date peut réunir deux matières).
+  function prochains(n, maintenant) {
+    if (!data) return [];
+    const now = maintenant || new Date(), auj = parse(ymd(now)), cl = data.classes[data.classe] || { jour: 4, heure: null };
+    return data.semaines.map(s => ({ date: plus(s.lundi, cl.jour), heure: cl.heure, epreuves: s.epreuves }))
+      .filter(x => finDe(x.date, x.heure) > now).sort((a, b) => a.date.localeCompare(b.date)).slice(0, n || 2)
+      .map(x => ({ ...x, dans: Math.round((parse(x.date) - auj) / 864e5), epreuves: x.epreuves.map(([code, heures]) => ({ code, heures, ...(data.matieres[code] || { nom: code, id: null }) })) }));
+  }
   function infos() { return data ? { lieu: data.lieu, arrivee: data.arrivee, source: data.source } : {}; }
-  window.DST = { charger, prochains, classes, infos };
+  window.DST = { charger, prochains, infos };
 })();
