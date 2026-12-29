@@ -1,0 +1,117 @@
+/* Composants des pages de maths (formules KaTeX pré-rendues, démonstrations, calculs).
+   À charger après fiche.css et ../../vendor/katex/katex.min.css. */
+.katex{font-size:1.08em;line-height:1.25}
+.nw{white-space:nowrap}
+.katex-display{margin:.4em 0;overflow-x:auto;overflow-y:hidden;padding:3px 0 5px;scrollbar-width:thin}
+.katex-display > .katex{font-size:1.12em}
+
+/* formule vedette */
+.formule{margin:12px 0;padding:14px 16px;border-radius:16px;background:var(--papier-2);border:1px solid var(--trait);text-align:center}
+.formule .katex-display{margin:0}
+.formule .katex-display > .katex{font-size:1.3em}
+.formule .cond{display:inline-block;margin-top:6px;font-size:.82rem;font-weight:800;color:var(--c);background:var(--c-doux);padding:3px 10px;border-radius:999px}
+.f-def .formule,.f-retiens .formule{background:var(--papier)}
+
+/* badge « par cœur » */
+.etoile{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:999px;background:var(--mid);color:#1b1608;font-family:var(--texte);font-weight:800;font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;vertical-align:middle;white-space:nowrap}
+.f-etiquette{flex-wrap:wrap}
+
+/* étiquette de bloc */
+.bloc{display:flex;align-items:center;gap:10px;margin:30px 0 8px;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.bloc::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--c),transparent)}
+.bloc b{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 8px;border-radius:8px;background:var(--c);color:#fff;letter-spacing:0}
+
+/* calculs pas à pas */
+.calc{margin:10px 0;padding:8px 14px;border-radius:14px;background:var(--papier-2);border:1px solid var(--trait)}
+.calc .katex-display{margin:.2em 0}
+.calc .katex-display > .katex{text-align:left;font-size:1.06em}
+.calc > p{margin:.3em 0}
+.com{display:block;color:var(--doux);font-size:.86rem;font-style:italic;margin:2px 0 6px}
+.res{font-weight:800;color:var(--c)}
+
+/* démonstrations */
+.demo{margin:14px 0;padding:14px 18px;border-radius:18px;background:var(--papier);border:1px solid var(--trait);border-left:5px solid var(--c);position:relative}
+.demo .f-etiquette{color:var(--c)}
+.demo p{margin:.4em 0}
+.dap{display:grid;gap:10px;margin:10px 0}
+@media (min-width:640px){.dap{grid-template-columns:1fr 1fr}}
+.dap > div{padding:8px 12px;border-radius:12px;background:var(--papier-2);min-width:0}
+.dap > div > b{display:block;font-size:.74rem;color:var(--doux);text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.conclu{margin-top:8px;padding:8px 12px;border-radius:12px;background:var(--c-doux)}
+
+/* feuille blanche */
+.blanche{margin:16px 0 8px;padding:12px 16px;border-radius:16px;border:2px dashed color-mix(in srgb,var(--c) 55%,transparent);background:repeating-linear-gradient(transparent 0 27px,color-mix(in srgb,var(--c) 7%,transparent) 27px 28px)}
+.blanche .f-etiquette{color:var(--c)}
+.blanche ul{margin:4px 0 0}
+
+/* tableaux spécifiques */
+.carres{table-layout:fixed}
+.carres td,.carres th{text-align:center;padding:7px 2px;font-variant-numeric:tabular-nums}
+.corr td:first-child{color:var(--ko)}
+.corr td:nth-child(2){color:var(--ok);font-weight:700}
+td .katex,th .katex{font-size:1em}
+
+/* parcours, pièges */
+.parcours{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:12px 0}
+.parcours div{padding:10px 12px;border-radius:14px;background:var(--papier);border:1px solid var(--trait);font-size:.92rem}
+.parcours b{display:block;color:var(--c)}
+ol.pieges{counter-reset:p;list-style:none;padding:0}
+ol.pieges li{counter-increment:p;position:relative;padding:9px 12px 9px 48px;margin:8px 0;border-radius:14px;background:var(--papier);border:1px solid var(--trait)}
+ol.pieges li::before{content:counter(p);position:absolute;left:11px;top:9px;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--ko);color:#fff;font-weight:800;font-size:.85rem}
+
+/* schémas SVG */
+.sv text{font-family:var(--texte);fill:var(--encre);font-size:15px}
+.sv .petit{font-size:12.5px;fill:var(--doux)}
+.sv .gras{font-weight:800}
+.sv .t{stroke:var(--encre);stroke-width:1.6;fill:none}
+.sv .c{stroke:var(--c);stroke-width:3;fill:none}
+.sv .c2{stroke:var(--mid);stroke-width:3;fill:none}
+.sv .zone{fill:var(--c-doux);stroke:var(--c);stroke-width:1.5}
+.sv .zone2{fill:var(--mid-doux);stroke:var(--mid);stroke-width:1.5}
+.sv .ax{stroke:var(--doux);stroke-width:1.5;fill:none}
+.sv .anneau{fill:none;stroke:var(--c);stroke-width:1.6}
+
+/* fiche « par cœur » : grille de cartes formules */
+.cartes{display:grid;gap:10px;grid-template-columns:1fr;margin:12px 0}
+@media (min-width:640px){.cartes{grid-template-columns:1fr 1fr}}
+.carte-f{padding:12px 14px;border-radius:16px;background:var(--papier);border:1px solid var(--trait);display:flex;flex-direction:column;gap:4px;min-width:0}
+.carte-f h4{margin:0;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.carte-f .katex-display{margin:.15em 0}
+.carte-f .cond{align-self:flex-start;font-size:.78rem;font-weight:800;color:var(--c);background:var(--c-doux);padding:2px 9px;border-radius:999px}
+.carte-f p{margin:0;font-size:.95rem}
+.squelette{list-style:none;counter-reset:s;padding:0;margin:6px 0}
+.squelette li{counter-increment:s;position:relative;padding-left:30px;margin:6px 0}
+.squelette li::before{content:counter(s);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--c-doux);color:var(--c);font-weight:800;font-size:.78rem;display:grid;place-items:center}
+.mnemo{font-family:var(--titre);font-size:1.25rem;line-height:1.5;text-align:center;padding:12px}
+.mnemo span{display:inline-block;margin:0 3px;text-align:center}
+.mnemo span small{display:block;font-family:var(--texte);font-weight:800;font-size:.8rem;color:var(--c)}
+
+@media print{
+  .katex-display{overflow:visible}
+  .katex-display > .katex{font-size:1em}
+  .formule .katex-display > .katex{font-size:1.12em}
+  .katex{font-size:1em}
+  .dap{grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}
+  .dap > div{padding:4px 10px}
+  .formule,.carte-f,.demo,.blanche,.calc,.f-def,.f-retiens,.f-piege,.f-question{break-inside:avoid}
+  .f-exemple,.f-methode{break-inside:avoid}
+  .formule{padding:7px 10px;margin:6px 0}
+  .demo,.blanche{padding:7px 11px;margin:6px 0}
+  .calc{padding:4px 10px}
+  .blanche{background:none}
+  .etoile{background:#f1d48a}
+  .bloc{margin:12px 0 4px}
+  .f-schema{padding:4px;margin:6px 0;break-inside:avoid}.f-schema svg{max-height:46mm}
+  .cartes{grid-template-columns:1fr 1fr;gap:6px}
+  .carte-f{padding:7px 10px;break-inside:avoid}
+}
+
+/* téléphone : formules un peu plus compactes (en fin de fichier pour primer) */
+@media screen and (max-width:520px){
+  .katex-display > .katex,.calc .katex-display > .katex{font-size:.9em}
+  .formule .katex-display > .katex{font-size:1.06em}
+  .calc{padding:6px 10px}
+  .dap > div{padding:6px 8px}
+  .demo{padding:12px}
+  .formule{padding:10px 8px}
+}

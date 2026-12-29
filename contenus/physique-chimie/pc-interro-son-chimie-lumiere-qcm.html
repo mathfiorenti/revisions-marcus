@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>QCM physique-chimie · Son, espèces chimiques, solutions, lumière</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="../commun/fiche.css">
+<script>try{const t=JSON.parse(localStorage.getItem("rev.theme")||'"dark"');document.documentElement.dataset.theme=(t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches))?"dark":"light"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<style>
+.q-wrap{max-width:640px;margin:0 auto;padding:22px 16px calc(40px + env(safe-area-inset-bottom,0px))}
+.q-sur{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--c)}
+.q-wrap h1{font-size:clamp(1.7rem,6vw,2.3rem);margin:6px 0 8px}
+.q-sous{color:var(--doux);margin:0 0 18px}
+.modes{display:flex;flex-direction:column;gap:10px}
+.mode{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--papier);border:1px solid var(--trait);font-weight:700;transition:transform .15s,border-color .15s}
+.mode:active{transform:scale(.98)}.mode:hover{border-color:var(--c)}
+.mode small{display:block;font-weight:400;color:var(--doux);font-size:.85rem;margin-top:2px}
+.mode .nb{flex-shrink:0;font-size:.8rem;font-weight:800;color:var(--c);background:var(--c-doux);padding:4px 10px;border-radius:999px}
+.mode.principal{background:var(--c);color:#fff;border-color:var(--c)}.mode.principal small{color:rgb(255 255 255 / .85)}.mode.principal .nb{background:rgb(255 255 255 / .22);color:#fff}
+.mode[disabled]{opacity:.45;pointer-events:none}
+.haut{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.quitter{all:unset;cursor:pointer;font-weight:800;font-size:.85rem;padding:7px 12px;border-radius:999px;background:var(--papier-2);border:1px solid var(--trait)}
+.barre{flex:1;height:7px;border-radius:9px;background:var(--papier-2);overflow:hidden}.barre span{display:block;height:100%;width:0;background:var(--c);transition:width .3s}
+.compte{font-size:.85rem;color:var(--doux);font-variant-numeric:tabular-nums}
+.carte{background:var(--papier);border:1px solid var(--trait);border-radius:20px;padding:18px 16px;animation:entre .35s cubic-bezier(.2,.75,.25,1)}
+@keyframes entre{from{opacity:0;transform:translateY(12px)}}
+.partie{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.enonce{font-size:1.15rem;font-weight:700;margin:6px 0 14px;line-height:1.45}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{all:unset;cursor:pointer;display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-radius:14px;border:1.5px solid var(--trait);background:var(--papier-2);min-height:26px;line-height:1.4}
+.opt .l{flex-shrink:0;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.85rem;border:1.5px solid var(--doux);color:var(--doux)}
+.opt.bon{border-color:var(--ok);background:var(--ok-doux)}.opt.bon .l{border-color:var(--ok);color:var(--ok)}
+.opt.faux{border-color:var(--ko);background:var(--ko-doux)}.opt.faux .l{border-color:var(--ko);color:var(--ko)}
+.opt.eteint{opacity:.5}.opt:disabled,.opt[aria-disabled="true"]{cursor:default}
+.retour{margin-top:14px;padding:12px 14px;border-radius:14px;animation:entre .3s}
+.retour.ok{background:var(--ok-doux)}.retour.ko{background:var(--ko-doux)}
+.retour b{display:block;margin-bottom:3px}.retour.ok b{color:var(--ok)}.retour.ko b{color:var(--ko)}
+.btn{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:block;text-align:center;margin-top:14px;padding:14px;border-radius:14px;background:var(--c);color:#fff;font-weight:800}
+.btn.second{background:var(--papier-2);color:var(--encre);border:1px solid var(--trait)}
+.score{font-family:var(--titre);font-size:3.6rem;color:var(--c);line-height:1}
+.parties{display:flex;flex-direction:column;gap:8px;margin:16px 0}
+.lp{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;font-size:.92rem}
+.lp .j{height:7px;border-radius:9px;background:var(--papier-2);grid-column:1/-1;overflow:hidden}.lp .j span{display:block;height:100%;background:var(--c)}
+.erreurs{margin-top:10px}.erreurs div{border-top:1px solid var(--trait);padding:10px 0;font-size:.93rem}
+.erreurs .r{color:var(--ok);font-weight:700}
+</style>
+</head>
+<body data-matiere="physique-chimie">
+<div class="q-wrap" id="app"></div>
+<script>
+const PARTIES = [["son", "Ch. 1 · Le son"], ["especes", "Ch. 2 · Espèces chimiques"], ["solutions", "Ch. 3 · Solutions"], ["lumiere", "Ch. 4 · Lumière"]];
+const Q = [["son", "Comment un son est-il créé ?", ["Par la mise en vibration rapide d'un objet", "Par le déplacement de l'air de la source jusqu'à l'oreille", "Par une onde électromagnétique émise par la source", "Par la caisse de résonance seule"], 0, "Un son naît de la vibration d'un objet (corde, cordes vocales). La caisse de résonance ne crée pas le son : elle l'amplifie."], ["son", "Quel est le rôle de la caisse de résonance d'une guitare ?", ["Faire vibrer les cordes", "Amplifier le son (et sélectionner certains sons)", "Changer la fréquence de la note", "Permettre au son de se propager dans le vide"], 1, "La vibration d'une corde est minuscule et produit un son peu intense : la caisse de résonance l'amplifie."], ["son", "Pourquoi n'y a-t-il aucun son dans l'espace ?", ["Il fait trop froid", "Le son y va trop vite pour être entendu", "Le son a besoin d'un milieu matériel pour se propager", "Les ondes sonores sont absorbées par la lumière"], 2, "Le son est une onde mécanique : il se transmet de molécule en molécule. Dans le vide, il n'y a rien pour le transmettre."], ["son", "Lors de la propagation d'un son dans l'air…", ["les molécules d'air voyagent de la source jusqu'à l'oreille", "les molécules oscillent autour de leur position : la perturbation avance, pas la matière", "l'air se déplace dans le sens du vent uniquement", "seule la source se déplace"], 1, "Comme une ola dans un stade : la vague avance, les spectateurs restent à leur place. Pas de transport global de matière."], ["son", "Dans quel milieu le son est-il le plus rapide ?", ["L'air", "L'eau liquide", "L'acier", "Le vide"], 2, "Air ≈ 340 m/s, eau ≈ 1 500 m/s, acier ≈ 5 800 m/s. Et dans le vide, le son ne se propage pas du tout."], ["son", "Un éclair est vu, le tonnerre est entendu 6,0 s plus tard (v = 340 m/s). L'orage est à…", ["57 m", "340 m", "2,0 km", "6,0 km"], 2, "d = v × Δt = 340 × 6,0 = 2 040 m ≈ 2,0 km. La lumière arrive quasi instantanément, on néglige sa durée de trajet."], ["son", "Un son a une période T = 5,00 ms. Sa fréquence vaut…", ["0,200 Hz", "5,00 Hz", "200 Hz", "5 000 Hz"], 2, "f = 1 / T = 1 / (5,00 × 10⁻³ s) = 200 Hz. Piège : convertir les ms en s avant de calculer."], ["son", "Un son de fréquence 120 Hz a pour période…", ["8,33 ms", "8,00 ms", "120 ms", "0,120 s"], 0, "T = 1 / f = 1 / 120 = 8,33 × 10⁻³ s = 8,33 ms."], ["son", "Sur un oscillogramme, 3 motifs durent 15,0 ms. La période est…", ["45,0 ms", "15,0 ms", "5,00 ms", "5,00 m/s"], 2, "3T = 15,0 ms donc T = 5,00 ms. Attention à l'unité : ms (milliseconde), pas m/s (une vitesse)."], ["son", "Une fréquence de 40 kHz correspond à…", ["un infrason", "un son grave audible", "un son aigu audible", "un ultrason"], 3, "Audible : de 20 Hz à 20 kHz. 40 kHz > 20 kHz : c'est un ultrason (inaudible pour l'Homme, mais pas pour le chien ou la chauve-souris)."], ["son", "Un son plus aigu qu'un autre a…", ["une fréquence plus grande et une période plus petite", "une fréquence plus petite et une période plus grande", "une amplitude plus grande", "un timbre différent"], 0, "La hauteur est liée à la fréquence : aigu = f élevée = T petite ; grave = f faible = T grande."], ["son", "Un piano et une flûte jouent la même note. Ce qui permet de les distinguer, c'est…", ["la fréquence", "la période", "le timbre (forme du signal)", "la vitesse du son"], 2, "Même note = même fréquence (même hauteur). Les formes des signaux diffèrent : c'est le timbre."], ["son", "Le niveau d'intensité sonore L se mesure…", ["en W·m⁻², avec un oscilloscope", "en décibels (dB), avec un sonomètre", "en hertz, avec un microphone", "en décibels, avec un spectroscope"], 1, "L s'exprime en dB et se mesure au sonomètre. L'intensité sonore I, elle, s'exprime en W·m⁻²."], ["son", "Le seuil d'audibilité correspond à…", ["L = 0 dB, soit I₀ = 10⁻¹² W·m⁻²", "L = 20 dB, soit I₀ = 20 W·m⁻²", "L = 120 dB", "L = 0 dB, soit I₀ = 0 W·m⁻²"], 0, "Le plus petit son audible : L₀ = 0 dB ↔ I₀ = 10⁻¹² W·m⁻² (ce n'est pas une intensité nulle)."], ["especes", "Une espèce chimique est…", ["un ensemble d'entités chimiques identiques", "un mélange de plusieurs molécules différentes", "un atome isolé uniquement", "une solution aqueuse"], 0, "Espèce chimique = ensemble d'entités chimiques identiques (atomes, ions ou molécules)."], ["especes", "Le dioxygène O₂ est un corps pur…", ["composé et atomique", "simple et moléculaire", "simple et atomique", "composé et moléculaire"], 1, "Un seul type d'atome (O) : simple. Atomes regroupés en molécules O₂ : moléculaire."], ["especes", "Le fer Fe est un corps pur…", ["simple atomique", "simple moléculaire", "composé", "mélange homogène"], 0, "Un seul type d'atome, et les atomes sont isolés : corps pur simple atomique (comme Ag)."], ["especes", "L'eau H₂O pure est…", ["un corps pur simple", "un corps pur composé", "un mélange homogène", "un mélange hétérogène"], 1, "Une seule espèce chimique (corps pur), formée de deux types d'atomes (H et O) : composé."], ["especes", "Pendant la fusion d'un corps pur, sa température…", ["augmente régulièrement", "reste constante (palier)", "diminue", "dépend de la masse de l'échantillon"], 1, "Un corps pur garde une température constante pendant un changement d'état ; un mélange, non. C'est un moyen d'identification."], ["especes", "Un liquide de masse 25,2 g occupe 20,0 mL. Sa masse volumique vaut…", ["0,794 g·mL⁻¹", "1,26 g·mL⁻¹", "504 g·mL⁻¹", "5,2 g·mL⁻¹"], 1, "ρ = m / V = 25,2 / 20,0 = 1,26 g·mL⁻¹."], ["especes", "Ce liquide (ρ = 1,26 g·mL⁻¹) versé dans l'eau…", ["flotte, car d = 1,26 g·mL⁻¹", "coule, car d = 1,26 > 1", "flotte, car d < 1", "se dissout forcément"], 1, "d = ρ / ρ(eau) = 1,26 / 1,00 = 1,26 (sans unité !). d > 1 : il coule (s'il n'est pas miscible à l'eau)."], ["especes", "Quel test met en évidence le dioxyde de carbone CO₂ ?", ["Une allumette : petite détonation", "L'eau de chaux se trouble", "Le sulfate de cuivre anhydre devient bleu", "Le nitrate d'argent forme un précipité blanc"], 1, "CO₂ trouble l'eau de chaux. La détonation, c'est H₂ ; le bleu, c'est l'eau ; le précipité blanc, les ions chlorure."], ["especes", "Le sulfate de cuivre anhydre blanc devient bleu. On a mis en évidence…", ["du dihydrogène", "des ions chlorure", "de l'eau", "du dioxyde de carbone"], 2, "Le sulfate de cuivre anhydre est le test de l'eau."], ["especes", "Avec le nitrate d'argent, les ions chlorure Cl⁻ forment…", ["un précipité blanc qui noircit à la lumière", "un gaz qui détone", "un précipité bleu", "une solution qui se trouble en rouge"], 0, "Il se forme du chlorure d'argent, solide blanc qui noircit à la lumière."], ["especes", "Sur une CCM, le dépôt M donne deux taches, dont une à la même hauteur que la tache unique du dépôt A. On conclut que…", ["M est un corps pur", "M est un mélange qui contient l'espèce A", "A est un mélange", "M et A n'ont rien en commun"], 1, "Verticalement : 2 taches = au moins 2 espèces = mélange. Horizontalement : même hauteur = même espèce."], ["especes", "Lors d'une CCM, l'éluant monte le long de la plaque…", ["par capillarité", "par évaporation", "grâce à la pesanteur", "parce qu'on le pompe"], 0, "L'éluant migre par capillarité et entraîne plus ou moins loin les espèces déposées."], ["especes", "L'air est un mélange composé d'environ…", ["78 % de dioxygène et 21 % de diazote", "78 % de diazote et 21 % de dioxygène", "50 % de chaque", "99 % de diazote"], 1, "Air ≈ 78 % de diazote N₂, 21 % de dioxygène O₂, 1 % d'autres gaz (en volume)."], ["solutions", "Dans l'eau sucrée, le sucre est…", ["le solvant", "le soluté", "la solution", "le mélange hétérogène"], 1, "Le soluté est dispersé dans le solvant (ici l'eau, majoritaire). Le mélange des deux est la solution."], ["solutions", "Une solution aqueuse est une solution dont…", ["le soluté est l'eau", "le solvant est l'eau", "la concentration est nulle", "le soluté est un gaz"], 1, "Aqueuse : le solvant est l'eau."], ["solutions", "On dissout 5,0 g de sel pour obtenir 250 mL de solution. La concentration en masse est…", ["1,25 g·L⁻¹", "20 g·L⁻¹", "0,020 g·L⁻¹", "50 g·L⁻¹"], 1, "γ = mₛ / V = 5,0 g / 0,250 L = 20 g·L⁻¹. Le volume se met en litres."], ["solutions", "Quelle masse de sel faut-il pour préparer 500 mL de sérum physiologique à 9,0 g·L⁻¹ ?", ["4,5 g", "18 g", "9,0 g", "4 500 g"], 0, "m = γ × V = 9,0 × 0,500 = 4,5 g."], ["solutions", "Une solution est saturée lorsque…", ["elle ne contient plus de solvant", "le soluté ne peut plus s'y dissoudre", "elle est très diluée", "on l'a chauffée"], 1, "La quantité de soluté dissous est limitée : au-delà de la solubilité, le soluté ne se dissout plus, la solution est saturée."], ["solutions", "Diluer une solution, c'est…", ["ajouter du soluté", "ajouter du solvant sans changer la masse de soluté", "évaporer le solvant", "filtrer la solution"], 1, "La dilution diminue la concentration en ajoutant du solvant ; la masse de soluté se conserve."], ["solutions", "On prélève 10,0 mL de solution mère qu'on dilue dans une fiole jaugée de 100,0 mL. Le facteur de dilution est…", ["0,1", "10", "90", "1 000"], 1, "F = V(fille) / V(mère) = 100,0 / 10,0 = 10. F est toujours supérieur à 1."], ["solutions", "Une mère à 20 g·L⁻¹ est diluée 10 fois. La fille a une concentration de…", ["200 g·L⁻¹", "2,0 g·L⁻¹", "10 g·L⁻¹", "30 g·L⁻¹"], 1, "γ(fille) = γ(mère) / F = 20 / 10 = 2,0 g·L⁻¹."], ["solutions", "Pour prélever précisément 10,0 mL de solution mère, on utilise…", ["une éprouvette graduée", "un bécher", "une pipette jaugée avec une propipette", "un erlenmeyer"], 2, "La pipette jaugée est la verrerie la plus précise pour prélever. Le pipetage à la bouche est interdit : propipette."], ["solutions", "Une solution étalon est…", ["une solution de concentration connue", "la solution dont on cherche la concentration", "une solution saturée", "de l'eau distillée"], 0, "Les étalons, de concentrations connues, servent à comparer (échelle de teinte, courbe d'étalonnage)."], ["solutions", "Quelle phrase est juste ?", ["γ et ρ, c'est la même chose", "γ = masse de soluté / volume de solution ; ρ = masse de solution / volume de solution", "γ = masse de solvant / volume de soluté", "ρ s'exprime sans unité"], 1, "Piège classique : γ ne compte que la masse de soluté. L'eau sucrée à 20 g·L⁻¹ a pourtant ρ ≈ 1 000 g·L⁻¹."], ["lumiere", "Dans le vide et dans l'air, la lumière se propage à…", ["340 m·s⁻¹", "3,00 × 10⁵ m·s⁻¹", "3,00 × 10⁸ m·s⁻¹", "elle ne se propage pas dans le vide"], 2, "c = 3,00 × 10⁸ m·s⁻¹. Contrairement au son, la lumière se propage dans le vide."], ["lumiere", "La lumière du Soleil parcourt 1,50 × 10¹¹ m pour atteindre la Terre. Durée du trajet :", ["500 s", "4,5 × 10¹⁹ s", "5,0 × 10⁻³ s", "2,0 × 10⁻³ s"], 0, "Δt = d / c = 1,50 × 10¹¹ / 3,00 × 10⁸ = 500 s, soit environ 8 min 20 s."], ["lumiere", "Une radiation monochromatique est caractérisée par…", ["sa longueur d'onde λ dans le vide ou l'air", "sa vitesse", "son intensité", "le nombre de couleurs qu'elle contient"], 0, "Une seule couleur, une seule longueur d'onde λ (en nm), la même dans le vide et dans l'air."], ["lumiere", "Une radiation de longueur d'onde 950 nm est…", ["visible, rouge", "visible, violette", "ultraviolette", "infrarouge"], 3, "Le visible va d'environ 400 nm (violet) à 800 nm (rouge). Au-delà de 800 nm : infrarouge."], ["lumiere", "Le spectre de la lumière blanche est…", ["un spectre de raies d'émission", "continu et la lumière est polychromatique", "continu et la lumière est monochromatique", "un spectre de raies d'absorption"], 1, "Aucune couleur ne manque entre 400 et 800 nm : spectre continu. La lumière blanche contient plusieurs radiations : polychromatique."], ["lumiere", "Quand la température de surface d'un corps chaud augmente, son spectre…", ["s'enrichit vers le rouge et λmax augmente", "s'enrichit vers le violet et λmax diminue", "devient un spectre de raies", "ne change pas"], 1, "Plus chaud : plus lumineux, enrichi vers le violet, λmax (radiation la plus intense) plus petite."], ["lumiere", "Étoile A : λmax = 450 nm ; étoile B : λmax = 700 nm. Laquelle est la plus chaude ?", ["A", "B", "Elles ont la même température", "On ne peut pas savoir"], 0, "Plus λmax est petite, plus la température de surface est élevée : A (bleutée) est plus chaude que B (rougeâtre)."], ["lumiere", "Une entité chimique excitée émet…", ["un spectre continu", "un spectre de raies d'émission caractéristique de l'entité", "uniquement de la lumière blanche", "un spectre identique pour tous les gaz"], 1, "Le spectre est discontinu : des raies à des λ précises, comme une empreinte digitale de l'espèce."], ["lumiere", "Un spectre d'absorption d'une entité chimique présente…", ["des raies colorées sur fond noir", "des raies noires sur fond coloré, aux mêmes λ que ses raies d'émission", "des raies noires à des λ toujours différentes de l'émission", "aucune raie"], 1, "L'entité non excitée absorbe exactement les radiations qu'elle émet quand elle est excitée."]];
+const LS = "pc-interro-qcm.erreurs";
+const $ = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) { if (n.startsWith("on")) e[n] = v; else if (n === "html") e.innerHTML = v; else e.setAttribute(n, v); } k.flat().forEach(c => c != null && e.append(c)); return e; };
+const app = document.getElementById("app");
+const lire = () => { try { return JSON.parse(localStorage.getItem(LS) || "[]"); } catch (e) { return []; } };
+const ecrire = v => { try { localStorage.setItem(LS, JSON.stringify(v)); } catch (e) {} };
+const melange = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const nomPartie = id => (PARTIES.find(p => p[0] === id) || [, ""])[1];
+let serie = [], pos = 0, res = [];
+
+function accueil() {
+  const err = lire();
+  app.replaceChildren(
+    $("div", { class: "q-sur" }, "Physique-chimie · Seconde · QCM"),
+    $("h1", {}, "Prêt pour l'interro ?"),
+    $("p", { class: "q-sous" }, `${Q.length} questions sur les 4 chapitres. Une question par écran, l'explication s'affiche tout de suite.`),
+    $("div", { class: "modes" },
+      bouton("Tout le QCM", "Les 4 chapitres, dans le désordre", Q.length, () => lancer(melange(Q.map((_, i) => i))), true),
+      bouton("Révision express", "12 questions au hasard", 12, () => lancer(melange(Q.map((_, i) => i)).slice(0, 12))),
+      ...PARTIES.map(([id, nom]) => { const ids = Q.map((q, i) => q[0] === id ? i : -1).filter(i => i >= 0); return bouton(nom, "Un seul chapitre", ids.length, () => lancer(melange(ids))); }),
+      bouton("Refaire mes erreurs", err.length ? "Les questions ratées la dernière fois" : "Aucune erreur enregistrée", err.length, () => lancer(melange(err)), false, !err.length)
+    ));
+}
+function bouton(t, s, n, f, principal, off) {
+  const b = $("button", { class: "mode" + (principal ? " principal" : ""), onclick: f }, $("span", {}, t, $("small", {}, s)), $("span", { class: "nb" }, String(n)));
+  if (off) b.setAttribute("disabled", "");
+  return b;
+}
+function lancer(ids) { serie = ids; pos = 0; res = []; question(); scrollTo(0, 0); }
+function question() {
+  const i = serie[pos], [part, enonce, opts, bonne, expl] = Q[i];
+  const ordre = melange(opts.map((_, k) => k));
+  const barre = $("span"); barre.style.width = (pos / serie.length * 100) + "%";
+  const zone = $("div");
+  const boutons = ordre.map((k, n) => $("button", { class: "opt", onclick: () => repondre(k) }, $("span", { class: "l" }, "ABCD"[n]), $("span", {}, opts[k])));
+  function repondre(k) {
+    const ok = k === bonne; res.push({ i, ok, k });
+    boutons.forEach((b, n) => { b.setAttribute("aria-disabled", "true"); b.onclick = null; const kk = ordre[n]; if (kk === bonne) b.classList.add("bon"); else if (kk === k) b.classList.add("faux"); else b.classList.add("eteint"); });
+    zone.append($("div", { class: "retour " + (ok ? "ok" : "ko") }, $("b", {}, ok ? "Juste !" : "Pas tout à fait."), expl),
+      $("button", { class: "btn", onclick: () => { pos++; pos < serie.length ? question() : bilan(); scrollTo(0, 0); } }, pos + 1 < serie.length ? "Question suivante" : "Voir mon score"));
+  }
+  app.replaceChildren(
+    $("div", { class: "haut" }, $("button", { class: "quitter", onclick: accueil }, "✕ Quitter"), $("div", { class: "barre" }, barre), $("span", { class: "compte" }, `${pos + 1} / ${serie.length}`)),
+    $("div", { class: "carte" }, $("div", { class: "partie" }, nomPartie(part)), $("p", { class: "enonce" }, enonce), $("div", { class: "opts" }, boutons), zone));
+}
+function bilan() {
+  const bons = res.filter(r => r.ok).length, ratees = res.filter(r => !r.ok);
+  const anciennes = lire().filter(i => !res.some(r => r.i === i));
+  ecrire([...new Set([...anciennes, ...ratees.map(r => r.i)])]);
+  const note = Math.round(bons / res.length * 20 * 10) / 10;
+  const parts = PARTIES.map(([id, nom]) => { const r = res.filter(x => Q[x.i][0] === id); return r.length ? [nom, r.filter(x => x.ok).length, r.length] : null; }).filter(Boolean);
+  app.replaceChildren(
+    $("div", { class: "q-sur" }, "Bilan"),
+    $("div", { class: "score" }, `${bons} / ${res.length}`),
+    $("p", { class: "q-sous" }, `Soit ${String(note).replace(".", ",")} / 20. ` + (bons === res.length ? "Parfait, rien à revoir !" : bons / res.length >= .75 ? "Très bien : relis les explications ci-dessous." : "Relis la fiche sur les parties les plus faibles, puis refais tes erreurs.")),
+    $("div", { class: "parties" }, parts.map(([n, b, t]) => { const j = $("span"); j.style.width = (b / t * 100) + "%"; return $("div", { class: "lp" }, $("span", {}, n), $("b", {}, `${b} / ${t}`), $("div", { class: "j" }, j)); })),
+    ratees.length ? $("button", { class: "btn", onclick: () => lancer(melange(ratees.map(r => r.i))) }, `Refaire mes ${ratees.length} erreur${ratees.length > 1 ? "s" : ""}`) : "",
+    $("button", { class: "btn second", onclick: accueil }, "Retour au menu"),
+    ratees.length ? $("div", { class: "erreurs" }, $("h3", {}, "À revoir"), ratees.map(r => { const q = Q[r.i]; return $("div", {}, $("b", {}, q[1]), $("br"), $("span", {}, "Ta réponse : " + q[2][r.k]), $("br"), $("span", { class: "r" }, "Bonne réponse : " + q[2][q[3]]), $("br"), $("span", { style: "color:var(--doux)" }, q[4])); })) : "");
+}
+accueil();
+</script>
+</body>
+</html>

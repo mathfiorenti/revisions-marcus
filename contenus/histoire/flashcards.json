@@ -1,0 +1,721 @@
+{
+ "decks": {
+  "hist-rome": {
+   "ajoute": "2026-10-31",
+   "matiere": "Histoire",
+   "nb": 39,
+   "ordre": 2,
+   "sousTitre": "Conquêtes, Auguste, Constantin",
+   "titre": "Rome, de la République à l'Empire"
+  },
+  "hist-athenes": {
+   "ajoute": "2026-10-31",
+   "matiere": "Histoire",
+   "nb": 37,
+   "ordre": 1,
+   "sousTitre": "Démocratie et hégémonie",
+   "titre": "Athènes au Ve siècle av. J.-C."
+  }
+ },
+ "cards": [
+  {
+   "id": "hist-athenes-01",
+   "deck": "hist-athenes",
+   "n": 1,
+   "notion": "La Grèce des cités",
+   "type": "Définition",
+   "recto": "Qu'est-ce qu'une cité-État (polis) ?",
+   "verso": "Un petit État indépendant organisé autour d'une ville, avec ses lois, ses dieux et son armée.",
+   "plus": "Vers -750, la Grèce compte environ 750 cités-États."
+  },
+  {
+   "id": "hist-athenes-02",
+   "deck": "hist-athenes",
+   "n": 2,
+   "notion": "La Grèce des cités",
+   "type": "Pourquoi ?",
+   "recto": "Les Grecs sont divisés en cités. Qu'est-ce qui les unit malgré tout ?",
+   "verso": "Une culture commune : la langue grecque, les textes d'Homère et d'Hésiode, le théâtre et les jeux d'Olympie."
+  },
+  {
+   "id": "hist-athenes-03",
+   "deck": "hist-athenes",
+   "n": 3,
+   "notion": "Guerres médiques",
+   "type": "Définition",
+   "recto": "Les guerres médiques",
+   "verso": "Les guerres entre les cités grecques et l'Empire perse, au début du Ve siècle av. J.-C.",
+   "plus": "Deux rois perses : Darius en -490, Xerxès en -480."
+  },
+  {
+   "id": "hist-athenes-04",
+   "deck": "hist-athenes",
+   "n": 4,
+   "notion": "Guerres médiques",
+   "type": "Date",
+   "recto": "-490",
+   "verso": "Bataille de Marathon : les hoplites athéniens repoussent le roi perse Darius."
+  },
+  {
+   "id": "hist-athenes-05",
+   "deck": "hist-athenes",
+   "n": 5,
+   "notion": "Guerres médiques",
+   "type": "Date",
+   "recto": "-480",
+   "verso": "Xerxès revient : les 300 Spartiates tombent aux Thermopyles, Athènes est incendiée, puis la flotte athénienne gagne à Salamine."
+  },
+  {
+   "id": "hist-athenes-06",
+   "deck": "hist-athenes",
+   "n": 6,
+   "notion": "Guerres médiques",
+   "type": "Pourquoi ?",
+   "recto": "Quelle conséquence la victoire de Salamine a-t-elle pour Athènes ?",
+   "verso": "Athènes doit sa victoire à sa flotte : sa puissance sera désormais maritime."
+  },
+  {
+   "id": "hist-athenes-07",
+   "deck": "hist-athenes",
+   "n": 7,
+   "notion": "Analyse de documents",
+   "type": "Méthode",
+   "recto": "Eschyle, Les Perses : quel regard critique porter sur ce document ?",
+   "verso": "Eschyle est un témoin direct, il a combattu à Salamine, mais il est athénien et auteur de théâtre : il glorifie sa cité."
+  },
+  {
+   "id": "hist-athenes-08",
+   "deck": "hist-athenes",
+   "n": 8,
+   "notion": "Thalassocratie",
+   "type": "Définition",
+   "recto": "Thalassocratie",
+   "verso": "Une domination fondée sur la maîtrise de la mer (thalassa = mer, kratos = pouvoir)."
+  },
+  {
+   "id": "hist-athenes-09",
+   "deck": "hist-athenes",
+   "n": 9,
+   "notion": "Thalassocratie",
+   "type": "Définition",
+   "recto": "Hégémonie",
+   "verso": "La domination d'une cité sur les autres."
+  },
+  {
+   "id": "hist-athenes-10",
+   "deck": "hist-athenes",
+   "n": 10,
+   "notion": "Ligue de Délos",
+   "type": "Date",
+   "recto": "-478",
+   "verso": "Création de la Ligue de Délos : les alliés versent un tribut pour une flotte commune contre les Perses, sous la direction d'Athènes."
+  },
+  {
+   "id": "hist-athenes-11",
+   "deck": "hist-athenes",
+   "n": 11,
+   "notion": "Ligue de Délos",
+   "type": "Pourquoi ?",
+   "recto": "Comment la Ligue de Délos passe-t-elle d'une alliance à un empire athénien ?",
+   "verso": "Le trésor de la Ligue part à Athènes, le tribut devient obligatoire, la monnaie athénienne est imposée et les révoltes sont punies."
+  },
+  {
+   "id": "hist-athenes-12",
+   "deck": "hist-athenes",
+   "n": 12,
+   "notion": "Ligue de Délos",
+   "type": "Définition",
+   "recto": "La Ligue du Péloponnèse",
+   "verso": "L'alliance rivale de la Ligue de Délos, dirigée par Sparte.",
+   "plus": "Piège des notes : ce n'est pas la « Ligue de Corinthe »."
+  },
+  {
+   "id": "hist-athenes-13",
+   "deck": "hist-athenes",
+   "n": 13,
+   "notion": "Naissance de la démocratie",
+   "type": "Définition",
+   "recto": "Démocratie",
+   "verso": "Dêmos (le peuple) + kratos (le pouvoir) : le pouvoir appartient aux citoyens."
+  },
+  {
+   "id": "hist-athenes-14",
+   "deck": "hist-athenes",
+   "n": 14,
+   "notion": "Naissance de la démocratie",
+   "type": "Date",
+   "recto": "-508",
+   "verso": "Clisthène met fin à la tyrannie et crée les dèmes : le pouvoir passe aux citoyens. C'est la naissance de la démocratie."
+  },
+  {
+   "id": "hist-athenes-15",
+   "deck": "hist-athenes",
+   "n": 15,
+   "notion": "Naissance de la démocratie",
+   "type": "Définition",
+   "recto": "Isonomie",
+   "verso": "L'égalité de tous les citoyens devant la loi."
+  },
+  {
+   "id": "hist-athenes-16",
+   "deck": "hist-athenes",
+   "n": 16,
+   "notion": "Naissance de la démocratie",
+   "type": "Définition",
+   "recto": "Ostracisme",
+   "verso": "L'exil, voté par les citoyens, d'un citoyen qui menace la démocratie."
+  },
+  {
+   "id": "hist-athenes-17",
+   "deck": "hist-athenes",
+   "n": 17,
+   "notion": "Institutions",
+   "type": "Institution",
+   "recto": "L'Ecclésia",
+   "verso": "L'assemblée de tous les citoyens, sur la colline de la Pnyx : elle vote les lois, la guerre et l'ostracisme."
+  },
+  {
+   "id": "hist-athenes-18",
+   "deck": "hist-athenes",
+   "n": 18,
+   "notion": "Institutions",
+   "type": "Institution",
+   "recto": "La Boulè",
+   "verso": "Un conseil de 500 citoyens tirés au sort : il prépare les lois."
+  },
+  {
+   "id": "hist-athenes-19",
+   "deck": "hist-athenes",
+   "n": 19,
+   "notion": "Institutions",
+   "type": "Institution",
+   "recto": "L'Héliée",
+   "verso": "Le tribunal : 6 000 citoyens tirés au sort rendent la justice."
+  },
+  {
+   "id": "hist-athenes-20",
+   "deck": "hist-athenes",
+   "n": 20,
+   "notion": "Institutions",
+   "type": "Institution",
+   "recto": "Les stratèges",
+   "verso": "10 magistrats élus : ils font appliquer les lois et dirigent l'armée.",
+   "plus": "Les autres magistrats sont tirés au sort."
+  },
+  {
+   "id": "hist-athenes-21",
+   "deck": "hist-athenes",
+   "n": 21,
+   "notion": "Institutions",
+   "type": "Pourquoi ?",
+   "recto": "Pourquoi le tirage au sort est-il considéré comme démocratique ?",
+   "verso": "Il donne à chaque citoyen la même chance d'exercer une charge : tout citoyen est jugé capable de gouverner.",
+   "plus": "Les stratèges, eux, sont élus : la guerre demande des compétences."
+  },
+  {
+   "id": "hist-athenes-22",
+   "deck": "hist-athenes",
+   "n": 22,
+   "notion": "Périclès",
+   "type": "Acteur",
+   "recto": "Périclès",
+   "verso": "Stratège réélu chaque année de -443 à -429. Il lance les grands travaux (Acropole, Parthénon, Longs Murs vers le Pirée) et crée le misthos.",
+   "plus": "Point de passage du programme."
+  },
+  {
+   "id": "hist-athenes-23",
+   "deck": "hist-athenes",
+   "n": 23,
+   "notion": "Périclès",
+   "type": "Définition",
+   "recto": "Misthos",
+   "verso": "Une indemnité versée aux citoyens pauvres pour qu'ils puissent siéger dans les institutions."
+  },
+  {
+   "id": "hist-athenes-24",
+   "deck": "hist-athenes",
+   "n": 24,
+   "notion": "Périclès",
+   "type": "Mise en relation",
+   "recto": "Pourquoi dit-on que « la démocratie vit de l'empire » ?",
+   "verso": "Le misthos et les grands travaux sont payés en partie avec le tribut des alliés de la Ligue de Délos."
+  },
+  {
+   "id": "hist-athenes-25",
+   "deck": "hist-athenes",
+   "n": 25,
+   "notion": "Analyse de documents",
+   "type": "Méthode",
+   "recto": "L'oraison funèbre de Périclès, rapportée par Thucydide : quelle limite pour l'historien ?",
+   "verso": "Le discours est rapporté et réécrit par Thucydide pour honorer Athènes : il idéalise la cité, il faut le critiquer."
+  },
+  {
+   "id": "hist-athenes-26",
+   "deck": "hist-athenes",
+   "n": 26,
+   "notion": "Les limites",
+   "type": "Chiffre",
+   "recto": "Combien de citoyens et d'esclaves à Athènes ?",
+   "verso": "Environ 40 000 citoyens, et environ 110 000 esclaves.",
+   "plus": "Ce sont des estimations."
+  },
+  {
+   "id": "hist-athenes-27",
+   "deck": "hist-athenes",
+   "n": 27,
+   "notion": "Les limites",
+   "type": "Pourquoi ?",
+   "recto": "Qui est citoyen à Athènes ?",
+   "verso": "Les hommes majeurs, libres, nés de deux parents athéniens.",
+   "plus": "Loi de Périclès en -451 : deux parents athéniens."
+  },
+  {
+   "id": "hist-athenes-28",
+   "deck": "hist-athenes",
+   "n": 28,
+   "notion": "Les limites",
+   "type": "Pourquoi ?",
+   "recto": "Qui est exclu de la citoyenneté ?",
+   "verso": "Les femmes, les enfants, les métèques et les esclaves."
+  },
+  {
+   "id": "hist-athenes-29",
+   "deck": "hist-athenes",
+   "n": 29,
+   "notion": "Les limites",
+   "type": "Définition",
+   "recto": "Métèque",
+   "verso": "Un étranger libre installé à Athènes, exclu de la citoyenneté."
+  },
+  {
+   "id": "hist-athenes-30",
+   "deck": "hist-athenes",
+   "n": 30,
+   "notion": "Les limites",
+   "type": "Acteur",
+   "recto": "Que reproche Platon à la démocratie ?",
+   "verso": "Pour lui, gouverner est une science qui n'est pas donnée à tout le monde.",
+   "plus": "Piège : il ne défend pas le pouvoir des riches, mais celui de ceux qui savent."
+  },
+  {
+   "id": "hist-athenes-31",
+   "deck": "hist-athenes",
+   "n": 31,
+   "notion": "Le déclin",
+   "type": "Date",
+   "recto": "-431 à -404",
+   "verso": "La guerre du Péloponnèse entre Athènes et Sparte."
+  },
+  {
+   "id": "hist-athenes-32",
+   "deck": "hist-athenes",
+   "n": 32,
+   "notion": "Le déclin",
+   "type": "Date",
+   "recto": "-404",
+   "verso": "Défaite d'Athènes : armée anéantie, Ligue de Délos dissoute, oligarchie des Quatre-Cents puis des Trente."
+  },
+  {
+   "id": "hist-athenes-33",
+   "deck": "hist-athenes",
+   "n": 33,
+   "notion": "Le déclin",
+   "type": "Date",
+   "recto": "-338",
+   "verso": "Bataille de Chéronée : Philippe II de Macédoine domine la Grèce."
+  },
+  {
+   "id": "hist-athenes-34",
+   "deck": "hist-athenes",
+   "n": 34,
+   "notion": "Le déclin",
+   "type": "Date",
+   "recto": "-322",
+   "verso": "Fin de la démocratie athénienne.",
+   "plus": "Ne pas confondre avec Chéronée (-338)."
+  },
+  {
+   "id": "hist-athenes-35",
+   "deck": "hist-athenes",
+   "n": 35,
+   "notion": "Repères",
+   "type": "Chronologie",
+   "recto": "Remets dans l'ordre : Salamine, Clisthène, Ligue de Délos, Marathon.",
+   "verso": "Clisthène (-508), Marathon (-490), Salamine (-480), Ligue de Délos (-478)."
+  },
+  {
+   "id": "hist-athenes-36",
+   "deck": "hist-athenes",
+   "n": 36,
+   "notion": "Repères",
+   "type": "Chronologie",
+   "recto": "Remets dans l'ordre : Chéronée, début de la guerre du Péloponnèse, Périclès stratège, fin de la démocratie.",
+   "verso": "Périclès stratège (-443), guerre du Péloponnèse (-431), Chéronée (-338), fin de la démocratie (-322)."
+  },
+  {
+   "id": "hist-athenes-37",
+   "deck": "hist-athenes",
+   "n": 37,
+   "notion": "Repères",
+   "type": "Problématique",
+   "recto": "En une phrase : quel est le paradoxe d'Athènes au Ve siècle ?",
+   "verso": "La cité qui invente la démocratie pour ses citoyens domine aussi ses alliés comme un empire."
+  },
+  {
+   "id": "hist-rome-01",
+   "deck": "hist-rome",
+   "n": 1,
+   "notion": "Repères",
+   "type": "Date",
+   "recto": "-753",
+   "verso": "Fondation légendaire de Rome par Romulus : début de la monarchie."
+  },
+  {
+   "id": "hist-rome-02",
+   "deck": "hist-rome",
+   "n": 2,
+   "notion": "La République",
+   "type": "Date",
+   "recto": "-509",
+   "verso": "Début de la République romaine."
+  },
+  {
+   "id": "hist-rome-03",
+   "deck": "hist-rome",
+   "n": 3,
+   "notion": "La République",
+   "type": "Institution",
+   "recto": "Le Sénat",
+   "verso": "Environ 300 anciens magistrats : il contrôle les magistrats."
+  },
+  {
+   "id": "hist-rome-04",
+   "deck": "hist-rome",
+   "n": 4,
+   "notion": "La République",
+   "type": "Institution",
+   "recto": "Les comices",
+   "verso": "Les assemblées des citoyens : elles élisent les magistrats."
+  },
+  {
+   "id": "hist-rome-05",
+   "deck": "hist-rome",
+   "n": 5,
+   "notion": "La République",
+   "type": "Institution",
+   "recto": "Les magistrats de la République",
+   "verso": "Élus pour 1 an : 2 consuls, des préteurs, questeurs, édiles et tribuns de la plèbe."
+  },
+  {
+   "id": "hist-rome-06",
+   "deck": "hist-rome",
+   "n": 6,
+   "notion": "Les conquêtes",
+   "type": "Date",
+   "recto": "-146",
+   "verso": "Destruction de Carthage."
+  },
+  {
+   "id": "hist-rome-07",
+   "deck": "hist-rome",
+   "n": 7,
+   "notion": "Les conquêtes",
+   "type": "Pourquoi ?",
+   "recto": "Quelles grandes étapes des conquêtes romaines ?",
+   "verso": "Jusqu'au IIe s. av. J.-C. : Italie, Sicile, Hispanie, Carthage. Fin de la République : Grèce, Gaule, Syrie, Égypte. Puis la Bretagne (43) et la Dacie (106)."
+  },
+  {
+   "id": "hist-rome-08",
+   "deck": "hist-rome",
+   "n": 8,
+   "notion": "Les conquêtes",
+   "type": "Date",
+   "recto": "-58 à -51",
+   "verso": "Jules César conquiert la Gaule."
+  },
+  {
+   "id": "hist-rome-09",
+   "deck": "hist-rome",
+   "n": 9,
+   "notion": "Les conquêtes",
+   "type": "Date",
+   "recto": "117",
+   "verso": "Sous Trajan, l'Empire atteint son extension maximale."
+  },
+  {
+   "id": "hist-rome-10",
+   "deck": "hist-rome",
+   "n": 10,
+   "notion": "Frontières et paix",
+   "type": "Définition",
+   "recto": "Le limes",
+   "verso": "La frontière fortifiée qui protège l'Empire face aux Germains, aux Daces et aux Parthes."
+  },
+  {
+   "id": "hist-rome-11",
+   "deck": "hist-rome",
+   "n": 11,
+   "notion": "Frontières et paix",
+   "type": "Définition",
+   "recto": "Mare Nostrum",
+   "verso": "« Notre mer » : la Méditerranée, entièrement entourée par l'Empire romain."
+  },
+  {
+   "id": "hist-rome-12",
+   "deck": "hist-rome",
+   "n": 12,
+   "notion": "Les échanges",
+   "type": "Pourquoi ?",
+   "recto": "Que fournissent les régions de l'Empire à Rome ?",
+   "verso": "Le blé d'Égypte et d'Afrique, l'huile et le vin d'Hispanie et de Gaule, les épices d'Orient."
+  },
+  {
+   "id": "hist-rome-13",
+   "deck": "hist-rome",
+   "n": 13,
+   "notion": "Les échanges",
+   "type": "Pourquoi ?",
+   "recto": "Que fait venir Rome d'au-delà du limes ?",
+   "verso": "L'ambre du Nord, l'or et l'ivoire du Sahara, le poivre d'Inde et la soie de Chine, qui arrive par les Parthes."
+  },
+  {
+   "id": "hist-rome-14",
+   "deck": "hist-rome",
+   "n": 14,
+   "notion": "Le croquis",
+   "type": "Méthode",
+   "recto": "Sur un croquis, quel figuré pour quoi ?",
+   "verso": "Ponctuel pour les villes, linéaire pour les frontières et les flux, de surface (couleurs) pour les territoires et les étapes de la conquête."
+  },
+  {
+   "id": "hist-rome-15",
+   "deck": "hist-rome",
+   "n": 15,
+   "notion": "César et Pompée",
+   "type": "Acteur",
+   "recto": "Jules César",
+   "verso": "Il conquiert la Gaule, bat Pompée dans la guerre civile, devient dictateur à vie et est assassiné en -44."
+  },
+  {
+   "id": "hist-rome-16",
+   "deck": "hist-rome",
+   "n": 16,
+   "notion": "César et Pompée",
+   "type": "Acteur",
+   "recto": "Pompée",
+   "verso": "Général romain, vainqueur des pirates, rival de César dans la guerre civile ; il est assassiné en Égypte.",
+   "plus": "Piège des notes : sur ordre de Ptolémée XIII, et non de Ptolémée XII."
+  },
+  {
+   "id": "hist-rome-17",
+   "deck": "hist-rome",
+   "n": 17,
+   "notion": "Auguste",
+   "type": "Date",
+   "recto": "-31",
+   "verso": "Bataille d'Actium : Octave devient seul maître de Rome."
+  },
+  {
+   "id": "hist-rome-18",
+   "deck": "hist-rome",
+   "n": 18,
+   "notion": "Auguste",
+   "type": "Date",
+   "recto": "-27",
+   "verso": "Octave devient Auguste : début de l'Empire (le Principat).",
+   "plus": "Point de passage du programme."
+  },
+  {
+   "id": "hist-rome-19",
+   "deck": "hist-rome",
+   "n": 19,
+   "notion": "Auguste",
+   "type": "Définition",
+   "recto": "Princeps",
+   "verso": "« Le premier » des citoyens : le titre que se donne Auguste."
+  },
+  {
+   "id": "hist-rome-20",
+   "deck": "hist-rome",
+   "n": 20,
+   "notion": "Auguste",
+   "type": "Pourquoi ?",
+   "recto": "Quels pouvoirs Auguste concentre-t-il ?",
+   "verso": "Tous : politique, militaire, religieux et judiciaire."
+  },
+  {
+   "id": "hist-rome-21",
+   "deck": "hist-rome",
+   "n": 21,
+   "notion": "Auguste",
+   "type": "Pourquoi ?",
+   "recto": "Que deviennent le Sénat et les magistrats sous Auguste ?",
+   "verso": "Ils existent toujours, mais ils sont vidés de leur pouvoir : c'est une façade républicaine."
+  },
+  {
+   "id": "hist-rome-22",
+   "deck": "hist-rome",
+   "n": 22,
+   "notion": "Auguste",
+   "type": "Définition",
+   "recto": "Apothéose et culte impérial",
+   "verso": "À sa mort, Auguste est divinisé (apothéose) : c'est la naissance du culte impérial.",
+   "plus": "Sa propagande passe aussi par les poètes, comme Virgile."
+  },
+  {
+   "id": "hist-rome-23",
+   "deck": "hist-rome",
+   "n": 23,
+   "notion": "Citoyenneté",
+   "type": "Pourquoi ?",
+   "recto": "Comment Rome ouvre-t-elle sa citoyenneté ?",
+   "verso": "D'abord aux seuls hommes libres de Rome, puis de toute l'Italie (Ier s. av. J.-C.), enfin de tout l'Empire en 212."
+  },
+  {
+   "id": "hist-rome-24",
+   "deck": "hist-rome",
+   "n": 24,
+   "notion": "Citoyenneté",
+   "type": "Date",
+   "recto": "212",
+   "verso": "Édit de Caracalla : la citoyenneté romaine est donnée à tous les hommes libres de l'Empire."
+  },
+  {
+   "id": "hist-rome-25",
+   "deck": "hist-rome",
+   "n": 25,
+   "notion": "Citoyenneté",
+   "type": "Mise en relation",
+   "recto": "Athènes et Rome : deux conceptions opposées de la citoyenneté. Explique.",
+   "verso": "Athènes ferme sa citoyenneté (deux parents athéniens), Rome l'ouvre peu à peu jusqu'à tous les hommes libres de l'Empire."
+  },
+  {
+   "id": "hist-rome-26",
+   "deck": "hist-rome",
+   "n": 26,
+   "notion": "Intégration",
+   "type": "Définition",
+   "recto": "Romanisation",
+   "verso": "La diffusion du latin et du mode de vie romain dans les villes de l'Empire."
+  },
+  {
+   "id": "hist-rome-27",
+   "deck": "hist-rome",
+   "n": 27,
+   "notion": "Intégration",
+   "type": "Définition",
+   "recto": "Syncrétisme",
+   "verso": "Le mélange des croyances : Rome adopte par exemple le culte d'Isis, venu d'Égypte."
+  },
+  {
+   "id": "hist-rome-28",
+   "deck": "hist-rome",
+   "n": 28,
+   "notion": "Intégration",
+   "type": "Définition",
+   "recto": "Pax Romana",
+   "verso": "La paix romaine qui règne à l'intérieur de l'Empire."
+  },
+  {
+   "id": "hist-rome-29",
+   "deck": "hist-rome",
+   "n": 29,
+   "notion": "Constantin",
+   "type": "Date",
+   "recto": "312",
+   "verso": "Constantin bat Maxence et attribue sa victoire au Dieu des chrétiens.",
+   "plus": "Point de passage du programme."
+  },
+  {
+   "id": "hist-rome-30",
+   "deck": "hist-rome",
+   "n": 30,
+   "notion": "Constantin",
+   "type": "Date",
+   "recto": "313",
+   "verso": "Édit de Milan : la tolérance religieuse."
+  },
+  {
+   "id": "hist-rome-31",
+   "deck": "hist-rome",
+   "n": 31,
+   "notion": "Constantin",
+   "type": "Date",
+   "recto": "324",
+   "verso": "Constantin devient seul empereur et installe sa capitale à Byzance."
+  },
+  {
+   "id": "hist-rome-32",
+   "deck": "hist-rome",
+   "n": 32,
+   "notion": "Constantin",
+   "type": "Date",
+   "recto": "325",
+   "verso": "Concile de Nicée : il fixe la Trinité et condamne l'arianisme."
+  },
+  {
+   "id": "hist-rome-33",
+   "deck": "hist-rome",
+   "n": 33,
+   "notion": "Fin de l'Empire",
+   "type": "Date",
+   "recto": "392",
+   "verso": "Théodose fait du christianisme la religion officielle : les autres cultes sont interdits."
+  },
+  {
+   "id": "hist-rome-34",
+   "deck": "hist-rome",
+   "n": 34,
+   "notion": "Fin de l'Empire",
+   "type": "Date",
+   "recto": "395",
+   "verso": "Partage définitif de l'Empire entre Orient et Occident.",
+   "plus": "Piège des notes : 395, et non 392."
+  },
+  {
+   "id": "hist-rome-35",
+   "deck": "hist-rome",
+   "n": 35,
+   "notion": "Fin de l'Empire",
+   "type": "Pourquoi ?",
+   "recto": "Que deviennent les deux moitiés de l'Empire ?",
+   "verso": "L'Orient deviendra l'Empire byzantin. L'Occident subit les migrations germaniques, poussées par les Huns : sac de Rome en 410, fin en 476."
+  },
+  {
+   "id": "hist-rome-36",
+   "deck": "hist-rome",
+   "n": 36,
+   "notion": "Fin de l'Empire",
+   "type": "Date",
+   "recto": "476",
+   "verso": "Fin de l'Empire romain d'Occident : fin de l'Antiquité."
+  },
+  {
+   "id": "hist-rome-37",
+   "deck": "hist-rome",
+   "n": 37,
+   "notion": "Repères",
+   "type": "Chronologie",
+   "recto": "Remets dans l'ordre : Actium, assassinat de César, édit de Caracalla, Auguste.",
+   "verso": "Assassinat de César (-44), Actium (-31), Auguste (-27), édit de Caracalla (212)."
+  },
+  {
+   "id": "hist-rome-38",
+   "deck": "hist-rome",
+   "n": 38,
+   "notion": "Repères",
+   "type": "Chronologie",
+   "recto": "Remets dans l'ordre : 476, 313, 395, 392.",
+   "verso": "Édit de Milan (313), religion officielle (392), partage de l'Empire (395), fin de l'Empire d'Occident (476)."
+  },
+  {
+   "id": "hist-rome-39",
+   "deck": "hist-rome",
+   "n": 39,
+   "notion": "L'empreinte",
+   "type": "Problématique",
+   "recto": "Que nous laisse l'Antiquité, et quel piège éviter ?",
+   "verso": "Citoyenneté, vote, débat public, égalité devant la loi, contrôle des dirigeants, droit latin, villes et routes, christianisme. Piège : l'anachronisme, il n'y a ni suffrage universel ni droits de l'Homme, et l'esclavage existe."
+  }
+ ]
+}
